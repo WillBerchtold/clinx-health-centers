@@ -1,65 +1,112 @@
 {
   "covered_states": [
+    "AK",
+    "AL",
+    "AR",
+    "AS",
+    "AZ",
+    "CA",
+    "CO",
     "CT",
     "DC",
     "DE",
+    "FL",
+    "FM",
+    "GA",
+    "GU",
+    "HI",
+    "IA",
+    "ID",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "LA",
     "MA",
     "MD",
     "ME",
+    "MH",
+    "MI",
+    "MN",
+    "MO",
+    "MP",
+    "MS",
+    "MT",
+    "NC",
+    "ND",
+    "NE",
     "NH",
     "NJ",
+    "NM",
+    "NV",
     "NY",
+    "OH",
+    "OK",
+    "OR",
     "PA",
+    "PR",
+    "PW",
     "RI",
-    "VT"
+    "SC",
+    "SD",
+    "TN",
+    "TX",
+    "UT",
+    "VA",
+    "VI",
+    "VT",
+    "WA",
+    "WI",
+    "WV",
+    "WY"
   ],
   "latest_year": 2025,
   "note": "For each year and each state or territory code in the HealthCenterInfo sheet of HRSA's workbook: the number of health centers HRSA lists there, and whether the records in this folder cover that state. Nothing else is kept about a health center in a state that is not covered.",
   "rows": [
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 27,
       "state": "AK",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 17,
       "state": "AL",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 12,
       "state": "AR",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "AS",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 23,
       "state": "AZ",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 174,
       "state": "CA",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 19,
       "state": "CO",
       "verification": "two_reads",
@@ -87,84 +134,84 @@
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 47,
       "state": "FL",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 4,
       "state": "FM",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 35,
       "state": "GA",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "GU",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 14,
       "state": "HI",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 14,
       "state": "IA",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 14,
       "state": "ID",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 45,
       "state": "IL",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 27,
       "state": "IN",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 19,
       "state": "KS",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 25,
       "state": "KY",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 36,
       "state": "LA",
       "verification": "two_reads",
@@ -192,70 +239,70 @@
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "MH",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 39,
       "state": "MI",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 16,
       "state": "MN",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 28,
       "state": "MO",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "MP",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 20,
       "state": "MS",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 14,
       "state": "MT",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 39,
       "state": "NC",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 4,
       "state": "ND",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 7,
       "state": "NE",
       "verification": "two_reads",
@@ -276,14 +323,14 @@
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 16,
       "state": "NM",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 8,
       "state": "NV",
       "verification": "two_reads",
@@ -297,21 +344,21 @@
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 51,
       "state": "OH",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 21,
       "state": "OK",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 30,
       "state": "OR",
       "verification": "two_reads",
@@ -325,14 +372,14 @@
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 21,
       "state": "PR",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "PW",
       "verification": "two_reads",
@@ -346,49 +393,49 @@
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 23,
       "state": "SC",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 4,
       "state": "SD",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 29,
       "state": "TN",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 72,
       "state": "TX",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 13,
       "state": "UT",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 26,
       "state": "VA",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 2,
       "state": "VI",
       "verification": "two_reads",
@@ -402,77 +449,77 @@
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 27,
       "state": "WA",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 16,
       "state": "WI",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 28,
       "state": "WV",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 6,
       "state": "WY",
       "verification": "two_reads",
       "year": 2021
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 27,
       "state": "AK",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 17,
       "state": "AL",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 12,
       "state": "AR",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "AS",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 23,
       "state": "AZ",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 174,
       "state": "CA",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 19,
       "state": "CO",
       "verification": "two_reads",
@@ -500,84 +547,84 @@
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 47,
       "state": "FL",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 4,
       "state": "FM",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 35,
       "state": "GA",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "GU",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 13,
       "state": "HI",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 14,
       "state": "IA",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 14,
       "state": "ID",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 45,
       "state": "IL",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 27,
       "state": "IN",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 19,
       "state": "KS",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 25,
       "state": "KY",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 36,
       "state": "LA",
       "verification": "two_reads",
@@ -605,70 +652,70 @@
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "MH",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 39,
       "state": "MI",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 16,
       "state": "MN",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 28,
       "state": "MO",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "MP",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 20,
       "state": "MS",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 14,
       "state": "MT",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 39,
       "state": "NC",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 4,
       "state": "ND",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 7,
       "state": "NE",
       "verification": "two_reads",
@@ -689,14 +736,14 @@
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 16,
       "state": "NM",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 8,
       "state": "NV",
       "verification": "two_reads",
@@ -710,21 +757,21 @@
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 51,
       "state": "OH",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 21,
       "state": "OK",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 30,
       "state": "OR",
       "verification": "two_reads",
@@ -738,14 +785,14 @@
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 21,
       "state": "PR",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "PW",
       "verification": "two_reads",
@@ -759,49 +806,49 @@
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 23,
       "state": "SC",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 4,
       "state": "SD",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 29,
       "state": "TN",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 72,
       "state": "TX",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 13,
       "state": "UT",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 26,
       "state": "VA",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 2,
       "state": "VI",
       "verification": "two_reads",
@@ -815,77 +862,77 @@
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 27,
       "state": "WA",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 16,
       "state": "WI",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 28,
       "state": "WV",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 5,
       "state": "WY",
       "verification": "two_reads",
       "year": 2022
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 27,
       "state": "AK",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 17,
       "state": "AL",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 12,
       "state": "AR",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "AS",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 23,
       "state": "AZ",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 172,
       "state": "CA",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 19,
       "state": "CO",
       "verification": "two_reads",
@@ -913,84 +960,84 @@
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 47,
       "state": "FL",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 4,
       "state": "FM",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 35,
       "state": "GA",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "GU",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 13,
       "state": "HI",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 14,
       "state": "IA",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 14,
       "state": "ID",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 45,
       "state": "IL",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 27,
       "state": "IN",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 19,
       "state": "KS",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 25,
       "state": "KY",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 36,
       "state": "LA",
       "verification": "two_reads",
@@ -1018,70 +1065,70 @@
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "MH",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 39,
       "state": "MI",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 16,
       "state": "MN",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 27,
       "state": "MO",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "MP",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 20,
       "state": "MS",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 14,
       "state": "MT",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 38,
       "state": "NC",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 4,
       "state": "ND",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 7,
       "state": "NE",
       "verification": "two_reads",
@@ -1102,14 +1149,14 @@
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 16,
       "state": "NM",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 7,
       "state": "NV",
       "verification": "two_reads",
@@ -1123,21 +1170,21 @@
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 51,
       "state": "OH",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 21,
       "state": "OK",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 30,
       "state": "OR",
       "verification": "two_reads",
@@ -1151,14 +1198,14 @@
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 21,
       "state": "PR",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "PW",
       "verification": "two_reads",
@@ -1172,49 +1219,49 @@
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 23,
       "state": "SC",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 4,
       "state": "SD",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 29,
       "state": "TN",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 71,
       "state": "TX",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 12,
       "state": "UT",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 26,
       "state": "VA",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 2,
       "state": "VI",
       "verification": "two_reads",
@@ -1228,77 +1275,77 @@
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 27,
       "state": "WA",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 16,
       "state": "WI",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 28,
       "state": "WV",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 5,
       "state": "WY",
       "verification": "two_reads",
       "year": 2023
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 27,
       "state": "AK",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 17,
       "state": "AL",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 12,
       "state": "AR",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "AS",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 23,
       "state": "AZ",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 171,
       "state": "CA",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 19,
       "state": "CO",
       "verification": "two_reads",
@@ -1326,84 +1373,84 @@
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 47,
       "state": "FL",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 4,
       "state": "FM",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 35,
       "state": "GA",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "GU",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 13,
       "state": "HI",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 14,
       "state": "IA",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 14,
       "state": "ID",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 45,
       "state": "IL",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 26,
       "state": "IN",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 19,
       "state": "KS",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 25,
       "state": "KY",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 36,
       "state": "LA",
       "verification": "two_reads",
@@ -1431,70 +1478,70 @@
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "MH",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 39,
       "state": "MI",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 16,
       "state": "MN",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 27,
       "state": "MO",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "MP",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 20,
       "state": "MS",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 13,
       "state": "MT",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 38,
       "state": "NC",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 4,
       "state": "ND",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 7,
       "state": "NE",
       "verification": "two_reads",
@@ -1515,14 +1562,14 @@
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 16,
       "state": "NM",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 7,
       "state": "NV",
       "verification": "two_reads",
@@ -1536,21 +1583,21 @@
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 51,
       "state": "OH",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 21,
       "state": "OK",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 30,
       "state": "OR",
       "verification": "two_reads",
@@ -1564,14 +1611,14 @@
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 21,
       "state": "PR",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "PW",
       "verification": "two_reads",
@@ -1585,49 +1632,49 @@
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 23,
       "state": "SC",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 4,
       "state": "SD",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 29,
       "state": "TN",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 71,
       "state": "TX",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 12,
       "state": "UT",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 26,
       "state": "VA",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 2,
       "state": "VI",
       "verification": "two_reads",
@@ -1641,77 +1688,77 @@
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 27,
       "state": "WA",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 16,
       "state": "WI",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 28,
       "state": "WV",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 5,
       "state": "WY",
       "verification": "two_reads",
       "year": 2024
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 27,
       "state": "AK",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 17,
       "state": "AL",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 12,
       "state": "AR",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "AS",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 23,
       "state": "AZ",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 170,
       "state": "CA",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 19,
       "state": "CO",
       "verification": "two_reads",
@@ -1739,84 +1786,84 @@
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 47,
       "state": "FL",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 4,
       "state": "FM",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 35,
       "state": "GA",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "GU",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 13,
       "state": "HI",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 14,
       "state": "IA",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 14,
       "state": "ID",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 45,
       "state": "IL",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 26,
       "state": "IN",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 19,
       "state": "KS",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 25,
       "state": "KY",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 35,
       "state": "LA",
       "verification": "two_reads",
@@ -1844,70 +1891,70 @@
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "MH",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 39,
       "state": "MI",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 16,
       "state": "MN",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 27,
       "state": "MO",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "MP",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 20,
       "state": "MS",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 13,
       "state": "MT",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 38,
       "state": "NC",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 4,
       "state": "ND",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 7,
       "state": "NE",
       "verification": "two_reads",
@@ -1928,14 +1975,14 @@
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 16,
       "state": "NM",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 7,
       "state": "NV",
       "verification": "two_reads",
@@ -1949,21 +1996,21 @@
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 51,
       "state": "OH",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 21,
       "state": "OK",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 30,
       "state": "OR",
       "verification": "two_reads",
@@ -1977,14 +2024,14 @@
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 21,
       "state": "PR",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 1,
       "state": "PW",
       "verification": "two_reads",
@@ -1998,49 +2045,49 @@
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 23,
       "state": "SC",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 4,
       "state": "SD",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 29,
       "state": "TN",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 71,
       "state": "TX",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 12,
       "state": "UT",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 26,
       "state": "VA",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 2,
       "state": "VI",
       "verification": "two_reads",
@@ -2054,28 +2101,28 @@
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 27,
       "state": "WA",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 16,
       "state": "WI",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 28,
       "state": "WV",
       "verification": "two_reads",
       "year": 2025
     },
     {
-      "covered": "no",
+      "covered": "yes",
       "health_centers": 5,
       "state": "WY",
       "verification": "two_reads",
@@ -2085,33 +2132,33 @@
   "totals": {
     "2021": {
       "health_centers": 1373,
-      "health_centers_in_covered_states": 256,
+      "health_centers_in_covered_states": 1373,
       "state_codes": 59,
-      "state_codes_covered": 12
+      "state_codes_covered": 59
     },
     "2022": {
       "health_centers": 1370,
-      "health_centers_in_covered_states": 255,
+      "health_centers_in_covered_states": 1370,
       "state_codes": 59,
-      "state_codes_covered": 12
+      "state_codes_covered": 59
     },
     "2023": {
       "health_centers": 1363,
-      "health_centers_in_covered_states": 255,
+      "health_centers_in_covered_states": 1363,
       "state_codes": 59,
-      "state_codes_covered": 12
+      "state_codes_covered": 59
     },
     "2024": {
       "health_centers": 1359,
-      "health_centers_in_covered_states": 254,
+      "health_centers_in_covered_states": 1359,
       "state_codes": 59,
-      "state_codes_covered": 12
+      "state_codes_covered": 59
     },
     "2025": {
       "health_centers": 1356,
-      "health_centers_in_covered_states": 253,
+      "health_centers_in_covered_states": 1356,
       "state_codes": 59,
-      "state_codes_covered": 12
+      "state_codes_covered": 59
     }
   },
   "years": [

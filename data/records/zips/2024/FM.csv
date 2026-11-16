@@ -1,0 +1,13 @@
+year,health_center,sheet_row,zip,zip_type,uninsured_as_published,uninsured_mark,medicaid_chip_other_public_as_published,medicaid_chip_other_public_mark,medicare_as_published,medicare_mark,private_as_published,private_mark,total_as_published,total_mark
+2024,091920,79802,-,Other ZIP Codes,-,no_entry,-,no_entry,-,no_entry,-,no_entry,-,no_entry
+2024,091920,79803,-,Unknown Residence,-,no_entry,-,no_entry,-,no_entry,-,no_entry,-,no_entry
+2024,091920,79804,96941,ZipCode,4690,,3704,,-,no_entry,-,no_entry,8394,
+2024,0925390,81126,-,Other ZIP Codes,0,,0,,0,,0,,0,
+2024,0925390,81127,96943,ZipCode,3517,,1039,,0,,0,,4556,
+2024,0925390,81128,-,Unknown Residence,0,,0,,0,,0,,0,
+2024,11E01249,97781,-,Other ZIP Codes,0,,0,,0,,0,,0,
+2024,11E01249,97782,96942,ZipCode,4039,,721,,0,,0,,4760,
+2024,11E01249,97783,-,Unknown Residence,0,,0,,0,,0,,0,
+2024,11E01386,97784,96944,ZipCode,1737,,324,,-,no_entry,-,no_entry,2061,
+2024,11E01386,97785,-,Other ZIP Codes,17,,--,withheld_small,-,no_entry,-,no_entry,20,
+2024,11E01386,97786,-,Unknown Residence,-,no_entry,-,no_entry,-,no_entry,-,no_entry,-,no_entry

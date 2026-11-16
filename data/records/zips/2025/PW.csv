@@ -1,0 +1,4 @@
+year,health_center,sheet_row,zip,zip_type,uninsured_as_published,uninsured_mark,medicaid_chip_other_public_as_published,medicaid_chip_other_public_mark,medicare_as_published,medicare_mark,private_as_published,private_mark,total_as_published,total_mark
+2025,090730,77130,-,Other ZIP Codes,-,no_entry,-,no_entry,-,no_entry,-,no_entry,-,no_entry
+2025,090730,77131,96940,ZipCode,12979,,0,,0,,925,,13904,
+2025,090730,77132,-,Unknown Residence,-,no_entry,-,no_entry,-,no_entry,-,no_entry,-,no_entry

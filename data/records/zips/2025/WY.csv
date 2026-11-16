@@ -1,0 +1,91 @@
+year,health_center,sheet_row,zip,zip_type,uninsured_as_published,uninsured_mark,medicaid_chip_other_public_as_published,medicaid_chip_other_public_mark,medicare_as_published,medicare_mark,private_as_published,private_mark,total_as_published,total_mark
+2025,0814640,74270,82007,ZipCode,231,,178,,254,,332,,995,
+2025,0814640,74271,82001,ZipCode,192,,128,,260,,327,,907,
+2025,0814640,74272,82009,ZipCode,85,,48,,127,,200,,460,
+2025,0814640,74273,82082,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small
+2025,0814640,74274,-,Other ZIP Codes,20,,--,withheld_small,23,,29,,77,
+2025,0814640,74275,-,Unknown Residence,--,withheld_small,0,,0,,--,withheld_small,--,withheld_small
+2025,0814640,74276,82201,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small
+2025,0814640,74277,82053,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,26,
+2025,0814640,74278,82050,ZipCode,--,withheld_small,0,,0,,--,withheld_small,--,withheld_small
+2025,0814640,74279,82054,ZipCode,--,withheld_small,0,,--,withheld_small,--,withheld_small,17,
+2025,0814640,74280,82003,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,37,
+2025,083970,74920,82602,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,16,
+2025,083970,74921,82609,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,21,
+2025,083970,74922,-,Unknown Residence,0,,0,,0,,0,,0,
+2025,083970,74923,82604,ZipCode,26,,--,withheld_small,--,withheld_small,--,withheld_small,41,
+2025,083970,74924,82601,ZipCode,201,,28,,16,,30,,275,
+2025,083970,74925,-,Other ZIP Codes,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,19,
+2025,084620,74949,-,Other ZIP Codes,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,24,
+2025,084620,74950,82009,ZipCode,22,,--,withheld_small,--,withheld_small,--,withheld_small,45,
+2025,084620,74951,-,Unknown Residence,-,no_entry,-,no_entry,-,no_entry,-,no_entry,-,no_entry
+2025,084620,74952,82007,ZipCode,35,,18,,--,withheld_small,--,withheld_small,79,
+2025,084620,74953,82001,ZipCode,92,,25,,--,withheld_small,28,,157,
+2025,086120,75026,82609,ZipCode,441,,641,,312,,1951,,3345,
+2025,086120,75027,82605,ZipCode,19,,21,,--,withheld_small,62,,117,
+2025,086120,75028,82443,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,22,
+2025,086120,75029,82901,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,19,
+2025,086120,75030,82701,ZipCode,0,,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small
+2025,086120,75031,82637,ZipCode,43,,73,,35,,184,,335,
+2025,086120,75032,82718,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,16,
+2025,086120,75033,-,Unknown Residence,--,withheld_small,0,,0,,0,,--,withheld_small
+2025,086120,75034,82635,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,32,
+2025,086120,75035,82515,ZipCode,--,withheld_small,38,,--,withheld_small,30,,79,
+2025,086120,75036,82513,ZipCode,66,,66,,364,,547,,1043,
+2025,086120,75037,82514,ZipCode,--,withheld_small,139,,--,withheld_small,--,withheld_small,161,
+2025,086120,75038,82510,ZipCode,--,withheld_small,--,withheld_small,0,,--,withheld_small,21,
+2025,086120,75039,82225,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small
+2025,086120,75040,82523,ZipCode,19,,24,,24,,57,,124,
+2025,086120,75041,82642,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,25,
+2025,086120,75042,82601,ZipCode,760,,956,,318,,2108,,4142,
+2025,086120,75043,82520,ZipCode,41,,207,,46,,329,,623,
+2025,086120,75044,-,Other ZIP Codes,129,,26,,60,,262,,477,
+2025,086120,75045,82732,ZipCode,--,withheld_small,--,withheld_small,0,,--,withheld_small,--,withheld_small
+2025,086120,75046,82604,ZipCode,484,,647,,272,,1661,,3064,
+2025,086120,75047,82649,ZipCode,--,withheld_small,18,,22,,33,,85,
+2025,086120,75048,82501,ZipCode,289,,525,,523,,1223,,2560,
+2025,086120,75049,82009,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small
+2025,086120,75050,82801,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small
+2025,086120,75051,82636,ZipCode,119,,226,,80,,539,,964,
+2025,086120,75052,82516,ZipCode,--,withheld_small,--,withheld_small,17,,26,,64,
+2025,086120,75053,82602,ZipCode,25,,31,,16,,40,,112,
+2025,086120,75054,82716,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small
+2025,086120,75055,82201,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small
+2025,086120,75056,82620,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,19,,32,
+2025,086120,75057,82644,ZipCode,58,,121,,47,,231,,457,
+2025,086120,75058,82643,ZipCode,--,withheld_small,17,,--,withheld_small,36,,66,
+2025,086120,75059,82524,ZipCode,--,withheld_small,18,,--,withheld_small,--,withheld_small,24,
+2025,086120,75060,82512,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,36,
+2025,086120,75061,82301,ZipCode,21,,--,withheld_small,0,,--,withheld_small,26,
+2025,086120,75062,82633,ZipCode,45,,22,,19,,88,,174,
+2025,08E01122,75484,82635,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,18,
+2025,08E01122,75485,82003,ZipCode,--,withheld_small,--,withheld_small,35,,28,,76,
+2025,08E01122,75486,82718,ZipCode,--,withheld_small,0,,--,withheld_small,--,withheld_small,--,withheld_small
+2025,08E01122,75487,82070,ZipCode,200,,88,,118,,471,,877,
+2025,08E01122,75488,82082,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,30,
+2025,08E01122,75489,82637,ZipCode,18,,--,withheld_small,25,,21,,72,
+2025,08E01122,75490,82009,ZipCode,118,,98,,185,,428,,829,
+2025,08E01122,75491,82331,ZipCode,--,withheld_small,0,,--,withheld_small,--,withheld_small,--,withheld_small
+2025,08E01122,75492,82604,ZipCode,298,,330,,435,,557,,1620,
+2025,08E01122,75493,82201,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,24,
+2025,08E01122,75494,82643,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,33,
+2025,08E01122,75495,82636,ZipCode,83,,83,,96,,100,,362,
+2025,08E01122,75496,82007,ZipCode,285,,236,,230,,479,,1230,
+2025,08E01122,75497,82501,ZipCode,--,withheld_small,0,,--,withheld_small,--,withheld_small,16,
+2025,08E01122,75498,82644,ZipCode,66,,67,,88,,84,,305,
+2025,08E01122,75499,-,Other ZIP Codes,83,,30,,79,,177,,369,
+2025,08E01122,75500,82605,ZipCode,--,withheld_small,--,withheld_small,27,,28,,80,
+2025,08E01122,75501,-,Unknown Residence,0,,0,,0,,0,,0,
+2025,08E01122,75502,82001,ZipCode,351,,200,,320,,717,,1588,
+2025,08E01122,75503,82072,ZipCode,193,,116,,119,,411,,839,
+2025,08E01122,75504,82073,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,18,,44,
+2025,08E01122,75505,82050,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,26,
+2025,08E01122,75506,82609,ZipCode,208,,207,,328,,409,,1152,
+2025,08E01122,75507,82601,ZipCode,490,,530,,713,,627,,2360,
+2025,08E01122,75508,82054,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,26,
+2025,08E01122,75509,82633,ZipCode,22,,--,withheld_small,--,withheld_small,26,,69,
+2025,08E01122,75510,82301,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,27,
+2025,08E01122,75511,82602,ZipCode,25,,24,,43,,25,,117,
+2025,08E01122,75512,82329,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small
+2025,08E01122,75513,82053,ZipCode,--,withheld_small,--,withheld_small,20,,16,,59,
+2025,08E01122,75514,82327,ZipCode,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small

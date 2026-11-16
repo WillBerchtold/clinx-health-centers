@@ -1,0 +1,4 @@
+year,health_center,sheet_row,zip,zip_type,uninsured_as_published,uninsured_mark,medicaid_chip_other_public_as_published,medicaid_chip_other_public_mark,medicare_as_published,medicare_mark,private_as_published,private_mark,total_as_published,total_mark
+2022,090730,76429,-,Unknown Residence,0,,0,,0,,0,,0,
+2022,090730,76430,96940,ZipCode,12889,,0,,0,,795,,13684,
+2022,090730,76431,-,Other ZIP Codes,0,,0,,0,,0,,0,

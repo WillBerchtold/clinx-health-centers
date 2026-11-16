@@ -1,0 +1,13 @@
+year,health_center,sheet_row,zip,zip_type,uninsured_as_published,uninsured_mark,medicaid_chip_other_public_as_published,medicaid_chip_other_public_mark,medicare_as_published,medicare_mark,private_as_published,private_mark,total_as_published,total_mark
+2021,091920,77403,96941,ZipCode,4913,,-,no_entry,-,no_entry,5138,,10051,
+2021,091920,77404,-,Other ZIP Codes,-,no_entry,-,no_entry,-,no_entry,-,no_entry,-,no_entry
+2021,091920,77405,-,Unknown Residence,-,no_entry,-,no_entry,-,no_entry,-,no_entry,-,no_entry
+2021,0925390,79105,-,Unknown Residence,0,,0,,0,,0,,0,
+2021,0925390,79106,96943,ZipCode,3553,,0,,0,,627,,4180,
+2021,0925390,79107,-,Other ZIP Codes,0,,0,,0,,0,,0,
+2021,11E01249,95324,96942,ZipCode,4342,,594,,0,,--,withheld_small,4950,
+2021,11E01249,95325,-,Unknown Residence,0,,0,,0,,0,,0,
+2021,11E01249,95326,-,Other ZIP Codes,0,,0,,0,,0,,0,
+2021,11E01386,95327,-,Other ZIP Codes,--,withheld_small,--,withheld_small,0,,0,,--,withheld_small
+2021,11E01386,95328,96944,ZipCode,1337,,762,,0,,0,,2099,
+2021,11E01386,95329,-,Unknown Residence,-,no_entry,-,no_entry,-,no_entry,-,no_entry,-,no_entry

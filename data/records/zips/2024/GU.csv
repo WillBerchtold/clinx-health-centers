@@ -1,0 +1,15 @@
+year,health_center,sheet_row,zip,zip_type,uninsured_as_published,uninsured_mark,medicaid_chip_other_public_as_published,medicaid_chip_other_public_mark,medicare_as_published,medicare_mark,private_as_published,private_mark,total_as_published,total_mark
+2024,093530,83116,96932,ZipCode,141,,657,,--,withheld_small,100,,911,
+2024,093530,83117,96916,ZipCode,--,withheld_small,73,,--,withheld_small,--,withheld_small,104,
+2024,093530,83118,96928,ZipCode,19,,172,,--,withheld_small,37,,232,
+2024,093530,83119,96931,ZipCode,199,,708,,16,,105,,1028,
+2024,093530,83120,96921,ZipCode,253,,1418,,20,,153,,1844,
+2024,093530,83121,96923,ZipCode,17,,80,,--,withheld_small,--,withheld_small,113,
+2024,093530,83122,-,Other ZIP Codes,--,withheld_small,0,,0,,--,withheld_small,--,withheld_small
+2024,093530,83123,96913,ZipCode,159,,542,,--,withheld_small,80,,786,
+2024,093530,83124,96929,ZipCode,382,,1672,,36,,221,,2311,
+2024,093530,83125,-,Unknown Residence,52,,37,,--,withheld_small,--,withheld_small,103,
+2024,093530,83126,96912,ZipCode,--,withheld_small,--,withheld_small,0,,--,withheld_small,22,
+2024,093530,83127,96917,ZipCode,--,withheld_small,49,,0,,--,withheld_small,78,
+2024,093530,83128,96910,ZipCode,20,,111,,0,,--,withheld_small,140,
+2024,093530,83129,96915,ZipCode,112,,637,,21,,144,,914,

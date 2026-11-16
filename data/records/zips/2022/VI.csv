@@ -1,0 +1,21 @@
+year,health_center,sheet_row,zip,zip_type,uninsured_as_published,uninsured_mark,medicaid_chip_other_public_as_published,medicaid_chip_other_public_mark,medicare_as_published,medicare_mark,private_as_published,private_mark,total_as_published,total_mark
+2022,025310,13730,00803,ZipCode,222,,552,,114,,210,,1098,
+2022,025310,13731,00805,ZipCode,66,,134,,43,,72,,315,
+2022,025310,13732,00831,ZipCode,72,,73,,--,withheld_small,17,,173,
+2022,025310,13733,-,Other ZIP Codes,--,withheld_small,--,withheld_small,--,withheld_small,--,withheld_small,28,
+2022,025310,13734,-,Unknown Residence,--,withheld_small,0,,0,,0,,--,withheld_small
+2022,025310,13735,00801,ZipCode,258,,689,,178,,209,,1334,
+2022,025310,13736,00802,ZipCode,915,,1988,,295,,433,,3631,
+2022,025310,13737,00804,ZipCode,86,,232,,40,,74,,432,
+2022,025310,13738,00830,ZipCode,28,,20,,--,withheld_small,--,withheld_small,56,
+2022,025320,13739,00824,ZipCode,27,,69,,19,,59,,174,
+2022,025320,13740,00841,ZipCode,199,,755,,263,,282,,1499,
+2022,025320,13741,00850,ZipCode,57,,210,,66,,50,,383,
+2022,025320,13742,00851,ZipCode,382,,1410,,484,,487,,2763,
+2022,025320,13743,00821,ZipCode,65,,184,,67,,98,,414,
+2022,025320,13744,00820,ZipCode,202,,708,,138,,188,,1236,
+2022,025320,13745,00823,ZipCode,211,,724,,203,,238,,1376,
+2022,025320,13746,00822,ZipCode,50,,121,,33,,52,,256,
+2022,025320,13747,00840,ZipCode,212,,1016,,192,,211,,1631,
+2022,025320,13748,-,Unknown Residence,--,withheld_small,0,,0,,0,,--,withheld_small
+2022,025320,13749,-,Other ZIP Codes,24,,--,withheld_small,--,withheld_small,50,,94,

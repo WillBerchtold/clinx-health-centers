@@ -45,6 +45,10 @@ def test_committed_coverage_of_2025_has_the_counts_of_hrsas_workbook() -> None:
         assert rows[state]["health_centers"] == count
         assert rows[state]["covered"] == "yes"
         assert state in document["covered_states"]
+    assert len(document["covered_states"]) == 59
+    assert document["totals"]["2025"]["state_codes_covered"] == 59
+    assert document["totals"]["2025"]["health_centers_in_covered_states"] == 1356
+    assert {r["verification"] for r in document["rows"]} == {"two_reads"}
 
 
 def test_committed_coverage_files_are_twins_in_the_order_of_year_and_code() -> None:
