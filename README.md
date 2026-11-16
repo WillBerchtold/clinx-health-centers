@@ -10,4 +10,36 @@ It has three parts. Each reads files a federal agency already offers for downloa
 | `funding` | Grants.gov and the Federal Register | HRSA's forecast and open funding opportunities, and federal documents with a comment deadline, by date |
 | `areas` | HRSA's daily files of shortage areas, underserved areas and health center sites | A small dated copy of each file, and a list of what changed since the copy before |
 
-The sections below are filled in as each part is finished.
+## How it is laid out
+
+Every part works in three steps, and each step is a folder.
+
+1. `raw/` holds the files exactly as downloaded. It is not kept in this repository, because the files name people (project directors, agency contacts, members of Congress).
+2. `snapshots/` holds only the fields on each part's written list. Nothing that names a person is on a list.
+3. `data/` holds the tables, built from the snapshots alone. Each part has a `check` command that rebuilds its tables and compares them with what is here.
+
+`sources/manifest.csv` lists every downloaded file with its address, the time it was retrieved and its SHA-256.
+
+## Each part in full
+
+- [Records](docs/records.md): what is kept from a workbook, HRSA's three marks, the small-count rule, the second read.
+- [Funding](docs/funding.md): what is kept from an opportunity and a document, how a date is read, what "estimated" means.
+- [Areas](docs/areas.md): what is kept from each file, how two copies are compared, what a date in the file does and does not say.
+
+## Running it
+
+It needs Python 3.12 and [uv](https://docs.astral.sh/uv/). Nothing else is installed.
+
+```
+uv sync
+uv run healthcenters fetch uds
+uv run healthcenters records snapshot
+uv run healthcenters records build
+uv run healthcenters records check
+```
+
+The other two parts follow the same pattern, with `funding` or `areas` in place of `records`. The downloader names itself "ClinX Open Data Reader", takes only files an agency offers for download, and stops when a site refuses it.
+
+## Licence
+
+The code is under the MIT licence (`LICENSE`). The tables are under CC BY 4.0 (`LICENSE-DATA`). The values in them are the agencies' own and are in the public domain.
