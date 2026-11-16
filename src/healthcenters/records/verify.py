@@ -7,9 +7,13 @@ text; a cell the snapshot blanked (typed free text, a text in a number column) i
 so is not compared. A cell ClinX withheld is checked the other way round: LibreOffice must show
 a whole number from 1 to 15 there.
 
+The count of health centers per state (``state_counts.csv``) is checked the same way: the rows
+of LibreOffice's HealthCenterInfo file are counted by their state text, and every state must
+have the same count in both reads.
+
 LibreOffice is started once per workbook, with its output in a folder outside the repository.
-The result is ``snapshots/uds/<year>/verification.json``: counts per sheet and every cell where
-the two reads differ, with both texts.
+The result is ``snapshots/uds/<year>/verification.json``: counts per sheet, every cell where
+the two reads differ, with both texts, and the same for the state counts.
 """
 
 from __future__ import annotations
@@ -18,13 +22,19 @@ import csv
 import re
 import subprocess
 import sys
+from collections import Counter
 from collections.abc import Iterator
 from dataclasses import dataclass
 from pathlib import Path
 
 from healthcenters.common import json_bytes, read_csv, write_if_changed
 from healthcenters.records import rules
-from healthcenters.records.snapshot import SnapshotError, snapshot_dir, workbook_path
+from healthcenters.records.snapshot import (
+    STATE_COUNTS_FILE,
+    SnapshotError,
+    snapshot_dir,
+    workbook_path,
+)
 from healthcenters.records.workbook import column_index, column_letters
 
 SOFFICE = "/Applications/LibreOffice.app/Contents/MacOS/soffice"
@@ -139,6 +149,40 @@ def _difference(sheet: str, row: int, column: int, mine: str, theirs: str) -> di
     }
 
 
+def compare_state_counts(
+    counts: list[dict[str, str]], grid: list[list[str]]
+) -> tuple[dict[str, int], list[dict[str, object]]]:
+    """Count LibreOffice's HealthCenterInfo rows by state and compare with the snapshot's counts.
+
+    A row counts when its health center ID is not empty. Return how many states were compared
+    and agreed, and every state whose count differs, with both counts (``None`` where a read
+    has no row for that state).
+    """
+    header = grid[0] if grid else []
+    if "BHCMISID" not in header or "HealthCenterState" not in header:
+        raise VerifyError("LibreOffice's HealthCenterInfo file has no ID or state column")
+    id_index = header.index("BHCMISID")
+    state_index = header.index("HealthCenterState")
+    theirs: Counter[str] = Counter()
+    for row in grid[1:]:
+        if id_index < len(row) and row[id_index] != "":
+            theirs[row[state_index] if state_index < len(row) else ""] += 1
+    mine = {c["state"]: int(c["health_centers"]) for c in counts}
+    states = sorted(set(mine) | set(theirs))
+    differences: list[dict[str, object]] = [
+        {"state": state, "this_reader": mine.get(state), "libreoffice": theirs.get(state)}
+        for state in states
+        if mine.get(state) != theirs.get(state)
+    ]
+    summary = {
+        "states_compared": len(states),
+        "states_agreed": len(states) - len(differences),
+        "health_centers_counted_by_this_reader": sum(mine.values()),
+        "health_centers_counted_by_libreoffice": sum(theirs.values()),
+    }
+    return summary, differences
+
+
 def _snapshot_rows(path: Path) -> Iterator[tuple[int, dict[str, str]]]:
     for values in read_csv(path):
         yield int(values["sheet_row"]), values
@@ -163,6 +207,9 @@ def compare_year(root: Path, year: int, csv_dir: Path, version: str) -> dict[str
         sheets[sheet] = _compare(
             _snapshot_rows(here / file), grid_for(sheet), positions, sheet, differences
         )
+    state_summary, state_differences = compare_state_counts(
+        read_csv(here / STATE_COUNTS_FILE), grid_for(rules.INFO_SHEET)
+    )
     for sheet in rules.TABLE_SHEETS:
         positions = _letters_by_name(columns, sheet)
         sheets[sheet] = _compare(
@@ -180,7 +227,9 @@ def compare_year(root: Path, year: int, csv_dir: Path, version: str) -> dict[str
         "method": (
             "Each sheet was converted to CSV by LibreOffice and every text cell of the snapshot "
             "was compared with the same row and column of its CSV. A cell ClinX withheld must "
-            "show a whole number from 1 to 15 in LibreOffice's text."
+            "show a whole number from 1 to 15 in LibreOffice's text. The health centers of each "
+            "state were counted in LibreOffice's HealthCenterInfo file and compared with the "
+            "snapshot's count for that state."
         ),
         "sheets": {
             name: {
@@ -192,6 +241,8 @@ def compare_year(root: Path, year: int, csv_dir: Path, version: str) -> dict[str
             for name, c in sorted(sheets.items())
         },
         "differences": differences,
+        "state_counts": state_summary,
+        "state_count_differences": state_differences,
     }
 
 

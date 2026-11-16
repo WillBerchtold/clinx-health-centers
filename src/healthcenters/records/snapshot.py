@@ -15,10 +15,13 @@ What is written for a year:
 ``sites.csv``          the kept columns of HealthCenterSiteInfo for those health centers
 ``zips.csv``           HealthCenterZipCodes rows for those health centers
 ``tables/<Sheet>.csv`` each base table sheet, one row per health center, cells as published
+``state_counts.csv``   for every state code in HealthCenterInfo, how many health centers HRSA
+                       lists there. A code and a count, nothing else about those health centers.
 """
 
 from __future__ import annotations
 
+import re
 from collections import Counter
 from collections.abc import Callable, Iterable
 from dataclasses import dataclass, field
@@ -44,6 +47,9 @@ REFERENCE_STATES = "reference/records/states.csv"
 REFERENCE_KINDS = "reference/records/kinds.csv"
 WITHHELD_TOKEN = rules.WITHHELD_BY_CLINX
 MARK_STATEMENTS = ('"-" represents', '"--" represents', '"---" represents')
+STATE_CODE = re.compile(r"[A-Z]{2}")
+STATE_COUNTS_FILE = "state_counts.csv"
+STATE_COUNTS_HEADER = ("state", "health_centers")
 
 
 class SnapshotError(RuntimeError):
@@ -79,6 +85,7 @@ class Listing:
     unknown: list[str] = field(default_factory=list)
     columns: list[tuple[str, str, str, str]] = field(default_factory=list)
     rows_in_file: int = 0
+    state_counts: Counter[str] = field(default_factory=Counter)
 
 
 def _classify_columns(
@@ -111,7 +118,9 @@ def read_listing(
     """Read a listing sheet, keeping the listed columns of the rows ``wanted`` accepts.
 
     ``wanted`` is called with the row's BHCMISID and HealthCenterState text (the state is empty
-    for sheets without one). Dropped columns are counted by name, never copied.
+    for sheets without one). Dropped columns are counted by name, never copied. In a sheet with
+    a HealthCenterState column every row is counted under its state text, wanted or not; the
+    count is all that is kept of a row that is not wanted.
     """
     result: Listing | None = None
     id_index = state_index = -1
@@ -130,6 +139,8 @@ def read_listing(
             raise SnapshotError(f"{sheet} has no header row")
         result.rows_in_file += 1
         state = _text(row, state_index) if state_index >= 0 else ""
+        if state_index >= 0:
+            result.state_counts[state] += 1
         if not wanted(_text(row, id_index), state):
             continue
         result.rows.append((number, [_text(row, i) for i in kept_index]))
@@ -140,6 +151,21 @@ def read_listing(
     if result is None:
         raise SnapshotError(f"{sheet} is empty")
     return result
+
+
+def state_count_rows(counts: Counter[str]) -> list[tuple[str, int]]:
+    """Return ``(state code, health centers)`` in the order of the codes.
+
+    A state text that is not two capital letters stops the read: the count of a place cannot
+    be given without guessing which place a row belongs to.
+    """
+    for state in counts:
+        if STATE_CODE.fullmatch(state) is None:
+            raise SnapshotError(
+                f"{rules.INFO_SHEET}: {counts[state]} row(s) have the state text {state!r}, "
+                "which is not two capital letters"
+            )
+    return sorted(counts.items())
 
 
 def read_cover(wb: Workbook, year: int) -> dict[str, object]:
@@ -398,6 +424,23 @@ def _dropped_sheets(names: Iterable[str]) -> tuple[dict[str, str], list[str]]:
     return dropped, unknown
 
 
+def _listing_files(
+    out_dir: Path, info: Listing, sites: Listing, zips: Listing, zip_rows: list[list[str]]
+) -> dict[Path, bytes]:
+    """Return the files made from the three listing sheets, and the state counts."""
+    state_counts = state_count_rows(info.state_counts)
+    return {
+        out_dir / "health_centers.csv": csv_bytes(
+            ["sheet_row", *info.kept_header], [[n, *v] for n, v in info.rows]
+        ),
+        out_dir / "sites.csv": csv_bytes(
+            ["sheet_row", *sites.kept_header], [[n, *v] for n, v in sites.rows]
+        ),
+        out_dir / "zips.csv": csv_bytes(["sheet_row", *zips.kept_header], zip_rows),
+        out_dir / STATE_COUNTS_FILE: csv_bytes(STATE_COUNTS_HEADER, state_counts),
+    }
+
+
 def build_snapshot(root: Path, year: int, path: Path | None = None) -> dict[Path, bytes]:
     """Read a year's workbook and return the snapshot files (relative path to bytes)."""
     file = f"H80-{year}.xlsx"
@@ -461,13 +504,7 @@ def build_snapshot(root: Path, year: int, path: Path | None = None) -> dict[Path
             for e in entries
         ],
     )
-    files[out_dir / "health_centers.csv"] = csv_bytes(
-        ["sheet_row", *info.kept_header], [[n, *v] for n, v in info.rows]
-    )
-    files[out_dir / "sites.csv"] = csv_bytes(
-        ["sheet_row", *sites.kept_header], [[n, *v] for n, v in sites.rows]
-    )
-    files[out_dir / "zips.csv"] = csv_bytes(["sheet_row", *zips.kept_header], zip_rows)
+    files.update(_listing_files(out_dir, info, sites, zips, zip_rows))
     withheld_total = sum(o.withheld_total for o in outcomes.values())
     report = {
         "source": {
@@ -483,6 +520,7 @@ def build_snapshot(root: Path, year: int, path: Path | None = None) -> dict[Path
         "counts": {
             "health_centers_in_file": info.rows_in_file,
             "health_centers_kept": len(info.rows),
+            "state_codes_in_file": len(info.state_counts),
             "sites_in_file": sites.rows_in_file,
             "sites_kept": len(sites.rows),
             "zip_rows_in_file": zips.rows_in_file,

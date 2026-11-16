@@ -43,7 +43,15 @@ def _verify(args: argparse.Namespace) -> int:
         differences = result["differences"]
         assert isinstance(differences, list)  # noqa: S101
         print(f"{year}: {agreed} of {compared} cells agree; {len(differences)} difference(s)")
-        status = status or int(bool(differences))
+        state_counts = result["state_counts"]
+        assert isinstance(state_counts, dict)  # noqa: S101
+        state_differences = result["state_count_differences"]
+        assert isinstance(state_differences, list)  # noqa: S101
+        print(
+            f"{year}: {state_counts['states_agreed']} of {state_counts['states_compared']} "
+            f"state counts agree; {len(state_differences)} difference(s)"
+        )
+        status = status or int(bool(differences) or bool(state_differences))
     return status
 
 

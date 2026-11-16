@@ -13,6 +13,7 @@ Row order, table by table:
 ``zips.csv``            health_center, year, row in HRSA's ZIP sheet
 ``table_status.csv``    health_center, year, sheet
 ``line_comparison.csv`` first year, second year, uiid
+``coverage.csv``        year, state code
 """
 
 from __future__ import annotations
@@ -27,7 +28,7 @@ from typing import Any
 from healthcenters.common import DATA, SNAPSHOTS, csv_bytes, json_bytes, read_csv, write_if_changed
 from healthcenters.records import rules
 from healthcenters.records.kinds import Entry, classify, load_rules
-from healthcenters.records.snapshot import GROUP, REFERENCE_KINDS
+from healthcenters.records.snapshot import GROUP, REFERENCE_KINDS, STATE_COUNTS_FILE
 from healthcenters.records.sums import check_rule, layout_of, parse_rules
 from healthcenters.records.workbook import column_index
 
@@ -89,6 +90,7 @@ class YearData:
     kinds: dict[str, tuple[str, int]] = field(default_factory=dict)
     sheet_of: dict[str, str] = field(default_factory=dict)
     letter_of: dict[str, str] = field(default_factory=dict)
+    state_counts: dict[str, int] = field(default_factory=dict)
 
 
 def years_present(root: Path) -> list[int]:
@@ -129,6 +131,10 @@ def load_year(root: Path, year: int) -> YearData:
         tables={s: read_csv(here / "tables" / f"{s}.csv") for s in rules.TABLE_SHEETS},
         verification=verification,
     )
+    counts_path = here / STATE_COUNTS_FILE
+    if not counts_path.exists():
+        raise BuildError(f"the snapshot of {year} has no {STATE_COUNTS_FILE}; make it again")
+    data.state_counts = {r["state"]: int(r["health_centers"]) for r in read_csv(counts_path)}
     kind_rules = load_rules(root / REFERENCE_KINDS)
     seen = set(meta["hrsa_small_mark_uiids"])
     for entry in entries:
@@ -487,6 +493,72 @@ VERIFICATION_HEADER = (
 )
 
 
+COVERAGE_HEADER = ("year", "state", "health_centers", "covered", "verification")
+COVERAGE_NOTE = (
+    "For each year and each state or territory code in the HealthCenterInfo sheet of HRSA's "
+    "workbook: the number of health centers HRSA lists there, and whether the records in this "
+    "folder cover that state. Nothing else is kept about a health center in a state that is "
+    "not covered."
+)
+
+
+def _state_count_reads(data: YearData) -> dict[str, str]:
+    """Say for each state of a year whether its count was read twice with the same result."""
+    checked = data.verification is not None and "state_counts" in data.verification
+    differing: set[str] = set()
+    if data.verification is not None and checked:
+        differing = {str(d["state"]) for d in data.verification["state_count_differences"]}
+    return {
+        state: "two_reads" if checked and state not in differing else "one_read"
+        for state in data.state_counts
+    }
+
+
+def coverage_rows(years: list[YearData]) -> list[list[object]]:
+    """One row per year and state code: the health centers HRSA lists there, and if covered.
+
+    The rows are in the order of year and state code. For a covered state the count must
+    equal the number of health centers the snapshot kept for it.
+    """
+    rows: list[list[object]] = []
+    for data in years:
+        covered = set(data.meta["states_kept"])
+        kept = Counter(c["HealthCenterState"] for c in data.centers)
+        for state in sorted(covered | set(kept)):
+            if kept.get(state, 0) != data.state_counts.get(state, 0) or state not in covered:
+                raise BuildError(
+                    f"{data.year}: the snapshot keeps {kept.get(state, 0)} health center(s) "
+                    f"of {state} and its state count says {data.state_counts.get(state, 0)}"
+                )
+        reads = _state_count_reads(data)
+        for state, count in sorted(data.state_counts.items()):
+            rows.append([data.year, state, count, _yn(state in covered), reads[state]])
+    return rows
+
+
+def coverage_document(years: list[YearData], rows: list[list[object]]) -> dict[str, object]:
+    """Return the coverage file as a document: the rows, and the totals of each year."""
+    totals: dict[str, dict[str, int]] = {}
+    for data in years:
+        covered = set(data.meta["states_kept"])
+        totals[str(data.year)] = {
+            "state_codes": len(data.state_counts),
+            "state_codes_covered": len(covered & set(data.state_counts)),
+            "health_centers": sum(data.state_counts.values()),
+            "health_centers_in_covered_states": sum(
+                n for state, n in data.state_counts.items() if state in covered
+            ),
+        }
+    return {
+        "note": COVERAGE_NOTE,
+        "years": [d.year for d in years],
+        "latest_year": years[-1].year,
+        "covered_states": sorted(years[-1].meta["states_kept"]),
+        "totals": totals,
+        "rows": _table_for_json(COVERAGE_HEADER, rows),
+    }
+
+
 RULES_HEADER = ("year", "table_name", "direction", "total", "title", "parts", "status", "reason")
 DIFFERENCES_HEADER = (
     "year",
@@ -588,6 +660,9 @@ def build_all(root: Path) -> dict[Path, bytes]:
     rule_rows, difference_rows, sum_counts = sum_tables(years)
     files[OUT / "sum_rules.csv"] = csv_bytes(RULES_HEADER, rule_rows)
     files[OUT / "differences.csv"] = csv_bytes(DIFFERENCES_HEADER, difference_rows)
+    coverage = coverage_rows(years)
+    files[OUT / "coverage.csv"] = csv_bytes(COVERAGE_HEADER, coverage)
+    files[OUT / "coverage.json"] = json_bytes(coverage_document(years, coverage))
     for key, document in _center_documents(years, values, sites, zips, status).items():
         files[OUT / "centers" / f"{key}.json"] = json_bytes(document)
     files[OUT / "index.json"] = json_bytes(_index(years, values, files, sum_counts))
