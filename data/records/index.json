@@ -1,63 +1,278 @@
 {
   "files": {
     "centers/010030.json": 297570,
+    "centers/010040.json": 295135,
+    "centers/010060.json": 375409,
+    "centers/010070.json": 484051,
     "centers/010120.json": 290281,
+    "centers/010130.json": 248776,
+    "centers/010150.json": 376438,
     "centers/010160.json": 410291,
     "centers/010170.json": 467948,
+    "centers/010220.json": 363914,
     "centers/010330.json": 369122,
+    "centers/010340.json": 331356,
+    "centers/010380.json": 270270,
+    "centers/010450.json": 256477,
+    "centers/010460.json": 470329,
     "centers/010480.json": 348510,
+    "centers/010530.json": 275770,
+    "centers/010570.json": 292476,
     "centers/010580.json": 411647,
     "centers/010600.json": 581557,
+    "centers/010640.json": 401980,
     "centers/010700.json": 372173,
     "centers/010710.json": 467060,
     "centers/010720.json": 487336,
+    "centers/010760.json": 322400,
     "centers/010800.json": 468148,
+    "centers/010810.json": 372434,
     "centers/010830.json": 379573,
     "centers/010840.json": 285198,
+    "centers/010850.json": 287252,
     "centers/010860.json": 339459,
+    "centers/010980.json": 292510,
     "centers/011190.json": 351630,
     "centers/011210.json": 409300,
     "centers/0112210.json": 312367,
+    "centers/0112220.json": 338447,
+    "centers/0112230.json": 437706,
+    "centers/011230.json": 317837,
+    "centers/011260.json": 319192,
+    "centers/011270.json": 410071,
     "centers/011280.json": 405183,
     "centers/011430.json": 428278,
+    "centers/011440.json": 366074,
     "centers/0114410.json": 360088,
     "centers/011450.json": 270240,
     "centers/011460.json": 375900,
+    "centers/0115570.json": 279890,
+    "centers/011580.json": 346702,
     "centers/011640.json": 463918,
     "centers/011720.json": 309904,
     "centers/011820.json": 388391,
+    "centers/011830.json": 325600,
     "centers/011890.json": 397297,
     "centers/011930.json": 278315,
     "centers/011990.json": 312681,
     "centers/012010.json": 293140,
     "centers/012070.json": 360802,
+    "centers/012080.json": 894181,
     "centers/012120.json": 292240,
     "centers/012160.json": 376926,
     "centers/012230.json": 323917,
+    "centers/012410.json": 334796,
+    "centers/013240.json": 366403,
+    "centers/013250.json": 261661,
     "centers/013260.json": 313675,
+    "centers/013280.json": 316217,
+    "centers/013370.json": 349195,
+    "centers/013470.json": 287618,
     "centers/013600.json": 394827,
     "centers/013840.json": 354185,
     "centers/013900.json": 474804,
+    "centers/013970.json": 340730,
+    "centers/014060.json": 307087,
+    "centers/014580.json": 569693,
+    "centers/015110.json": 303523,
     "centers/015160.json": 325127,
+    "centers/015170.json": 318300,
+    "centers/019970.json": 296003,
+    "centers/019980.json": 362178,
+    "centers/01E00009.json": 331896,
+    "centers/01E00010.json": 308678,
+    "centers/01E00011.json": 273310,
+    "centers/01E00025.json": 285908,
     "centers/01E00040.json": 280765,
+    "centers/01E00051.json": 371016,
+    "centers/01E00069.json": 341087,
     "centers/01E00089.json": 351754,
     "centers/01E00090.json": 348437,
+    "centers/01E00228.json": 283544,
     "centers/01E00272.json": 254642,
+    "centers/01E01028.json": 354979,
+    "centers/01E01057.json": 275432,
+    "centers/01E01077.json": 331651,
+    "centers/01E01088.json": 282852,
+    "centers/01E01113.json": 362973,
     "centers/01E01166.json": 308214,
     "centers/01E01168.json": 515848,
-    "differences.csv": 5897,
-    "health-centers.csv": 30184,
-    "health-centers.json": 117695,
+    "centers/01E01210.json": 546316,
+    "centers/01E01212.json": 333359,
+    "centers/020010.json": 367890,
+    "centers/020020.json": 407157,
+    "centers/020070.json": 290489,
+    "centers/020110.json": 347684,
+    "centers/020130.json": 278800,
+    "centers/020160.json": 337061,
+    "centers/020180.json": 440105,
+    "centers/020390.json": 331019,
+    "centers/020490.json": 530821,
+    "centers/020500.json": 382633,
+    "centers/020560.json": 528910,
+    "centers/020620.json": 467695,
+    "centers/020710.json": 305397,
+    "centers/020800.json": 335852,
+    "centers/020870.json": 400796,
+    "centers/020930.json": 451865,
+    "centers/021080.json": 350500,
+    "centers/021200.json": 374038,
+    "centers/021210.json": 521276,
+    "centers/021230.json": 300804,
+    "centers/021240.json": 371906,
+    "centers/021270.json": 421601,
+    "centers/021280.json": 361773,
+    "centers/021300.json": 405334,
+    "centers/0213350.json": 544564,
+    "centers/021390.json": 610604,
+    "centers/021500.json": 330075,
+    "centers/021510.json": 1236493,
+    "centers/021520.json": 532186,
+    "centers/021610.json": 408151,
+    "centers/0216220.json": 349225,
+    "centers/021630.json": 521112,
+    "centers/021770.json": 251478,
+    "centers/0217710.json": 303601,
+    "centers/021790.json": 604902,
+    "centers/021830.json": 352418,
+    "centers/0218870.json": 827182,
+    "centers/0219440.json": 341630,
+    "centers/021960.json": 348926,
+    "centers/021980.json": 315722,
+    "centers/022070.json": 369942,
+    "centers/022110.json": 423669,
+    "centers/022120.json": 353002,
+    "centers/023480.json": 260117,
+    "centers/023600.json": 520072,
+    "centers/023710.json": 770457,
+    "centers/024260.json": 510048,
+    "centers/024270.json": 531213,
+    "centers/024490.json": 442078,
+    "centers/024580.json": 346924,
+    "centers/024690.json": 317707,
+    "centers/025500.json": 413344,
+    "centers/027000.json": 348013,
+    "centers/027260.json": 452313,
+    "centers/027670.json": 330118,
+    "centers/027710.json": 304923,
+    "centers/028210.json": 395394,
+    "centers/028480.json": 417735,
+    "centers/02E00026.json": 384367,
+    "centers/02E00027.json": 322517,
+    "centers/02E00028.json": 240285,
+    "centers/02E00053.json": 260491,
+    "centers/02E00091.json": 277654,
+    "centers/02E00093.json": 307936,
+    "centers/02E00100.json": 290738,
+    "centers/02E00291.json": 328110,
+    "centers/02E00340.json": 369975,
+    "centers/02E00487.json": 283561,
+    "centers/02E00488.json": 346784,
+    "centers/02E00509.json": 330598,
+    "centers/02E00510.json": 353844,
+    "centers/02E00511.json": 314659,
+    "centers/02E00696.json": 268273,
+    "centers/02E00868.json": 902039,
+    "centers/02E01036.json": 431428,
+    "centers/02E01074.json": 291733,
+    "centers/02E01108.json": 97815,
+    "centers/02E01143.json": 341363,
+    "centers/02E01157.json": 266926,
+    "centers/02E01163.json": 436234,
+    "centers/02E01165.json": 286202,
+    "centers/02E01173.json": 435600,
+    "centers/02E01217.json": 500374,
+    "centers/02E01239.json": 88130,
+    "centers/02E01282.json": 308794,
+    "centers/02E01283.json": 315104,
+    "centers/02E01377.json": 322601,
+    "centers/02E01399.json": 29439,
+    "centers/02E01476.json": 253161,
+    "centers/030130.json": 311684,
+    "centers/030150.json": 374706,
+    "centers/030220.json": 338865,
+    "centers/030290.json": 352587,
+    "centers/030340.json": 426966,
+    "centers/030440.json": 443655,
+    "centers/030480.json": 323765,
+    "centers/030560.json": 347071,
+    "centers/030750.json": 406481,
+    "centers/031160.json": 410374,
+    "centers/031220.json": 331619,
+    "centers/031260.json": 270920,
+    "centers/031270.json": 135654,
+    "centers/0314560.json": 289183,
+    "centers/031600.json": 353238,
+    "centers/031670.json": 461194,
+    "centers/031690.json": 334528,
+    "centers/031700.json": 474688,
+    "centers/0318380.json": 293049,
+    "centers/0318390.json": 312374,
+    "centers/0318400.json": 285551,
+    "centers/0318410.json": 385802,
+    "centers/0318420.json": 301028,
+    "centers/032220.json": 237612,
+    "centers/0322280.json": 276367,
+    "centers/0322290.json": 445838,
+    "centers/032230.json": 217254,
+    "centers/032300.json": 317206,
+    "centers/032430.json": 256047,
+    "centers/032440.json": 359074,
+    "centers/032560.json": 280394,
+    "centers/032700.json": 477849,
+    "centers/032750.json": 424108,
+    "centers/032900.json": 440397,
+    "centers/032960.json": 306340,
+    "centers/033010.json": 372816,
+    "centers/033090.json": 585734,
+    "centers/033180.json": 414038,
+    "centers/033200.json": 449390,
+    "centers/033770.json": 360175,
+    "centers/033780.json": 317108,
+    "centers/033930.json": 376561,
+    "centers/034060.json": 849446,
+    "centers/034140.json": 310497,
+    "centers/034230.json": 271961,
+    "centers/036640.json": 515318,
+    "centers/036670.json": 371656,
+    "centers/036820.json": 343597,
+    "centers/037020.json": 408827,
+    "centers/037030.json": 578306,
+    "centers/039840.json": 276064,
+    "centers/03E00037.json": 271907,
+    "centers/03E00038.json": 312838,
+    "centers/03E00060.json": 383583,
+    "centers/03E00099.json": 426513,
+    "centers/03E00144.json": 245978,
+    "centers/03E00227.json": 291249,
+    "centers/03E00324.json": 283293,
+    "centers/03E00360.json": 292964,
+    "centers/03E00493.json": 271097,
+    "centers/03E00494.json": 356870,
+    "centers/03E00495.json": 340277,
+    "centers/03E00504.json": 304721,
+    "centers/03E00505.json": 327930,
+    "centers/03E01047.json": 330089,
+    "centers/03E01049.json": 271146,
+    "centers/03E01064.json": 413644,
+    "centers/03E01107.json": 306336,
+    "centers/03E01182.json": 329474,
+    "centers/03E01218.json": 236579,
+    "coverage.csv": 7112,
+    "coverage.json": 42327,
+    "differences.csv": 41522,
+    "health-centers.csv": 171471,
+    "health-centers.json": 667566,
     "line_comparison.csv": 1138190,
     "lines.csv": 1109960,
     "lines.json": 2782303,
-    "notes.csv": 2002,
-    "sites.csv": 376019,
+    "notes.csv": 6789,
+    "sites.csv": 2948954,
     "sum_rules.csv": 16064,
-    "table_status.csv": 117942,
-    "values.csv": 15636614,
-    "verification.csv": 3001,
-    "zips.csv": 1610126
+    "table_status.csv": 680977,
+    "values.csv": 90369800,
+    "verification.csv": 3141,
+    "zips.csv": 8703710
   },
   "files_note": "Sizes in bytes of every other file in this folder.",
   "health_centers": [
@@ -67,9 +282,34 @@
       "state": "MA"
     },
     {
+      "key": "010040",
+      "name": "MAINE MOBILE HEALTH PROGRAM INC.",
+      "state": "ME"
+    },
+    {
+      "key": "010060",
+      "name": "FAIR HAVEN COMMUNITY HEALTH CLINIC, INC.",
+      "state": "CT"
+    },
+    {
+      "key": "010070",
+      "name": "CORNELL SCOTT HILL HEALTH CORPORATION",
+      "state": "CT"
+    },
+    {
       "key": "010120",
       "name": "CITY OF SPRINGFIELD, MASSACHUSETTS",
       "state": "MA"
+    },
+    {
+      "key": "010130",
+      "name": "CITY OF MANCHESTER NEW HAMPSHIRE",
+      "state": "NH"
+    },
+    {
+      "key": "010150",
+      "name": "COMMUNITY HEALTH CENTERS OF BURLINGTON, INC.",
+      "state": "VT"
     },
     {
       "key": "010160",
@@ -82,14 +322,49 @@
       "state": "MA"
     },
     {
+      "key": "010220",
+      "name": "GENERATIONS FAMILY HEALTH CENTER, INC.",
+      "state": "CT"
+    },
+    {
       "key": "010330",
       "name": "HILLTOWN COMMUNITY HEALTH CENTER, INC.",
       "state": "MA"
     },
     {
+      "key": "010340",
+      "name": "BUCKSPORT REGIONAL HEALTH CENTER",
+      "state": "ME"
+    },
+    {
+      "key": "010380",
+      "name": "REGIONAL MEDICAL CENTER AT LUBEC, INC.",
+      "state": "ME"
+    },
+    {
+      "key": "010450",
+      "name": "ISLANDS COMMUNITY MEDICAL SERVICES, INC",
+      "state": "ME"
+    },
+    {
+      "key": "010460",
+      "name": "HEALTHREACH COMMUNITY HEALTH CENTERS",
+      "state": "ME"
+    },
+    {
       "key": "010480",
       "name": "NORTHWEST COMMUNITY HEALTH CARE",
       "state": "RI"
+    },
+    {
+      "key": "010530",
+      "name": "FISH RIVER RURAL HEALTH",
+      "state": "ME"
+    },
+    {
+      "key": "010570",
+      "name": "EASTPORT HEALTH CARE, INC.",
+      "state": "ME"
     },
     {
       "key": "010580",
@@ -100,6 +375,11 @@
       "key": "010600",
       "name": "FENWAY COMMUNITY HEALTH CENTER, INC.",
       "state": "MA"
+    },
+    {
+      "key": "010640",
+      "name": "NORTHERN COUNTIES HEALTH CARE, INC.",
+      "state": "VT"
     },
     {
       "key": "010700",
@@ -117,9 +397,19 @@
       "state": "MA"
     },
     {
+      "key": "010760",
+      "name": "AMOSKEAG HEALTH",
+      "state": "NH"
+    },
+    {
       "key": "010800",
       "name": "FAMILY HEALTH CENTER OF WORCESTER, INC.",
       "state": "MA"
+    },
+    {
+      "key": "010810",
+      "name": "SOUTHWEST COMMUNITY HEALTH CENTER",
+      "state": "CT"
     },
     {
       "key": "010830",
@@ -132,9 +422,19 @@
       "state": "MA"
     },
     {
+      "key": "010850",
+      "name": "COOS COUNTY FAMILY HEALTH SERVICES, INC.",
+      "state": "NH"
+    },
+    {
       "key": "010860",
       "name": "NORTH SHORE COMMUNITY HEALTH, INC.",
       "state": "MA"
+    },
+    {
+      "key": "010980",
+      "name": "AMMONOOSUC COMMUNITY HEALTH SRVS, INC.",
+      "state": "NH"
     },
     {
       "key": "011190",
@@ -152,6 +452,31 @@
       "state": "RI"
     },
     {
+      "key": "0112220",
+      "name": "LITTLE RIVERS HEALTH CARE, INC",
+      "state": "VT"
+    },
+    {
+      "key": "0112230",
+      "name": "COMMUNITY HEALTH CENTERS OF THE RUTLAND REGION, INC",
+      "state": "VT"
+    },
+    {
+      "key": "011230",
+      "name": "SACOPEE VALLEY HEALTH CENTER",
+      "state": "ME"
+    },
+    {
+      "key": "011260",
+      "name": "COMMUNITY HEALTH SERVICES, INC",
+      "state": "CT"
+    },
+    {
+      "key": "011270",
+      "name": "OPTIMUS HEALTH CARE, INC.",
+      "state": "CT"
+    },
+    {
       "key": "011280",
       "name": "NEW ENGLAND HOSPITAL DBA DIMOCK CHC",
       "state": "MA"
@@ -160,6 +485,11 @@
       "key": "011430",
       "name": "LYNN COMMUNITY HEALTH CENTER, INC.",
       "state": "MA"
+    },
+    {
+      "key": "011440",
+      "name": "NE WASHINGTON CTY CMTY HEALTH, INC. DBA THE HEALTH CENTER",
+      "state": "VT"
     },
     {
       "key": "0114410",
@@ -177,6 +507,16 @@
       "state": "MA"
     },
     {
+      "key": "0115570",
+      "name": "PINES HEALTH SERVICES",
+      "state": "ME"
+    },
+    {
+      "key": "011580",
+      "name": "LAMPREY HEALTH CARE",
+      "state": "NH"
+    },
+    {
       "key": "011640",
       "name": "MANET COMMUNITY HEALTH CENTER, INC.",
       "state": "MA"
@@ -190,6 +530,11 @@
       "key": "011820",
       "name": "THUNDERMIST HEALTH CENTER",
       "state": "RI"
+    },
+    {
+      "key": "011830",
+      "name": "CHARTER OAK HEALTH CENTER, INC.",
+      "state": "CT"
     },
     {
       "key": "011890",
@@ -217,6 +562,11 @@
       "state": "MA"
     },
     {
+      "key": "012080",
+      "name": "COMMUNITY HEALTH CENTER, INC.",
+      "state": "CT"
+    },
+    {
       "key": "012120",
       "name": "HEALTHFIRST FAMILY CARE CENTER, INC.",
       "state": "MA"
@@ -232,9 +582,39 @@
       "state": "RI"
     },
     {
+      "key": "012410",
+      "name": "STAYWELL HEALTH CARE, INC.",
+      "state": "CT"
+    },
+    {
+      "key": "013240",
+      "name": "KATAHDIN VALLEY HEALTH CENTER",
+      "state": "ME"
+    },
+    {
+      "key": "013250",
+      "name": "HARRINGTON FAMILY HEALTH CENTER",
+      "state": "ME"
+    },
+    {
       "key": "013260",
       "name": "COMM HLTH CNTR OF FRANKLIN COUNTY, INC.",
       "state": "MA"
+    },
+    {
+      "key": "013280",
+      "name": "DFD RUSSELL MEDICAL CENTER",
+      "state": "ME"
+    },
+    {
+      "key": "013370",
+      "name": "FIRST CHOICE HEALTH CENTERS, INC.",
+      "state": "CT"
+    },
+    {
+      "key": "013470",
+      "name": "ST. CROIX REGIONAL FAMILY HEALTH CENTER",
+      "state": "ME"
     },
     {
       "key": "013600",
@@ -252,14 +632,79 @@
       "state": "MA"
     },
     {
+      "key": "013970",
+      "name": "RICHFORD HEALTH CENTER, INC.",
+      "state": "VT"
+    },
+    {
+      "key": "014060",
+      "name": "HEALTH FIRST FAMILY CARE CENTER, INC.",
+      "state": "NH"
+    },
+    {
+      "key": "014580",
+      "name": "PENOBSCOT COMMUNITY HEALTH CENTER, INC.",
+      "state": "ME"
+    },
+    {
+      "key": "015110",
+      "name": "HEALTH ACCESS NETWORK, INC.",
+      "state": "ME"
+    },
+    {
       "key": "015160",
       "name": "EAST BAY COMMUNITY ACTION PROGRAM",
       "state": "RI"
     },
     {
+      "key": "015170",
+      "name": "SEBASTICOOK FAMILY DOCTORS",
+      "state": "ME"
+    },
+    {
+      "key": "019970",
+      "name": "YORK COUNTY COMMUNITY ACTION CORPORATION",
+      "state": "ME"
+    },
+    {
+      "key": "019980",
+      "name": "GREATER SEACOAST COMMUNITY HEALTH",
+      "state": "NH"
+    },
+    {
+      "key": "01E00009",
+      "name": "COMMUNITY HEALTH & WELLNESS CENTER OF GREATER TORRINGTON",
+      "state": "CT"
+    },
+    {
+      "key": "01E00010",
+      "name": "CONNECTICUT INSTITUTE FOR COMMUNITIES, INC.",
+      "state": "CT"
+    },
+    {
+      "key": "01E00011",
+      "name": "NORWALK COMMUNITY HEALTH CENTER, INC.",
+      "state": "CT"
+    },
+    {
+      "key": "01E00025",
+      "name": "HARBOR HOMES, INC",
+      "state": "NH"
+    },
+    {
       "key": "01E00040",
       "name": "TRI-COUNTY COMMUNITY ACTION AGENCY",
       "state": "RI"
+    },
+    {
+      "key": "01E00051",
+      "name": "SPRINGFIELD MEDICAL CARE SYSTEM DBA NORTH STAR HEALTH",
+      "state": "VT"
+    },
+    {
+      "key": "01E00069",
+      "name": "LAMOILLE HEALTH PARTNERS, INC.",
+      "state": "VT"
     },
     {
       "key": "01E00089",
@@ -272,9 +717,39 @@
       "state": "MA"
     },
     {
+      "key": "01E00228",
+      "name": "FAMILY CENTERS INC.",
+      "state": "CT"
+    },
+    {
       "key": "01E00272",
       "name": "ISLAND HEALTH INC",
       "state": "MA"
+    },
+    {
+      "key": "01E01028",
+      "name": "PORTLAND COMMUNITY HEALTH CENTER",
+      "state": "ME"
+    },
+    {
+      "key": "01E01057",
+      "name": "BATTENKILL VALLEY HEALTH CENTER, INC.",
+      "state": "VT"
+    },
+    {
+      "key": "01E01077",
+      "name": "MID-STATE HEALTH CENTER",
+      "state": "NH"
+    },
+    {
+      "key": "01E01088",
+      "name": "FIVE-TOWN HEALTH ALLIANCE, INC.",
+      "state": "VT"
+    },
+    {
+      "key": "01E01113",
+      "name": "GIFFORD HEALTH CARE, INC.",
+      "state": "VT"
     },
     {
       "key": "01E01166",
@@ -285,6 +760,811 @@
       "key": "01E01168",
       "name": "HARVARD STREET NEIGHBORHOOD HEALTH CENTER INC",
       "state": "MA"
+    },
+    {
+      "key": "01E01210",
+      "name": "WHEELER CLINIC, INC. THE",
+      "state": "CT"
+    },
+    {
+      "key": "01E01212",
+      "name": "UNITED COMMUNITY AND FAMILY SERVICES INC",
+      "state": "CT"
+    },
+    {
+      "key": "020010",
+      "name": "NEIGHBORHOOD HEALTH CENTER OF WNY, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "020020",
+      "name": "CARE FOR THE HOMELESS",
+      "state": "NY"
+    },
+    {
+      "key": "020070",
+      "name": "HENRY J AUSTIN HEALTH CENTER INC",
+      "state": "NJ"
+    },
+    {
+      "key": "020110",
+      "name": "WHITNEY M. YOUNG, JR. COMMUNITY HEALTH CENTER COMMUNITY BOARD, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "020130",
+      "name": "HERITAGE HEALTH AND HOUSING, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "020160",
+      "name": "SYRACUSE COMMUNITY HEALTH CENTER, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "020180",
+      "name": "OAK ORCHARD COMMUNITY HEALTH CENTER, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "020390",
+      "name": "EAST HARLEM COUNCIL FOR HUMAN SERVICES, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "020490",
+      "name": "WILLIAM F. RYAN COMMUNITY HEALTH CENTER, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "020500",
+      "name": "NEWARK COMMUNITY HEALTH CENTERS, INC.",
+      "state": "NJ"
+    },
+    {
+      "key": "020560",
+      "name": "MOSAIC HEALTH, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "020620",
+      "name": "CORNERSTONE FAMILY HEALTHCARE",
+      "state": "NY"
+    },
+    {
+      "key": "020710",
+      "name": "CITY OF NEWARK",
+      "state": "NJ"
+    },
+    {
+      "key": "020800",
+      "name": "MONTEFIORE MEDICAL CENTER",
+      "state": "NY"
+    },
+    {
+      "key": "020870",
+      "name": "NORTHERN OSWEGO COUNTY HEALTH SERVICES, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "020930",
+      "name": "SOUTHERN JERSEY FAMILY",
+      "state": "NJ"
+    },
+    {
+      "key": "021080",
+      "name": "SETTLEMENT HEALTH AND MEDICAL SERVICES, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "021200",
+      "name": "BETANCES HEALTH CENTER",
+      "state": "NY"
+    },
+    {
+      "key": "021210",
+      "name": "OPPORTUNITY DEVELOPMENT ASSOCIATION, ODA PRIMARY CARE HEALTH CENTER",
+      "state": "NY"
+    },
+    {
+      "key": "021230",
+      "name": "NEIGHBORHOOD HEALTH SERVICES CORPORATION, INC.",
+      "state": "NJ"
+    },
+    {
+      "key": "021240",
+      "name": "FAMILY HEALTH NETWORK OF CENTRAL NEW YORK, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "021270",
+      "name": "COMMUNITY HEALTH CARE, INC.",
+      "state": "NJ"
+    },
+    {
+      "key": "021280",
+      "name": "CAMCARE HEALTH CORPORATION",
+      "state": "NJ"
+    },
+    {
+      "key": "021300",
+      "name": "PATERSON COMMUNITY HEALTH CENTER, INC.",
+      "state": "NJ"
+    },
+    {
+      "key": "0213350",
+      "name": "ZUFALL HEALTH CENTER, INC.",
+      "state": "NJ"
+    },
+    {
+      "key": "021390",
+      "name": "CHARLES B. WANG COMMUNITY HEALTH CENTER, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "021500",
+      "name": "MOUNT VERNON NEIGHBORHOOD HEALTH CENTER",
+      "state": "NY"
+    },
+    {
+      "key": "021510",
+      "name": "SUN RIVER HEALTH, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "021520",
+      "name": "OPEN DOOR FAMILY MEDICAL CENTER, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "021610",
+      "name": "MORRIS HEIGHTS HEALTH CENTER",
+      "state": "NY"
+    },
+    {
+      "key": "0216220",
+      "name": "OCEAN HEALTH INITIATIVES, INC.",
+      "state": "NJ"
+    },
+    {
+      "key": "021630",
+      "name": "COMMUNITY HEALTHCARE NETWORK, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "021770",
+      "name": "COVENANT HOUSE (UNDER 21)",
+      "state": "NY"
+    },
+    {
+      "key": "0217710",
+      "name": "METROPOLITAN FAMILY HEALTH NETWORK, INC",
+      "state": "NJ"
+    },
+    {
+      "key": "021790",
+      "name": "HUDSON HEADWATERS HEALTH NETWORK",
+      "state": "NY"
+    },
+    {
+      "key": "021830",
+      "name": "SCHENECTADY FAMILY HEALTH SERVICES, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "0218870",
+      "name": "SUNSET PARK HEALTH COUNCIL, INC",
+      "state": "NY"
+    },
+    {
+      "key": "0219440",
+      "name": "UNITED CEREBRAL PALSY ASSOCIATION OF THE NORTH COUNTRY, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "021960",
+      "name": "BROWNSVILLE COMMUNITY DEVELOPMENT CORP.",
+      "state": "NY"
+    },
+    {
+      "key": "021980",
+      "name": "BROOKLYN PLAZA MEDICAL CENTER, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "022070",
+      "name": "ANTHONY L. JORDAN HEALTH CORPORATION",
+      "state": "NY"
+    },
+    {
+      "key": "022110",
+      "name": "JOSEPH P. ADDABBO FAMILY HEALTH CENTER",
+      "state": "NY"
+    },
+    {
+      "key": "022120",
+      "name": "BEDFORD STUYVESANT FAMILY HEALTH CENTER, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "023480",
+      "name": "ALLIANCE COMMUNITY HEALTHCARE, INC.",
+      "state": "NJ"
+    },
+    {
+      "key": "023600",
+      "name": "URBAN HEALTH PLAN, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "023710",
+      "name": "THE INSTITUTE FOR FAMILY HEALTH",
+      "state": "NY"
+    },
+    {
+      "key": "024260",
+      "name": "BRONXCARE HEALTH INTEGRATED SERVICES SYSTEM INC.",
+      "state": "NY"
+    },
+    {
+      "key": "024270",
+      "name": "BRONX COMMUNITY HEALTH NETWORK, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "024490",
+      "name": "NORTH HUDSON COMMUNITY ACTION CORPORATION",
+      "state": "NJ"
+    },
+    {
+      "key": "024580",
+      "name": "PROJECT RENEWAL, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "024690",
+      "name": "COMMUNITY HEALTH CENTER OF BUFFALO, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "025500",
+      "name": "THE FLOATING HOSPITAL",
+      "state": "NY"
+    },
+    {
+      "key": "027000",
+      "name": "CENTRAL JERSEY MEDICAL CENTER INC.",
+      "state": "NJ"
+    },
+    {
+      "key": "027260",
+      "name": "REFUAH HEALTH CENTER",
+      "state": "NY"
+    },
+    {
+      "key": "027670",
+      "name": "VISITING NURSE ASSOCIATION OF CENTRAL JERSEY COMMUNITY HEALTH CENTER, INC.",
+      "state": "NJ"
+    },
+    {
+      "key": "027710",
+      "name": "ATLANTICARE HEALTH SERVICES",
+      "state": "NJ"
+    },
+    {
+      "key": "028210",
+      "name": "FINGER LAKES MIGRANT HEALTH CARE PROJECT",
+      "state": "NY"
+    },
+    {
+      "key": "028480",
+      "name": "DAMIAN FAMILY CARE CENTERS, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "02E00026",
+      "name": "LAKEWOOD RESOURCE AND REFERRAL CENTER, INC.",
+      "state": "NJ"
+    },
+    {
+      "key": "02E00027",
+      "name": "MONMOUTH FAMILY HEALTH CENTER",
+      "state": "NJ"
+    },
+    {
+      "key": "02E00028",
+      "name": "BEACON CHRISTIAN COMMUNITY HEALTH CENTER",
+      "state": "NY"
+    },
+    {
+      "key": "02E00053",
+      "name": "PROJECT H.O.P.E., INCORPORATED",
+      "state": "NJ"
+    },
+    {
+      "key": "02E00091",
+      "name": "COMMUNITY HEALTH CENTER OF RICHMOND, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "02E00093",
+      "name": "UPPER ROOM AIDS MINISTRY, INC. HEALTH CARE CENTER",
+      "state": "NY"
+    },
+    {
+      "key": "02E00100",
+      "name": "HEALTHCARE CHOICES NY, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "02E00291",
+      "name": "LA CASA DE SALUD, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "02E00340",
+      "name": "NORTH COUNTRY FAMILY HEALTH CENTER, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "02E00487",
+      "name": "AIZER HEALTH, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "02E00488",
+      "name": "SOUTHERN TIER COMMUNITY HEALTH CENTER NETWORK, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "02E00509",
+      "name": "EAST HILL FAMILY MEDICAL, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "02E00510",
+      "name": "EZRA MEDICAL CENTER",
+      "state": "NY"
+    },
+    {
+      "key": "02E00511",
+      "name": "THE CHAUTAUQUA CENTER",
+      "state": "NY"
+    },
+    {
+      "key": "02E00696",
+      "name": "JEWISH RENAISSANCE FOUNDATION INC., THE",
+      "state": "NJ"
+    },
+    {
+      "key": "02E00868",
+      "name": "NEW YORK CITY HEALTH AND HOSPITALS CORPORATION",
+      "state": "NY"
+    },
+    {
+      "key": "02E01036",
+      "name": "HOUSING WORKS HEALTH SERVICES III, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "02E01074",
+      "name": "JERICHO ROAD MINISTRIES, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "02E01108",
+      "name": "RUTGERS, THE STATE UNIVERSITY OF NEW JERSEY",
+      "state": "NJ"
+    },
+    {
+      "key": "02E01143",
+      "name": "UNION COMMUNITY HEALTH CENTER, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "02E01157",
+      "name": "COMMUNITY HEALTH INITIATIVES INC.",
+      "state": "NY"
+    },
+    {
+      "key": "02E01163",
+      "name": "COMMUNITY HEALTH PROJECT, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "02E01165",
+      "name": "SAINT JAMES HEALTH INC",
+      "state": "NJ"
+    },
+    {
+      "key": "02E01173",
+      "name": "APICHA COMMUNITY HEALTH CENTER",
+      "state": "NY"
+    },
+    {
+      "key": "02E01217",
+      "name": "VOCATIONAL INSTRUCTIONAL PROJECT COMMUNITY SERVICES, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "02E01239",
+      "name": "TRILLIUM HEALTH, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "02E01282",
+      "name": "OSBORN FAMILY HEALTH CENTER, INC., THE",
+      "state": "NJ"
+    },
+    {
+      "key": "02E01283",
+      "name": "UPSTATE FAMILY HEALTH CENTER, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "02E01377",
+      "name": "REGIONAL HEALTH REACH, INC.",
+      "state": "NY"
+    },
+    {
+      "key": "02E01399",
+      "name": "IRONBOUND COMMUNITY HEALTH CENTER INC.",
+      "state": "NJ"
+    },
+    {
+      "key": "02E01476",
+      "name": "RUTGERS, THE STATE UNIVERSITY OF NEW JERSEY",
+      "state": "NJ"
+    },
+    {
+      "key": "030130",
+      "name": "PARKWEST HEALTH SYSTEMS, INC.",
+      "state": "MD"
+    },
+    {
+      "key": "030150",
+      "name": "TOTAL HEALTH CARE, INC.",
+      "state": "MD"
+    },
+    {
+      "key": "030220",
+      "name": "BROAD TOP AREA MEDICAL CENTER, INC.",
+      "state": "PA"
+    },
+    {
+      "key": "030290",
+      "name": "HAMILTON HEALTH CENTER, INC.",
+      "state": "PA"
+    },
+    {
+      "key": "030340",
+      "name": "UNION COMMUNITY CARE",
+      "state": "PA"
+    },
+    {
+      "key": "030440",
+      "name": "PRIMARY CARE HEALTH SERVICES, INC",
+      "state": "PA"
+    },
+    {
+      "key": "030480",
+      "name": "B-K HEALTH CENTER, INC., D/B/A NEPA COMMUNITY HEALTH CARE",
+      "state": "PA"
+    },
+    {
+      "key": "030560",
+      "name": "RURAL HEALTH CORP. OF NORTHEASTERN PA",
+      "state": "PA"
+    },
+    {
+      "key": "030750",
+      "name": "EAST LIBERTY FAMILY HEALTH CARE CENTER",
+      "state": "PA"
+    },
+    {
+      "key": "031160",
+      "name": "FAMILY FIRST HEALTH CORPORATION",
+      "state": "PA"
+    },
+    {
+      "key": "031220",
+      "name": "NORTH PENN COMPREHENSIVE HEALTH SERVICES, INC",
+      "state": "PA"
+    },
+    {
+      "key": "031260",
+      "name": "SOUTHBRIDGE MED. ADVISORY COUNCIL, INC.",
+      "state": "DE"
+    },
+    {
+      "key": "031270",
+      "name": "FAMILY HEALTH CENTERS OF BALTIMORE, INC.",
+      "state": "MD"
+    },
+    {
+      "key": "0314560",
+      "name": "LA RED HEALTH CENTER, INC.",
+      "state": "DE"
+    },
+    {
+      "key": "031600",
+      "name": "TRI-STATE COMMUNITY HEALTH CENTER",
+      "state": "MD"
+    },
+    {
+      "key": "031670",
+      "name": "PUBLIC HEALTH MANAGEMENT CORPORATION",
+      "state": "PA"
+    },
+    {
+      "key": "031690",
+      "name": "HEALTH CARE FOR THE HOMELESS",
+      "state": "MD"
+    },
+    {
+      "key": "031700",
+      "name": "CENTERVILLE CLINICS INC",
+      "state": "PA"
+    },
+    {
+      "key": "0318380",
+      "name": "WESTERN MARYLAND HEALTH CARE CORPORATION",
+      "state": "MD"
+    },
+    {
+      "key": "0318390",
+      "name": "ESPERANZA HEALTH CENTER",
+      "state": "PA"
+    },
+    {
+      "key": "0318400",
+      "name": "THE SAYRE HEALTH CENTER",
+      "state": "PA"
+    },
+    {
+      "key": "0318410",
+      "name": "SQUIRREL HILL HEALTH CENTER",
+      "state": "PA"
+    },
+    {
+      "key": "0318420",
+      "name": "COMMUNITY OF HOPE",
+      "state": "DC"
+    },
+    {
+      "key": "032220",
+      "name": "COVENANT HOUSE, INC.",
+      "state": "PA"
+    },
+    {
+      "key": "0322280",
+      "name": "WEST CECIL HEALTH CENTER, INC.",
+      "state": "MD"
+    },
+    {
+      "key": "0322290",
+      "name": "WAYNE MEMORIAL COMMUNITY HEALTH CENTERS",
+      "state": "PA"
+    },
+    {
+      "key": "032230",
+      "name": "STO-ROX FAMILY HEALTH COUNCIL, INC.",
+      "state": "PA"
+    },
+    {
+      "key": "032300",
+      "name": "KEYSTONE RURAL HEALTH CONSORTIA, INC.",
+      "state": "PA"
+    },
+    {
+      "key": "032430",
+      "name": "GLENDALE AREA MEDICAL ASSOCIATION, INC.",
+      "state": "PA"
+    },
+    {
+      "key": "032440",
+      "name": "HYNDMAN AREA HEALTH CENTER, INC.",
+      "state": "PA"
+    },
+    {
+      "key": "032560",
+      "name": "SCRANTON PRIMARY HEALTH CARE CENTER, INC",
+      "state": "PA"
+    },
+    {
+      "key": "032700",
+      "name": "KEYSTONE RURAL HEALTH CENTER",
+      "state": "PA"
+    },
+    {
+      "key": "032750",
+      "name": "CHOPTANK COMMUNITY HEALTH SYSTEM, INC.",
+      "state": "MD"
+    },
+    {
+      "key": "032900",
+      "name": "DELAWARE VALLEY COMMUNITY HEALTH, INC",
+      "state": "PA"
+    },
+    {
+      "key": "032960",
+      "name": "WESTSIDE FAMILY HEALTHCARE, INC.",
+      "state": "DE"
+    },
+    {
+      "key": "033010",
+      "name": "THREE LOWER COUNTIES COMMUNITY SERVICES, INC.",
+      "state": "MD"
+    },
+    {
+      "key": "033090",
+      "name": "CORNERSTONE CARE",
+      "state": "PA"
+    },
+    {
+      "key": "033180",
+      "name": "BALTIMORE MEDICAL SYSTEM, INC.",
+      "state": "MD"
+    },
+    {
+      "key": "033200",
+      "name": "GREATER PHILADELPHIA HEALTH ACTION, INC.",
+      "state": "PA"
+    },
+    {
+      "key": "033770",
+      "name": "GREATER BADEN MEDICAL SERVICE INC",
+      "state": "MD"
+    },
+    {
+      "key": "033780",
+      "name": "QUALITY COMMUNITY HEALTH CARE, INC.",
+      "state": "PA"
+    },
+    {
+      "key": "033930",
+      "name": "CHESPENN HEALTH SERVICES",
+      "state": "PA"
+    },
+    {
+      "key": "034060",
+      "name": "PRIMARY HEALTH NETWORK",
+      "state": "PA"
+    },
+    {
+      "key": "034140",
+      "name": "SPECTRUM HEALTH SERVICES",
+      "state": "PA"
+    },
+    {
+      "key": "034230",
+      "name": "COMMUNITY HEALTH NET",
+      "state": "PA"
+    },
+    {
+      "key": "036640",
+      "name": "CHASE BREXTON HEALTH SERVICES, INC",
+      "state": "MD"
+    },
+    {
+      "key": "036670",
+      "name": "RESOURCES FOR HUMAN DEVELOPMENT, INC.",
+      "state": "PA"
+    },
+    {
+      "key": "036820",
+      "name": "LA CLINICA DEL PUEBLO",
+      "state": "DC"
+    },
+    {
+      "key": "037020",
+      "name": "UNITY HEALTH CARE, INC.",
+      "state": "DC"
+    },
+    {
+      "key": "037030",
+      "name": "MARY'S CENTER FOR MATERNAL & CHILD CARE, INC.",
+      "state": "DC"
+    },
+    {
+      "key": "039840",
+      "name": "WALNUT STREET COMMUNITY HEALTH CENTER, INC.",
+      "state": "MD"
+    },
+    {
+      "key": "03E00037",
+      "name": "COMMUNITY HEALTH CLINIC, INC.",
+      "state": "PA"
+    },
+    {
+      "key": "03E00038",
+      "name": "NORTH SIDE CHRISTIAN HEALTH CENTER",
+      "state": "PA"
+    },
+    {
+      "key": "03E00060",
+      "name": "COMMUNITY CLINIC, INC.",
+      "state": "MD"
+    },
+    {
+      "key": "03E00099",
+      "name": "ELAINE ELLIS CENTER OF HEALTH",
+      "state": "DC"
+    },
+    {
+      "key": "03E00144",
+      "name": "BREAD FOR THE CITY, INC.",
+      "state": "DC"
+    },
+    {
+      "key": "03E00227",
+      "name": "FAMILY AND MEDICAL COUNSELING SERVICE INC",
+      "state": "DC"
+    },
+    {
+      "key": "03E00324",
+      "name": "MOBILE MEDICAL CARE INC",
+      "state": "MD"
+    },
+    {
+      "key": "03E00360",
+      "name": "PHILADELPHIA, CITY OF",
+      "state": "PA"
+    },
+    {
+      "key": "03E00493",
+      "name": "BERKS COMMUNITY HEALTH CENTER",
+      "state": "PA"
+    },
+    {
+      "key": "03E00494",
+      "name": "COMMUNITY HEALTH AND DENTAL CARE",
+      "state": "PA"
+    },
+    {
+      "key": "03E00495",
+      "name": "LCH HEALTH AND COMMUNITY SERVICES",
+      "state": "PA"
+    },
+    {
+      "key": "03E00504",
+      "name": "NEIGHBORHOOD HEALTH CENTERS OF THE LEHIGH VALLEY",
+      "state": "PA"
+    },
+    {
+      "key": "03E00505",
+      "name": "RIVER VALLEY HEALTH",
+      "state": "PA"
+    },
+    {
+      "key": "03E01047",
+      "name": "PHILADELPHIA FIGHT",
+      "state": "PA"
+    },
+    {
+      "key": "03E01049",
+      "name": "OWENSVILLE PRIMARY CARE INC DBA BAY COMMUNITY HEALTH",
+      "state": "MD"
+    },
+    {
+      "key": "03E01064",
+      "name": "WHITMAN-WALKER CLINIC, INC.",
+      "state": "DC"
+    },
+    {
+      "key": "03E01107",
+      "name": "PROJECT H.O.M.E.",
+      "state": "PA"
+    },
+    {
+      "key": "03E01182",
+      "name": "SADLER HEALTH CENTER CORPORATION",
+      "state": "PA"
+    },
+    {
+      "key": "03E01218",
+      "name": "CITY OF FREDERICK",
+      "state": "MD"
     }
   ],
   "latest_year": 2025,
@@ -296,146 +1576,156 @@
     "2025": "two_reads"
   },
   "states": [
+    "CT",
+    "DC",
+    "DE",
     "MA",
-    "RI"
+    "MD",
+    "ME",
+    "NH",
+    "NJ",
+    "NY",
+    "PA",
+    "RI",
+    "VT"
   ],
   "sum_checks": {
     "2021": {
       "differences": 0,
       "rules_read": 17,
-      "sums_checked": 534
+      "sums_checked": 2942
     },
     "2022": {
-      "differences": 15,
+      "differences": 74,
       "rules_read": 29,
-      "sums_checked": 1400
+      "sums_checked": 7514
     },
     "2023": {
-      "differences": 6,
+      "differences": 52,
       "rules_read": 31,
-      "sums_checked": 1625
+      "sums_checked": 9848
     },
     "2024": {
-      "differences": 5,
+      "differences": 52,
       "rules_read": 31,
-      "sums_checked": 1433
+      "sums_checked": 9599
     },
     "2025": {
-      "differences": 5,
+      "differences": 49,
       "rules_read": 31,
-      "sums_checked": 1425
+      "sums_checked": 9039
     }
   },
   "tables": {
     "2021": {
       "HITInformation": {
-        "no_entry": 401,
-        "no_value_mark": 911,
-        "values": 1312,
+        "no_entry": 2505,
+        "no_value_mark": 5012,
+        "values": 7517,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "OtherDataElements": {
-        "no_entry": 308,
-        "no_value_mark": 310,
-        "values": 621,
+        "no_entry": 1763,
+        "no_value_mark": 1764,
+        "values": 3553,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 3
+        "withheld_small": 26
       },
       "Table3A": {
-        "no_entry": 0,
-        "no_value_mark": 3259,
-        "values": 3510,
+        "no_entry": 95,
+        "no_value_mark": 18077,
+        "values": 19968,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 251
+        "withheld_small": 1796
       },
       "Table3B": {
-        "no_entry": 4,
-        "no_value_mark": 1247,
-        "values": 1485,
+        "no_entry": 85,
+        "no_value_mark": 6789,
+        "values": 8448,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 234
+        "withheld_small": 1574
       },
       "Table4": {
-        "no_entry": 593,
-        "no_value_mark": 1914,
-        "values": 2584,
+        "no_entry": 3321,
+        "no_value_mark": 10970,
+        "values": 14798,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 77
+        "withheld_small": 507
       },
       "Table5": {
-        "no_entry": 125,
-        "no_value_mark": 562,
-        "values": 691,
-        "withheld_by_clinx": 4,
+        "no_entry": 481,
+        "no_value_mark": 2273,
+        "values": 2768,
+        "withheld_by_clinx": 14,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "Table6A": {
-        "no_entry": 48,
-        "no_value_mark": 4397,
-        "values": 4950,
+        "no_entry": 247,
+        "no_value_mark": 24691,
+        "values": 28160,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 505
+        "withheld_small": 3222
       },
       "Table6B": {
-        "no_entry": 44,
-        "no_value_mark": 2114,
-        "values": 2475,
+        "no_entry": 163,
+        "no_value_mark": 12123,
+        "values": 14080,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 317
+        "withheld_small": 1794
       },
       "Table7_1": {
-        "no_entry": 428,
-        "no_value_mark": 4371,
-        "values": 6390,
+        "no_entry": 2725,
+        "no_value_mark": 24822,
+        "values": 36352,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 1591
+        "withheld_small": 8805
       },
       "Table7_2": {
-        "no_entry": 92,
-        "no_value_mark": 1717,
-        "values": 2700,
+        "no_entry": 634,
+        "no_value_mark": 9674,
+        "values": 15360,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 891
+        "withheld_small": 5052
       },
       "Table8A": {
-        "no_entry": 71,
-        "no_value_mark": 215,
-        "values": 286,
+        "no_entry": 190,
+        "no_value_mark": 961,
+        "values": 1151,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "Table9D": {
-        "no_entry": 220,
-        "no_value_mark": 268,
-        "values": 488,
+        "no_entry": 840,
+        "no_value_mark": 1112,
+        "values": 1952,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "Table9E": {
-        "no_entry": 339,
-        "no_value_mark": 902,
-        "values": 1241,
+        "no_entry": 2376,
+        "no_value_mark": 4927,
+        "values": 7303,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "Workforce": {
-        "no_entry": 1491,
-        "no_value_mark": 1503,
-        "values": 2994,
+        "no_entry": 8185,
+        "no_value_mark": 8829,
+        "values": 17014,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
@@ -443,113 +1733,113 @@
     },
     "2022": {
       "HITInformation": {
-        "no_entry": 388,
-        "no_value_mark": 842,
-        "values": 1230,
+        "no_entry": 2394,
+        "no_value_mark": 4606,
+        "values": 7000,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "OtherDataElements": {
-        "no_entry": 310,
-        "no_value_mark": 311,
-        "values": 623,
+        "no_entry": 1762,
+        "no_value_mark": 1755,
+        "values": 3541,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 2
+        "withheld_small": 24
       },
       "Table3A": {
-        "no_entry": 7,
-        "no_value_mark": 3270,
-        "values": 3510,
+        "no_entry": 151,
+        "no_value_mark": 18081,
+        "values": 19890,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 233
+        "withheld_small": 1658
       },
       "Table3B": {
-        "no_entry": 0,
-        "no_value_mark": 1260,
-        "values": 1485,
+        "no_entry": 62,
+        "no_value_mark": 6881,
+        "values": 8415,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 225
+        "withheld_small": 1472
       },
       "Table4": {
-        "no_entry": 570,
-        "no_value_mark": 1938,
-        "values": 2584,
+        "no_entry": 3334,
+        "no_value_mark": 10867,
+        "values": 14741,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 76
+        "withheld_small": 540
       },
       "Table5": {
-        "no_entry": 801,
-        "no_value_mark": 4512,
-        "values": 5349,
-        "withheld_by_clinx": 36,
+        "no_entry": 4271,
+        "no_value_mark": 21652,
+        "values": 26097,
+        "withheld_by_clinx": 174,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "Table6A": {
-        "no_entry": 68,
-        "no_value_mark": 4438,
-        "values": 5040,
+        "no_entry": 260,
+        "no_value_mark": 25013,
+        "values": 28560,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 534
+        "withheld_small": 3287
       },
       "Table6B": {
-        "no_entry": 38,
-        "no_value_mark": 2113,
-        "values": 2475,
+        "no_entry": 186,
+        "no_value_mark": 12067,
+        "values": 14025,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 324
+        "withheld_small": 1772
       },
       "Table7_1": {
-        "no_entry": 359,
-        "no_value_mark": 4331,
-        "values": 6390,
+        "no_entry": 2569,
+        "no_value_mark": 24648,
+        "values": 36210,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 1700
+        "withheld_small": 8993
       },
       "Table7_2": {
-        "no_entry": 85,
-        "no_value_mark": 1723,
-        "values": 2700,
+        "no_entry": 473,
+        "no_value_mark": 9713,
+        "values": 15300,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 892
+        "withheld_small": 5114
       },
       "Table8A": {
-        "no_entry": 188,
-        "no_value_mark": 1749,
-        "values": 1937,
+        "no_entry": 1264,
+        "no_value_mark": 9107,
+        "values": 10371,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "Table9D": {
-        "no_entry": 1596,
-        "no_value_mark": 2308,
-        "values": 3904,
+        "no_entry": 6795,
+        "no_value_mark": 11139,
+        "values": 17934,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "Table9E": {
-        "no_entry": 415,
-        "no_value_mark": 848,
-        "values": 1263,
+        "no_entry": 2789,
+        "no_value_mark": 4568,
+        "values": 7357,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "Workforce": {
-        "no_entry": 1538,
-        "no_value_mark": 1459,
-        "values": 2997,
+        "no_entry": 7329,
+        "no_value_mark": 9624,
+        "values": 16953,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
@@ -557,113 +1847,113 @@
     },
     "2023": {
       "HITInformation": {
-        "no_entry": 381,
-        "no_value_mark": 846,
-        "values": 1227,
+        "no_entry": 2364,
+        "no_value_mark": 4646,
+        "values": 7010,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "OtherDataElements": {
-        "no_entry": 309,
-        "no_value_mark": 311,
-        "values": 622,
+        "no_entry": 1766,
+        "no_value_mark": 1752,
+        "values": 3543,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 2
+        "withheld_small": 25
       },
       "Table3A": {
-        "no_entry": 62,
-        "no_value_mark": 3229,
-        "values": 3510,
+        "no_entry": 145,
+        "no_value_mark": 18122,
+        "values": 19890,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 219
+        "withheld_small": 1623
       },
       "Table3B": {
-        "no_entry": 1150,
-        "no_value_mark": 4518,
-        "values": 6975,
+        "no_entry": 7681,
+        "no_value_mark": 25322,
+        "values": 39525,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 1307
+        "withheld_small": 6522
       },
       "Table4": {
-        "no_entry": 510,
-        "no_value_mark": 1989,
-        "values": 2583,
+        "no_entry": 3528,
+        "no_value_mark": 10703,
+        "values": 14748,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 84
+        "withheld_small": 517
       },
       "Table5": {
-        "no_entry": 353,
-        "no_value_mark": 1589,
-        "values": 2123,
+        "no_entry": 3736,
+        "no_value_mark": 16326,
+        "values": 21938,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 181
+        "withheld_small": 1876
       },
       "Table6A": {
-        "no_entry": 96,
-        "no_value_mark": 4546,
-        "values": 5130,
+        "no_entry": 361,
+        "no_value_mark": 25273,
+        "values": 29070,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 488
+        "withheld_small": 3436
       },
       "Table6B": {
-        "no_entry": 40,
-        "no_value_mark": 2115,
-        "values": 2475,
+        "no_entry": 206,
+        "no_value_mark": 12054,
+        "values": 14025,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 320
+        "withheld_small": 1765
       },
       "Table7_1": {
-        "no_entry": 14456,
-        "no_value_mark": 15737,
-        "values": 33165,
+        "no_entry": 73720,
+        "no_value_mark": 99693,
+        "values": 187935,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 2972
+        "withheld_small": 14522
       },
       "Table7_2": {
-        "no_entry": 6004,
-        "no_value_mark": 6539,
-        "values": 14175,
+        "no_entry": 30072,
+        "no_value_mark": 41664,
+        "values": 80325,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 1632
+        "withheld_small": 8589
       },
       "Table8A": {
-        "no_entry": 120,
-        "no_value_mark": 742,
-        "values": 862,
+        "no_entry": 1223,
+        "no_value_mark": 7356,
+        "values": 8579,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "Table9D": {
-        "no_entry": 526,
-        "no_value_mark": 878,
-        "values": 1404,
+        "no_entry": 5755,
+        "no_value_mark": 8519,
+        "values": 14274,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "Table9E": {
-        "no_entry": 335,
-        "no_value_mark": 955,
-        "values": 1290,
+        "no_entry": 2864,
+        "no_value_mark": 4701,
+        "values": 7565,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "Workforce": {
-        "no_entry": 1276,
-        "no_value_mark": 1714,
-        "values": 2990,
+        "no_entry": 7601,
+        "no_value_mark": 9336,
+        "values": 16937,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
@@ -671,113 +1961,113 @@
     },
     "2024": {
       "HITInformation": {
-        "no_entry": 380,
-        "no_value_mark": 850,
-        "values": 1230,
+        "no_entry": 2292,
+        "no_value_mark": 4702,
+        "values": 6994,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "OtherDataElements": {
-        "no_entry": 309,
-        "no_value_mark": 355,
-        "values": 667,
+        "no_entry": 1756,
+        "no_value_mark": 2001,
+        "values": 3784,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 3
+        "withheld_small": 27
       },
       "Table3A": {
-        "no_entry": 38,
-        "no_value_mark": 3266,
-        "values": 3510,
+        "no_entry": 105,
+        "no_value_mark": 18143,
+        "values": 19812,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 206
+        "withheld_small": 1564
       },
       "Table3B": {
-        "no_entry": 1099,
-        "no_value_mark": 4271,
-        "values": 6975,
+        "no_entry": 5596,
+        "no_value_mark": 25947,
+        "values": 39370,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 1605
+        "withheld_small": 7827
       },
       "Table4": {
-        "no_entry": 550,
-        "no_value_mark": 1967,
-        "values": 2580,
+        "no_entry": 3393,
+        "no_value_mark": 10802,
+        "values": 14684,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 63
+        "withheld_small": 489
       },
       "Table5": {
-        "no_entry": 472,
-        "no_value_mark": 1961,
-        "values": 2651,
+        "no_entry": 3755,
+        "no_value_mark": 16227,
+        "values": 21748,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 218
+        "withheld_small": 1766
       },
       "Table6A": {
-        "no_entry": 88,
-        "no_value_mark": 4518,
-        "values": 5130,
+        "no_entry": 387,
+        "no_value_mark": 24976,
+        "values": 28956,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 524
+        "withheld_small": 3593
       },
       "Table6B": {
-        "no_entry": 49,
-        "no_value_mark": 2114,
-        "values": 2475,
+        "no_entry": 229,
+        "no_value_mark": 11990,
+        "values": 13970,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 312
+        "withheld_small": 1751
       },
       "Table7_1": {
-        "no_entry": 12860,
-        "no_value_mark": 16612,
-        "values": 33165,
+        "no_entry": 62536,
+        "no_value_mark": 107033,
+        "values": 187198,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 3693
+        "withheld_small": 17629
       },
       "Table7_2": {
-        "no_entry": 5485,
-        "no_value_mark": 6636,
-        "values": 14175,
+        "no_entry": 26083,
+        "no_value_mark": 43363,
+        "values": 80010,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 2054
+        "withheld_small": 10564
       },
       "Table8A": {
-        "no_entry": 165,
-        "no_value_mark": 842,
-        "values": 1007,
+        "no_entry": 1322,
+        "no_value_mark": 7672,
+        "values": 8994,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "Table9D": {
-        "no_entry": 682,
-        "no_value_mark": 839,
-        "values": 1521,
+        "no_entry": 6209,
+        "no_value_mark": 7948,
+        "values": 14157,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "Table9E": {
-        "no_entry": 437,
-        "no_value_mark": 867,
-        "values": 1304,
+        "no_entry": 2993,
+        "no_value_mark": 4506,
+        "values": 7499,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "Workforce": {
-        "no_entry": 1814,
-        "no_value_mark": 1175,
-        "values": 2989,
+        "no_entry": 10098,
+        "no_value_mark": 6775,
+        "values": 16873,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
@@ -785,113 +2075,113 @@
     },
     "2025": {
       "HITInformation": {
-        "no_entry": 384,
-        "no_value_mark": 838,
-        "values": 1228,
+        "no_entry": 2249,
+        "no_value_mark": 4656,
+        "values": 6970,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 6
+        "withheld_small": 65
       },
       "OtherDataElements": {
-        "no_entry": 312,
-        "no_value_mark": 354,
-        "values": 670,
+        "no_entry": 1754,
+        "no_value_mark": 1972,
+        "values": 3773,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 4
+        "withheld_small": 47
       },
       "Table3A": {
-        "no_entry": 36,
-        "no_value_mark": 3265,
-        "values": 3510,
+        "no_entry": 64,
+        "no_value_mark": 18147,
+        "values": 19734,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 209
+        "withheld_small": 1523
       },
       "Table3B": {
-        "no_entry": 1090,
-        "no_value_mark": 4202,
-        "values": 6975,
+        "no_entry": 6613,
+        "no_value_mark": 24222,
+        "values": 39215,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 1683
+        "withheld_small": 8380
       },
       "Table4": {
-        "no_entry": 514,
-        "no_value_mark": 2007,
-        "values": 2585,
+        "no_entry": 3394,
+        "no_value_mark": 10773,
+        "values": 14638,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 64
+        "withheld_small": 471
       },
       "Table5": {
-        "no_entry": 386,
-        "no_value_mark": 1562,
-        "values": 8082,
+        "no_entry": 4079,
+        "no_value_mark": 18486,
+        "values": 45388,
         "withheld_by_clinx": 0,
-        "withheld_confidential": 6120,
-        "withheld_small": 14
+        "withheld_confidential": 22680,
+        "withheld_small": 143
       },
       "Table6A": {
-        "no_entry": 76,
-        "no_value_mark": 4779,
-        "values": 5400,
+        "no_entry": 389,
+        "no_value_mark": 26180,
+        "values": 30360,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 545
+        "withheld_small": 3791
       },
       "Table6B": {
-        "no_entry": 44,
-        "no_value_mark": 2352,
-        "values": 2745,
+        "no_entry": 234,
+        "no_value_mark": 13201,
+        "values": 15433,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 349
+        "withheld_small": 1998
       },
       "Table7_1": {
-        "no_entry": 12359,
-        "no_value_mark": 16862,
-        "values": 33165,
+        "no_entry": 67511,
+        "no_value_mark": 100337,
+        "values": 186461,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 3944
+        "withheld_small": 18613
       },
       "Table7_2": {
-        "no_entry": 4937,
-        "no_value_mark": 6956,
-        "values": 14175,
+        "no_entry": 27413,
+        "no_value_mark": 40996,
+        "values": 79695,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
-        "withheld_small": 2282
+        "withheld_small": 11286
       },
       "Table8A": {
-        "no_entry": 103,
-        "no_value_mark": 828,
-        "values": 3299,
+        "no_entry": 1410,
+        "no_value_mark": 7381,
+        "values": 18485,
         "withheld_by_clinx": 0,
-        "withheld_confidential": 2368,
+        "withheld_confidential": 9694,
         "withheld_small": 0
       },
       "Table9D": {
-        "no_entry": 413,
-        "no_value_mark": 759,
-        "values": 5302,
+        "no_entry": 5469,
+        "no_value_mark": 7808,
+        "values": 29797,
         "withheld_by_clinx": 0,
-        "withheld_confidential": 4130,
+        "withheld_confidential": 16520,
         "withheld_small": 0
       },
       "Table9E": {
-        "no_entry": 330,
-        "no_value_mark": 710,
-        "values": 1040,
+        "no_entry": 2388,
+        "no_value_mark": 3648,
+        "values": 6036,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0
       },
       "Workforce": {
-        "no_entry": 1510,
-        "no_value_mark": 1472,
-        "values": 2982,
+        "no_entry": 9742,
+        "no_value_mark": 7056,
+        "values": 16798,
         "withheld_by_clinx": 0,
         "withheld_confidential": 0,
         "withheld_small": 0

@@ -1,11 +1,12 @@
 {
   "counts": {
     "health_centers_in_file": 1356,
-    "health_centers_kept": 45,
+    "health_centers_kept": 253,
     "sites_in_file": 16675,
-    "sites_kept": 345,
+    "sites_kept": 2706,
+    "state_codes_in_file": 59,
     "zip_rows_in_file": 99299,
-    "zip_rows_kept": 3915
+    "zip_rows_kept": 21013
   },
   "cover_sheet": {
     "facts": {
@@ -27,20 +28,20 @@
   },
   "dropped_columns": {
     "HealthCenterInfo": {
-      "ProjectDirector": 45,
-      "ProjectDirectorEmail": 45,
-      "ProjectDirectorFax": 45,
-      "ProjectDirectorPhone": 45,
-      "ProjectDirectorPhoneExt": 45
+      "ProjectDirector": 253,
+      "ProjectDirectorEmail": 253,
+      "ProjectDirectorFax": 253,
+      "ProjectDirectorPhone": 253,
+      "ProjectDirectorPhoneExt": 253
     },
     "HealthCenterSiteInfo": {
-      "HealthCenterName": 345,
-      "MailingCity": 345,
-      "MailingState": 345,
-      "MailingStreetAddress": 345,
-      "MailingZIPCode": 345,
-      "MedicaidNumber": 345,
-      "MedicaidPharmNumber": 345
+      "HealthCenterName": 2706,
+      "MailingCity": 2706,
+      "MailingState": 2706,
+      "MailingStreetAddress": 2706,
+      "MailingZIPCode": 2706,
+      "MedicaidNumber": 2706,
+      "MedicaidPharmNumber": 2706
     },
     "HealthCenterZipCodes": {}
   },
@@ -1527,14 +1528,16 @@
       "columns_in_file": 30,
       "columns_kept": 30,
       "free_text_cells_dropped": {
-        "Tehr_L12_other": 21,
-        "Tehr_L12b_other": 3,
-        "Tehr_L1c1_other": 1,
-        "Tehr_L4_other": 4,
-        "Tehr_L5_other": 3
+        "Tehr_L10_other": 3,
+        "Tehr_L12_other": 58,
+        "Tehr_L12b_other": 9,
+        "Tehr_L1a7_Ca": 12,
+        "Tehr_L1c1_other": 3,
+        "Tehr_L4_other": 20,
+        "Tehr_L5_other": 9
       },
       "kept_centers_without_a_named_row": [],
-      "kept_rows": 45,
+      "kept_rows": 253,
       "non_number_cells_dropped": {},
       "rows_in_file": 1356,
       "title_rows_repeated_at_end": 1,
@@ -1547,11 +1550,11 @@
       "columns_in_file": 17,
       "columns_kept": 17,
       "free_text_cells_dropped": {
-        "Tode_L2a3_other": 4,
-        "Tode_L2b_other": 1
+        "Tode_L2a3_other": 20,
+        "Tode_L2b_other": 2
       },
       "kept_centers_without_a_named_row": [],
-      "kept_rows": 45,
+      "kept_rows": 253,
       "non_number_cells_dropped": {},
       "rows_in_file": 1356,
       "title_rows_repeated_at_end": 0,
@@ -1565,7 +1568,7 @@
       "columns_kept": 80,
       "free_text_cells_dropped": {},
       "kept_centers_without_a_named_row": [],
-      "kept_rows": 45,
+      "kept_rows": 253,
       "non_number_cells_dropped": {},
       "rows_in_file": 1356,
       "title_rows_repeated_at_end": 0,
@@ -1579,7 +1582,7 @@
       "columns_kept": 157,
       "free_text_cells_dropped": {},
       "kept_centers_without_a_named_row": [],
-      "kept_rows": 45,
+      "kept_rows": 253,
       "non_number_cells_dropped": {},
       "rows_in_file": 1356,
       "title_rows_repeated_at_end": 0,
@@ -1592,10 +1595,10 @@
       "columns_in_file": 60,
       "columns_kept": 60,
       "free_text_cells_dropped": {
-        "T4_L10a_other": 25
+        "T4_L10a_other": 36
       },
       "kept_centers_without_a_named_row": [],
-      "kept_rows": 45,
+      "kept_rows": 253,
       "non_number_cells_dropped": {},
       "rows_in_file": 1356,
       "title_rows_repeated_at_end": 0,
@@ -1608,13 +1611,14 @@
       "columns_in_file": 182,
       "columns_kept": 182,
       "free_text_cells_dropped": {
-        "T5_L22_other": 5,
-        "T5_L28_other": 2,
-        "T5_L29a_other": 8,
-        "T5_L29a_otherspecify": 3
+        "T5_L22_other": 87,
+        "T5_L22_otherspecify": 2,
+        "T5_L28_other": 12,
+        "T5_L29a_other": 38,
+        "T5_L29a_otherspecify": 13
       },
       "kept_centers_without_a_named_row": [],
-      "kept_rows": 45,
+      "kept_rows": 253,
       "non_number_cells_dropped": {},
       "rows_in_file": 1356,
       "title_rows_repeated_at_end": 0,
@@ -1628,7 +1632,7 @@
       "columns_kept": 122,
       "free_text_cells_dropped": {},
       "kept_centers_without_a_named_row": [],
-      "kept_rows": 45,
+      "kept_rows": 253,
       "non_number_cells_dropped": {},
       "rows_in_file": 1356,
       "title_rows_repeated_at_end": 0,
@@ -1642,7 +1646,7 @@
       "columns_kept": 63,
       "free_text_cells_dropped": {},
       "kept_centers_without_a_named_row": [],
-      "kept_rows": 45,
+      "kept_rows": 253,
       "non_number_cells_dropped": {},
       "rows_in_file": 1356,
       "title_rows_repeated_at_end": 0,
@@ -1656,7 +1660,7 @@
       "columns_kept": 739,
       "free_text_cells_dropped": {},
       "kept_centers_without_a_named_row": [],
-      "kept_rows": 45,
+      "kept_rows": 253,
       "non_number_cells_dropped": {},
       "rows_in_file": 1356,
       "title_rows_repeated_at_end": 0,
@@ -1670,7 +1674,7 @@
       "columns_kept": 317,
       "free_text_cells_dropped": {},
       "kept_centers_without_a_named_row": [],
-      "kept_rows": 45,
+      "kept_rows": 253,
       "non_number_cells_dropped": {},
       "rows_in_file": 1356,
       "title_rows_repeated_at_end": 0,
@@ -1683,13 +1687,13 @@
       "columns_in_file": 76,
       "columns_kept": 76,
       "free_text_cells_dropped": {
-        "T8a_L11g_other": 3,
-        "T8a_L12_other": 9,
-        "T8a_L18_other": 10,
-        "T8a_L9_other": 9
+        "T8a_L11g_other": 16,
+        "T8a_L12_other": 45,
+        "T8a_L18_other": 84,
+        "T8a_L9_other": 92
       },
       "kept_centers_without_a_named_row": [],
-      "kept_rows": 45,
+      "kept_rows": 253,
       "non_number_cells_dropped": {},
       "rows_in_file": 1356,
       "title_rows_repeated_at_end": 0,
@@ -1702,10 +1706,10 @@
       "columns_in_file": 120,
       "columns_kept": 120,
       "free_text_cells_dropped": {
-        "T9d_L9_other": 8
+        "T9d_L9_other": 57
       },
       "kept_centers_without_a_named_row": [],
-      "kept_rows": 45,
+      "kept_rows": 253,
       "non_number_cells_dropped": {},
       "rows_in_file": 1356,
       "title_rows_repeated_at_end": 0,
@@ -1718,16 +1722,16 @@
       "columns_in_file": 30,
       "columns_kept": 30,
       "free_text_cells_dropped": {
-        "T9e_L10_other": 44,
-        "T9e_L1p2_other": 7,
-        "T9e_L3_other": 17,
-        "T9e_L6_other": 43,
-        "T9e_L6a_other": 35,
-        "T9e_L7_other": 30,
-        "T9e_L8_other": 44
+        "T9e_L10_other": 237,
+        "T9e_L1p2_other": 38,
+        "T9e_L3_other": 92,
+        "T9e_L6_other": 207,
+        "T9e_L6a_other": 112,
+        "T9e_L7_other": 146,
+        "T9e_L8_other": 216
       },
       "kept_centers_without_a_named_row": [],
-      "kept_rows": 45,
+      "kept_rows": 253,
       "non_number_cells_dropped": {},
       "rows_in_file": 1356,
       "title_rows_repeated_at_end": 1,
@@ -1740,13 +1744,13 @@
       "columns_in_file": 69,
       "columns_kept": 69,
       "free_text_cells_dropped": {
-        "Twfc_L1a_other": 1,
-        "Twfc_L2.25_other": 12,
-        "Twfc_L5_other": 9,
-        "Twfc_L6_other": 11
+        "Twfc_L1a_other": 20,
+        "Twfc_L2.25_other": 52,
+        "Twfc_L5_other": 39,
+        "Twfc_L6_other": 42
       },
       "kept_centers_without_a_named_row": [],
-      "kept_rows": 45,
+      "kept_rows": 253,
       "non_number_cells_dropped": {},
       "rows_in_file": 1356,
       "title_rows_repeated_at_end": 1,
@@ -1767,8 +1771,18 @@
     "url": "https://data.hrsa.gov/DataDownload/StaticDocuments/H80-2025.xlsx"
   },
   "states_kept": [
+    "CT",
+    "DC",
+    "DE",
     "MA",
-    "RI"
+    "MD",
+    "ME",
+    "NH",
+    "NJ",
+    "NY",
+    "PA",
+    "RI",
+    "VT"
   ],
   "unknown_columns": {
     "HealthCenterInfo": [],

@@ -1,100 +1,100 @@
 {
   "differences": [],
-  "method": "Each sheet was converted to CSV by LibreOffice and every text cell of the snapshot was compared with the same row and column of its CSV. A cell ClinX withheld must show a whole number from 1 to 15 in LibreOffice's text.",
+  "method": "Each sheet was converted to CSV by LibreOffice and every text cell of the snapshot was compared with the same row and column of its CSV. A cell ClinX withheld must show a whole number from 1 to 15 in LibreOffice's text. The health centers of each state were counted in LibreOffice's HealthCenterInfo file and compared with the snapshot's count for that state.",
   "sheets": {
     "HITInformation": {
-      "cells_agreed": 1320,
-      "cells_compared": 1320,
+      "cells_agreed": 7502,
+      "cells_compared": 7502,
       "withheld_by_clinx_confirmed": 0,
       "withheld_by_clinx_not_confirmed": 0
     },
     "HealthCenterInfo": {
-      "cells_agreed": 630,
-      "cells_compared": 630,
+      "cells_agreed": 3556,
+      "cells_compared": 3556,
       "withheld_by_clinx_confirmed": 0,
       "withheld_by_clinx_not_confirmed": 0
     },
     "HealthCenterSiteInfo": {
-      "cells_agreed": 5848,
-      "cells_compared": 5848,
+      "cells_agreed": 46767,
+      "cells_compared": 46767,
       "withheld_by_clinx_confirmed": 0,
       "withheld_by_clinx_not_confirmed": 0
     },
     "HealthCenterZipCodes": {
-      "cells_agreed": 36170,
-      "cells_compared": 36170,
+      "cells_agreed": 209310,
+      "cells_compared": 209310,
       "withheld_by_clinx_confirmed": 0,
       "withheld_by_clinx_not_confirmed": 0
     },
     "OtherDataElements": {
-      "cells_agreed": 757,
-      "cells_compared": 757,
+      "cells_agreed": 4292,
+      "cells_compared": 4292,
       "withheld_by_clinx_confirmed": 0,
       "withheld_by_clinx_not_confirmed": 0
     },
     "Table3A": {
-      "cells_agreed": 3600,
-      "cells_compared": 3600,
+      "cells_agreed": 20320,
+      "cells_compared": 20320,
       "withheld_by_clinx_confirmed": 0,
       "withheld_by_clinx_not_confirmed": 0
     },
     "Table3B": {
-      "cells_agreed": 7065,
-      "cells_compared": 7065,
+      "cells_agreed": 39878,
+      "cells_compared": 39878,
       "withheld_by_clinx_confirmed": 0,
       "withheld_by_clinx_not_confirmed": 0
     },
     "Table4": {
-      "cells_agreed": 2670,
-      "cells_compared": 2670,
+      "cells_agreed": 15192,
+      "cells_compared": 15192,
       "withheld_by_clinx_confirmed": 0,
       "withheld_by_clinx_not_confirmed": 0
     },
     "Table5": {
-      "cells_agreed": 2681,
-      "cells_compared": 2681,
+      "cells_agreed": 21994,
+      "cells_compared": 21994,
       "withheld_by_clinx_confirmed": 0,
       "withheld_by_clinx_not_confirmed": 0
     },
     "Table6A": {
-      "cells_agreed": 5220,
-      "cells_compared": 5220,
+      "cells_agreed": 29464,
+      "cells_compared": 29464,
       "withheld_by_clinx_confirmed": 0,
       "withheld_by_clinx_not_confirmed": 0
     },
     "Table6B": {
-      "cells_agreed": 2565,
-      "cells_compared": 2565,
+      "cells_agreed": 14478,
+      "cells_compared": 14478,
       "withheld_by_clinx_confirmed": 0,
       "withheld_by_clinx_not_confirmed": 0
     },
     "Table7_1": {
-      "cells_agreed": 33255,
-      "cells_compared": 33255,
+      "cells_agreed": 187706,
+      "cells_compared": 187706,
       "withheld_by_clinx_confirmed": 0,
       "withheld_by_clinx_not_confirmed": 0
     },
     "Table7_2": {
-      "cells_agreed": 14265,
-      "cells_compared": 14265,
+      "cells_agreed": 80518,
+      "cells_compared": 80518,
       "withheld_by_clinx_confirmed": 0,
       "withheld_by_clinx_not_confirmed": 0
     },
     "Table8A": {
-      "cells_agreed": 1035,
-      "cells_compared": 1035,
+      "cells_agreed": 9244,
+      "cells_compared": 9244,
       "withheld_by_clinx_confirmed": 0,
       "withheld_by_clinx_not_confirmed": 0
     },
     "Table9D": {
-      "cells_agreed": 1547,
-      "cells_compared": 1547,
+      "cells_agreed": 14399,
+      "cells_compared": 14399,
       "withheld_by_clinx_confirmed": 0,
       "withheld_by_clinx_not_confirmed": 0
     },
     "Table9E": {
-      "cells_agreed": 1394,
-      "cells_compared": 1394,
+      "cells_agreed": 8007,
+      "cells_compared": 8007,
       "withheld_by_clinx_confirmed": 0,
       "withheld_by_clinx_not_confirmed": 0
     },
@@ -105,11 +105,18 @@
       "withheld_by_clinx_not_confirmed": 0
     },
     "Workforce": {
-      "cells_agreed": 3079,
-      "cells_compared": 3079,
+      "cells_agreed": 17381,
+      "cells_compared": 17381,
       "withheld_by_clinx_confirmed": 0,
       "withheld_by_clinx_not_confirmed": 0
     }
+  },
+  "state_count_differences": [],
+  "state_counts": {
+    "health_centers_counted_by_libreoffice": 1359,
+    "health_centers_counted_by_this_reader": 1359,
+    "states_agreed": 59,
+    "states_compared": 59
   },
   "tool": "LibreOffice 26.8.0.3 bce0998afefdbc355585ca324285661a2170ba77"
 }
