@@ -137,6 +137,11 @@ ClinX calculated for the check, which is not a published figure. There are 31 su
 Table 8A line 11, column Cc ("Total Cost After Allocation ..."), in 2022 (15), 2023 (6), 2024
 (5) and 2025 (5). `index.json` gives the number of sums checked per year. Nothing is corrected.
 
+In every one of those rows the total is larger than the sum. Column c is cost after overhead is
+allocated, and the gap may be overhead added to line 11 and not to lines 11a to 11h. That reading
+has not been checked against HRSA's reporting manual, so ClinX does not call these rows errors and
+its pages do not show them as differences.
+
 ## Limits
 
 * Only the listed states and years.
