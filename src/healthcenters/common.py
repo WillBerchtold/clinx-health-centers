@@ -20,6 +20,11 @@ DATA = "data"
 REFERENCE = "reference"
 MANIFEST = "sources/manifest.csv"
 
+# No kept file may be larger than this. GitHub warns about a file over 50 million bytes and
+# refuses one over 100 million, so a table that could grow past this size is kept as several
+# smaller files.
+MAX_FILE_BYTES = 40_000_000
+
 
 def sha256_file(path: Path) -> str:
     """Return the SHA-256 of a file, read in pieces."""

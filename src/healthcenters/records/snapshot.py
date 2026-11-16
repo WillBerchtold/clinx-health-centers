@@ -29,6 +29,7 @@ from pathlib import Path
 
 from healthcenters.common import (
     MANIFEST,
+    MAX_FILE_BYTES,
     RAW,
     SNAPSHOTS,
     csv_bytes,
@@ -560,9 +561,16 @@ def _all_ids(wb: Workbook) -> set[str]:
 
 
 def write_snapshot(root: Path, year: int) -> list[Path]:
-    """Build a year's snapshot and write the files that changed. Return their paths."""
+    """Build a year's snapshot and write the files that changed. Return their paths.
+
+    Nothing is written if a file would be larger than ``MAX_FILE_BYTES``.
+    """
     changed: list[Path] = []
-    for relative, content in sorted(build_snapshot(root, year).items()):
+    files = build_snapshot(root, year)
+    too_large = sorted(str(p) for p, content in files.items() if len(content) > MAX_FILE_BYTES)
+    if too_large:
+        raise SnapshotError(f"{too_large} would be larger than {MAX_FILE_BYTES} bytes")
+    for relative, content in sorted(files.items()):
         if write_if_changed(root / relative, content):
             changed.append(relative)
     return changed
