@@ -6,17 +6,6 @@ import json
 from pathlib import Path
 
 import pytest
-from test_areas_support import (
-    EXTRA_COLUMN,
-    EXTRA_VALUE,
-    SECRETS,
-    hpsa_row,
-    mua_row,
-    site_row,
-    write_day,
-    write_hpsa,
-    write_sites,
-)
 
 from healthcenters.areas import build, changes, fields, snapshot
 from healthcenters.areas.cli import _shrunk
@@ -29,6 +18,17 @@ from healthcenters.areas.read import (
 )
 from healthcenters.cli import main
 from healthcenters.common import read_csv
+from tests.test_areas_support import (
+    EXTRA_COLUMN,
+    EXTRA_VALUE,
+    SECRETS,
+    hpsa_row,
+    mua_row,
+    site_row,
+    write_day,
+    write_hpsa,
+    write_sites,
+)
 
 DAY1 = "2026-01-01"
 DAY2 = "2026-01-02"
