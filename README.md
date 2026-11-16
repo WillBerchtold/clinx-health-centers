@@ -1,6 +1,6 @@
 # clinx-health-centers
 
-Public federal records about health centers, turned into small tables that say where every value came from.
+Public federal records about health centers, turned into plain tables that say where every value came from.
 
 It has three parts. Each reads files a federal agency already offers for download, keeps only the fields on a written list, and writes plain CSV and JSON.
 
@@ -22,7 +22,7 @@ Every part works in three steps, and each step is a folder.
 
 ## Each part in full
 
-- [Records](docs/records.md): which states are covered, what is kept from a workbook, HRSA's three marks, the small-count rule, the second read, and the count of health centers in every state.
+- [Records](docs/records.md): every state and territory in HRSA's files (59 codes, 1,377 health centers, 2021 to 2025), what is kept from a workbook, HRSA's three marks, the small-count rule, the second read, the count of health centers in every state, and how the value files are kept as one file for each year and state so that no file is larger than 40 million bytes.
 - [Funding](docs/funding.md): what is kept from an opportunity and a document, how a date is read, what "estimated" means.
 - [Areas](docs/areas.md): what is kept from each file, how two copies are compared, what a date in the file does and does not say.
 
