@@ -1,0 +1,638 @@
+"""Tests for the areas part, all on made-up files: nothing here needs ``raw/``."""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import pytest
+from test_areas_support import (
+    EXTRA_COLUMN,
+    EXTRA_VALUE,
+    SECRETS,
+    hpsa_row,
+    mua_row,
+    site_row,
+    write_day,
+    write_hpsa,
+    write_sites,
+)
+
+from healthcenters.areas import build, changes, fields, snapshot
+from healthcenters.areas.cli import _shrunk
+from healthcenters.areas.read import (
+    ShapeError,
+    fingerprint,
+    iso_date,
+    read_designations,
+    read_sites,
+)
+from healthcenters.cli import main
+from healthcenters.common import read_csv
+
+DAY1 = "2026-01-01"
+DAY2 = "2026-01-02"
+
+
+def run(root: Path, *args: str) -> int:
+    return main(["--root", str(root), "areas", *args])
+
+
+def comp(ident: str, area: str, county: str = "Alpha County, ZZ", **more: str) -> dict[str, str]:
+    return hpsa_row(
+        **{
+            "HPSA ID": ident,
+            "HPSA Geography Identification Number": area,
+            "Common County Name": county,
+            **more,
+        }
+    )
+
+
+def day_one() -> tuple[list[dict[str, str]], list[dict[str, str]], list[dict[str, str]]]:
+    pc = [
+        comp("1000000001", "99001"),
+        comp("1000000001", "99002", "Beta County, ZZ"),
+        comp("1000000002", "99010"),
+        comp("1000000003", "99020", **{"HPSA Status": "Proposed For Withdrawal"}),
+        comp("1000000004", "99030"),
+        comp("1000000005", "99040"),
+        comp("1000000006", "99050"),
+        comp("1000000007", "99060"),
+    ]
+    mua = [mua_row(), mua_row(**{"MUA/P ID": "00901", "MUA/P Area Code": "99100"})]
+    sites = [
+        site_row(),
+        site_row(**{"BPHC Assigned Number": "BPS-H80-000002", "Site Name": "Second Site"}),
+        site_row(**{"BPHC Assigned Number": "BPS-H80-000003", "Site Name": "Third Site"}),
+        site_row(**{"BPHC Assigned Number": "BPS-H80-000004", "Site Name": "Fourth Site"}),
+        site_row(**{"BPHC Assigned Number": "BPS-H80-000005", "Site Name": "Fifth Site"}),
+    ]
+    return pc, mua, sites
+
+
+def day_two() -> tuple[list[dict[str, str]], list[dict[str, str]], list[dict[str, str]]]:
+    pc = [
+        comp(
+            "1000000001",
+            "99001",
+            **{"HPSA Status": "Withdrawn", "Withdrawn Date": "01/02/2026"},
+        ),
+        comp(
+            "1000000001",
+            "99002",
+            "Beta County, ZZ",
+            **{"HPSA Status": "Withdrawn", "Withdrawn Date": "01/02/2026"},
+        ),
+        comp("1000000002", "99010", **{"HPSA Status": "Proposed For Withdrawal"}),
+        comp("1000000003", "99020"),
+        comp("1000000004", "99030", **{"HPSA Score": "14"}),
+        comp("1000000005", "99040"),
+        comp("1000000005", "99041", "Gamma County, ZZ"),
+        comp("1000000006", "99050", **{"HPSA FTE": "3.0000"}),
+        comp("1000000008", "99070"),
+    ]
+    mua = [
+        mua_row(**{"IMU Score": "50.00"}),
+        mua_row(**{"MUA/P ID": "00901", "MUA/P Area Code": "99100"}),
+    ]
+    sites = [
+        site_row(),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000002",
+                "Site Name": "Second Site",
+                "Site Status Description": "Inactive",
+            }
+        ),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000003",
+                "Site Name": "Third Site",
+                "Site Address": "2 Invented Road",
+            }
+        ),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000005",
+                "Site Name": "Fifth Site",
+                "Operating Hours per Week": "32.00",
+            }
+        ),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000006",
+                "Site Name": "Sixth Site",
+                "Site Added to Scope this Date": "12/15/2025",
+            }
+        ),
+    ]
+    return pc, mua, sites
+
+
+def make_two_days(root: Path) -> None:
+    pc, mua, sites = day_one()
+    write_day(root, DAY1, pc=pc, mua=mua, sites=sites)
+    assert run(root, "snapshot", "--day", DAY1) == 0
+    pc, mua, sites = day_two()
+    write_day(root, DAY2, pc=pc, mua=mua, sites=sites)
+    assert run(root, "snapshot", "--day", DAY2) == 0
+
+
+def tree_bytes(root: Path) -> bytes:
+    parts = []
+    for folder in (root / "snapshots", root / "data"):
+        for path in sorted(p for p in folder.rglob("*") if p.is_file()):
+            parts.append(path.read_bytes())
+    return b"\n".join(parts)
+
+
+# ---- reading --------------------------------------------------------------------------------
+
+
+def test_dates_are_turned_into_iso_only_when_they_are_dates() -> None:
+    assert iso_date("03/04/2020") == "2020-03-04"
+    assert iso_date("2020-03-04") == "2020-03-04"
+    assert iso_date("") == ""
+    assert iso_date("13/45/2020") is None
+    assert iso_date("soon") is None
+
+
+def test_the_components_of_a_designation_become_one_row(tmp_path: Path) -> None:
+    path = tmp_path / "pc.csv"
+    write_hpsa(
+        path,
+        [
+            comp("1000000001", "99002", "Beta County, ZZ", **{"Rural Status": "Non-Rural"}),
+            comp("1000000001", "99001"),
+            comp("1000000001", "99003", **{"Rural Status": ""}),
+        ],
+    )
+    table = read_designations(path, fields.HPSA, discipline="PC")
+    assert table.rows_in == 3
+    (row,) = table.rows
+    assert row["key"] == "PC/1000000001"
+    assert row["component_count"] == "3"
+    assert row["component_fingerprint"] == fingerprint(["99001", "99002", "99003"])
+    assert row["counties"] == "Alpha County, ZZ;Beta County, ZZ"
+    assert row["rural_status_components"] == "(blank)=1;Non-Rural=1;Rural=1"
+    assert row["states"] == "ZZ"
+    assert row["designation_date_as_published"] == "03/04/2020"
+    assert row["designation_date_iso"] == "2020-03-04"
+    assert row["withdrawn_date_iso"] == ""
+    assert row["hpsa_score"] == "12"
+
+
+def test_the_order_of_rows_in_the_file_changes_nothing(tmp_path: Path) -> None:
+    rows = [comp("1000000001", f"9900{n}") for n in range(5)] + [comp("1000000002", "99100")]
+    write_hpsa(tmp_path / "a.csv", rows)
+    write_hpsa(tmp_path / "b.csv", list(reversed(rows)))
+    a = read_designations(tmp_path / "a.csv", fields.HPSA, discipline="PC")
+    b = read_designations(tmp_path / "b.csv", fields.HPSA, discipline="PC")
+    assert a.rows == b.rows
+
+
+def test_only_listed_columns_are_kept_and_the_rest_are_counted_by_name(tmp_path: Path) -> None:
+    path = tmp_path / "pc.csv"
+    write_hpsa(path, [comp("1000000001", "99001")])
+    table = read_designations(path, fields.HPSA, discipline="PC")
+    assert table.unknown_columns == [EXTRA_COLUMN]
+    assert table.dropped[EXTRA_COLUMN]["rows_with_a_value"] == 1
+    assert table.dropped["Longitude"]["rows_with_a_value"] == 1
+    assert fields.UNNAMED_COLUMN in table.dropped
+    text = json.dumps(table.rows)
+    assert EXTRA_VALUE not in text
+    assert set(table.rows[0]) == set(fields.snapshot_columns(fields.HPSA, with_discipline=True))
+
+
+def test_a_column_missing_from_the_file_is_refused(tmp_path: Path) -> None:
+    path = tmp_path / "pc.csv"
+    path.write_text("HPSA ID,HPSA Name\n1,x\n", encoding="utf-8")
+    with pytest.raises(ShapeError, match="missing expected columns"):
+        read_designations(path, fields.HPSA, discipline="PC")
+
+
+def test_an_id_used_for_two_designations_gets_two_keys(tmp_path: Path) -> None:
+    path = tmp_path / "pc.csv"
+    old = {"HPSA Designation Date": "10/08/2008", "HPSA Score": "7", "HPSA Status": "Withdrawn"}
+    write_hpsa(path, [comp("1000000001", "99001", **old), comp("1000000001", "99002")])
+    table = read_designations(path, fields.HPSA, discipline="PC")
+    assert [r["key"] for r in table.rows] == [
+        "PC/1000000001~2008-10-08~geographic-hpsa",
+        "PC/1000000001~2020-03-04~geographic-hpsa",
+    ]
+    assert table.shared_ids == ["1000000001"]
+
+
+def test_two_designations_that_cannot_be_told_apart_are_refused(tmp_path: Path) -> None:
+    path = tmp_path / "pc.csv"
+    write_hpsa(
+        path, [comp("1000000001", "99001"), comp("1000000001", "99002", **{"HPSA Score": "9"})]
+    )
+    with pytest.raises(ShapeError, match="same date and type"):
+        read_designations(path, fields.HPSA, discipline="PC")
+
+
+def test_a_site_keeps_listed_fields_and_never_the_people_phones_or_web_addresses(
+    tmp_path: Path,
+) -> None:
+    path = tmp_path / "sites.csv"
+    write_sites(path, [site_row()])
+    table = read_sites(path)
+    (row,) = table.rows
+    assert row["key"] == "BPS-H80-000001"
+    assert row["added_to_scope_iso"] == "2018-06-07"
+    text = json.dumps(table.rows) + json.dumps(table.dropped)
+    for secret in SECRETS:
+        assert secret not in text
+    for name in (
+        "U.S. Congressional Representative Name",
+        "Name of U.S. Senator Number One",
+        "Name of U.S. Senator Number Two",
+        "Site Telephone Number",
+        "Site Web Address",
+    ):
+        assert name in table.dropped
+    assert table.unknown_columns == [EXTRA_COLUMN]
+
+
+def test_a_site_key_that_repeats_is_reported_not_dropped(tmp_path: Path) -> None:
+    path = tmp_path / "sites.csv"
+    write_sites(path, [site_row(), site_row(**{"Site Name": "Same key again"})])
+    with pytest.raises(ShapeError, match="not unique"):
+        read_sites(path)
+
+
+# ---- the snapshot ---------------------------------------------------------------------------
+
+
+def test_a_snapshot_is_the_same_bytes_every_time_and_has_no_secrets(tmp_path: Path) -> None:
+    pc, mua, sites = day_one()
+    write_day(tmp_path, DAY1, pc=pc, mua=mua, sites=sites)
+    first = snapshot.build(tmp_path, DAY1).files()
+    second = snapshot.build(tmp_path, DAY1).files()
+    assert first == second
+    joined = b"\n".join(first.values()).decode()
+    for secret in (*SECRETS, EXTRA_VALUE):
+        assert secret not in joined
+    info = json.loads(first["snapshot.json"])
+    assert info["day"] == DAY1
+    assert info["rows_out"] == {"hpsa.csv": 9, "mua.csv": 2, "sites.csv": 5}
+    assert {s["file"] for s in info["sources"]} == {
+        *fields.HPSA_SOURCES.values(),
+        fields.MUA_SOURCE,
+        fields.SITES_SOURCE,
+    }
+    assert all(len(s["sha256"]) == 64 and s["retrieved_utc"] for s in info["sources"])
+    assert info["source_files"]["BCD_HPSA_FCT_DET_PC.csv"]["rows_in"] == 8
+    assert info["source_files"]["BCD_HPSA_FCT_DET_PC.csv"]["unknown_columns_dropped"] == [
+        EXTRA_COLUMN
+    ]
+
+
+def test_a_download_that_does_not_match_the_manifest_is_refused(tmp_path: Path) -> None:
+    pc, mua, sites = day_one()
+    write_day(tmp_path, DAY1, pc=pc, mua=mua, sites=sites)
+    other = tmp_path / "raw" / "areas" / DAY1 / fields.MUA_SOURCE
+    other.write_bytes(other.read_bytes() + b"\n")
+    with pytest.raises(ShapeError, match="does not match"):
+        snapshot.build(tmp_path, DAY1)
+
+
+# ---- changes --------------------------------------------------------------------------------
+
+
+def test_the_first_snapshot_writes_no_changes_and_the_second_writes_every_kind(
+    tmp_path: Path,
+) -> None:
+    pc, mua, sites = day_one()
+    write_day(tmp_path, DAY1, pc=pc, mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 0
+    path = tmp_path / "data" / "areas" / "changes.csv"
+    assert read_csv(path) == []
+    pc, mua, sites = day_two()
+    write_day(tmp_path, DAY2, pc=pc, mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 0
+    rows = read_csv(path)
+    kinds = {r["kind"] for r in rows}
+    assert kinds == set(changes.KINDS)
+    expected = {
+        ("hpsa", "PC/1000000001", "withdrawn"): ("status", "Designated", "Withdrawn"),
+        ("hpsa", "PC/1000000002", "proposed for withdrawal"): (
+            "status",
+            "Designated",
+            "Proposed For Withdrawal",
+        ),
+        ("hpsa", "PC/1000000003", "designated again"): (
+            "status",
+            "Proposed For Withdrawal",
+            "Designated",
+        ),
+        ("hpsa", "PC/1000000004", "score changed"): ("hpsa_score", "12", "14"),
+        ("hpsa", "PC/1000000005", "area redrawn"): None,
+        ("hpsa", "PC/1000000006", "field changed"): ("fte", "2.5000", "3.0000"),
+        ("hpsa", "PC/1000000007", "no longer listed"): ("status", "Designated", ""),
+        ("hpsa", "PC/1000000008", "added"): ("status", "", "Designated"),
+        ("mua", "00900", "score changed"): ("imu_score", "55.10", "50.00"),
+        ("sites", "BPS-H80-000002", "site status changed"): ("site_status", "Active", "Inactive"),
+        ("sites", "BPS-H80-000003", "site moved"): None,
+        ("sites", "BPS-H80-000004", "site no longer listed"): ("site_status", "Active", ""),
+        ("sites", "BPS-H80-000005", "field changed"): ("hours_per_week", "40.00", "32.00"),
+        ("sites", "BPS-H80-000006", "site added"): ("site_status", "", "Active"),
+    }
+    by = {(r["file"], r["key"], r["kind"]): r for r in rows}
+    for key, change in expected.items():
+        assert key in by, key
+        if change:
+            assert (by[key]["field"], by[key]["before"], by[key]["after"]) == change
+    assert by[("hpsa", "PC/1000000005", "area redrawn")]["before"].startswith("1 components")
+    assert by[("hpsa", "PC/1000000005", "area redrawn")]["after"].startswith("2 components")
+    moved = by[("sites", "BPS-H80-000003", "site moved")]
+    assert "1 Invented Road" in moved["before"]
+    assert "2 Invented Road" in moved["after"]
+    assert {r["from_day"] for r in rows} == {DAY1}
+    assert {r["to_day"] for r in rows} == {DAY2}
+    assert by[("hpsa", "PC/1000000001", "withdrawn")]["name"] == "Example Area"
+    assert by[("hpsa", "PC/1000000001", "withdrawn")]["state"] == "ZZ"
+    assert list(rows[0]) == list(changes.COLUMNS)
+
+
+def test_running_twice_on_the_same_download_adds_nothing(tmp_path: Path) -> None:
+    make_two_days(tmp_path)
+    before = tree_bytes(tmp_path)
+    assert run(tmp_path, "snapshot", "--day", DAY2) == 0
+    assert tree_bytes(tmp_path) == before
+    # Even if the older day is compared again, the pair of days is already on record.
+    assert (
+        changes.append_changes(
+            tmp_path / "data" / "areas" / "changes.csv", [["x"] * 10], DAY1, DAY2
+        )
+        == 0
+    )
+
+
+def test_an_older_day_is_refused(tmp_path: Path) -> None:
+    make_two_days(tmp_path)
+    assert run(tmp_path, "snapshot", "--day", DAY1) == 1
+
+
+def test_a_snapshot_that_lost_most_rows_is_stopped_unless_forced(tmp_path: Path) -> None:
+    pc, mua, sites = day_one()
+    write_day(tmp_path, DAY1, pc=pc, mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 0
+    before = tree_bytes(tmp_path)
+    write_day(tmp_path, DAY2, pc=pc[:1], mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 2
+    assert tree_bytes(tmp_path) == before
+    assert run(tmp_path, "snapshot", "--force") == 0
+    old = snapshot.load(tmp_path / "snapshots" / "areas" / "latest")
+    assert old.day == DAY2
+    assert _shrunk(old, old) == ""
+
+
+def test_an_id_that_gains_a_second_designation_is_not_reported_as_added_and_removed(
+    tmp_path: Path,
+) -> None:
+    pc, mua, sites = day_one()
+    write_day(tmp_path, DAY1, pc=pc, mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 0
+    newer = [
+        comp(
+            "1000000002",
+            "99011",
+            **{
+                "HPSA Designation Date": "05/05/2025",
+                "HPSA Score": "9",
+                "HPSA Status": "Withdrawn",
+            },
+        ),
+        *pc,
+    ]
+    write_day(tmp_path, DAY2, pc=newer, mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 0
+    rows = read_csv(tmp_path / "data" / "areas" / "changes.csv")
+    kinds = {(r["key"], r["kind"]) for r in rows}
+    assert not any(
+        k.startswith("PC/1000000002") and kind == "no longer listed" for k, kind in kinds
+    )
+    added = [r for r in rows if r["kind"] == "added"]
+    assert [r["key"] for r in added] == ["PC/1000000002~2025-05-05~geographic-hpsa"]
+
+
+# ---- the day-one tables ---------------------------------------------------------------------
+
+
+def dated_fixture(root: Path) -> None:
+    """Events on and around the edge of the 365-day window that ends on DAY2."""
+    pc = [
+        comp(
+            "1000000001",
+            "99001",
+            **{
+                "HPSA Designation Date": "01/02/2025",
+                "HPSA Designation Last Update Date": "01/02/2026",
+            },
+        ),
+        comp(
+            "1000000002",
+            "99002",
+            **{
+                "HPSA Designation Date": "01/01/2025",
+                "HPSA Designation Last Update Date": "01/01/2025",
+                "HPSA Status": "Withdrawn",
+                "Withdrawn Date": "06/30/2025",
+            },
+        ),
+        comp(
+            "1000000003",
+            "99003",
+            **{
+                "HPSA Status": "Proposed For Withdrawal",
+                "Primary State Abbreviation": "YY",
+                "State Abbreviation": "YY",
+                "HPSA Designation Date": "01/01/2000",
+                "HPSA Designation Last Update Date": "01/01/2000",
+            },
+        ),
+        comp(
+            "1000000004",
+            "99004",
+            **{
+                "Primary State Abbreviation": "YY",
+                "State Abbreviation": "ZZ",
+                "HPSA Designation Date": "01/01/2000",
+                "HPSA Designation Last Update Date": "01/01/2000",
+            },
+        ),
+    ]
+    mua = [
+        mua_row(**{"MUA/P Update Date String": "2025-12-31"}),
+        mua_row(
+            **{
+                "MUA/P ID": "00901",
+                "MUA/P Designation Date String": "2000-01-01",
+                "MUA/P Update Date String": "2000-01-01",
+            }
+        ),
+    ]
+    sites = [
+        site_row(**{"Site Added to Scope this Date": "01/02/2025"}),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000002",
+                "Site Added to Scope this Date": "01/01/2025",
+                "Site Status Description": "Inactive",
+                "Site State Abbreviation": "YY",
+            }
+        ),
+    ]
+    write_day(root, DAY2, pc=pc, mua=mua, sites=sites)
+    assert run(root, "snapshot") == 0
+    assert run(root, "build") == 0
+
+
+def test_recent_events_are_counted_from_the_snapshot_day_and_say_what_they_are(
+    tmp_path: Path,
+) -> None:
+    dated_fixture(tmp_path)
+    data = tmp_path / "data" / "areas"
+    rows = read_csv(data / "recent.csv")
+    got = {(r["key"], r["event"], r["event_date_iso"]) for r in rows}
+    assert got == {
+        ("PC/1000000001", "designated", "2025-01-02"),
+        ("PC/1000000001", "updated", "2026-01-02"),
+        ("PC/1000000002", "withdrawn", "2025-06-30"),
+        ("00900", "updated", "2025-12-31"),
+    }
+    assert [r["event_date_iso"] for r in rows] == sorted(
+        (r["event_date_iso"] for r in rows), reverse=True
+    )
+    document = json.loads((data / "recent.json").read_text())
+    assert document["window_start"] == "2025-01-02"
+    assert document["window_end"] == DAY2
+    assert "does not say what was updated" in document["notes"]["updated"]
+    assert len(document["rows"]) == len(rows)
+    assert document["columns"] == list(build.RECENT_COLUMNS)
+
+
+def test_proposed_and_site_tables(tmp_path: Path) -> None:
+    dated_fixture(tmp_path)
+    data = tmp_path / "data" / "areas"
+    proposed = read_csv(data / "proposed.csv")
+    assert [(r["key"], r["state"]) for r in proposed] == [("PC/1000000003", "YY")]
+    sites = read_csv(data / "sites-recent.csv")
+    got = {(r["key"], r["reason"]) for r in sites}
+    assert got == {
+        ("BPS-H80-000001", build.REASON_ADDED),
+        ("BPS-H80-000002", build.REASON_STATUS),
+    }
+
+
+def test_state_counts_can_be_reproduced_from_the_rows(tmp_path: Path) -> None:
+    dated_fixture(tmp_path)
+    data = tmp_path / "data" / "areas"
+    states = json.loads((data / "states.json").read_text())["states"]
+    assert sorted(states) == ["YY", "ZZ"]
+    zz = states["ZZ"]
+    assert zz["designations"]["hpsa-pc"]["Designated"] == {"designations": 1, "file_rows": 1}
+    assert zz["designations"]["hpsa-pc"]["Withdrawn"] == {"designations": 1, "file_rows": 1}
+    assert zz["designations"]["hpsa-pc"]["Proposed For Withdrawal"]["designations"] == 0
+    assert zz["designations"]["hpsa-dh"]["Designated"]["designations"] == 1
+    assert zz["designations"]["mua"]["Designated"] == {"designations": 2, "file_rows": 2}
+    assert zz["recent_events"]["hpsa-pc"] == {"designated": 1, "updated": 1, "withdrawn": 1}
+    assert zz["recent_events"]["mua"] == {"designated": 0, "updated": 1, "withdrawn": 0}
+    assert zz["sites"] == {"Active": 1}
+    assert zz["sites_added_to_scope_in_window"] == 1
+    yy = states["YY"]
+    assert yy["sites"] == {"Active": 0, "Inactive": 1}
+    assert yy["sites_not_active"] == 1
+    # A designation of YY with a component in ZZ is counted once for each state, and said so.
+    assert yy["designations_with_components_in_other_states"] == 1
+    assert zz["designations_from_other_primary_states_with_components_here"] == 1
+    assert yy["designations"]["hpsa-pc"]["Proposed For Withdrawal"]["designations"] == 1
+
+
+def test_one_file_per_state_holds_everything_for_that_state(tmp_path: Path) -> None:
+    make_two_days(tmp_path)
+    assert run(tmp_path, "build") == 0
+    data = tmp_path / "data" / "areas"
+    zz = json.loads((data / "states" / "ZZ.json").read_text())
+    assert zz["state"] == "ZZ"
+    assert zz["counts"]["designations"]["hpsa-pc"]["Withdrawn"]["designations"] == 1
+    assert {r["kind"] for r in zz["changes"]} == set(changes.KINDS)
+    assert len(zz["changes"]) == len(read_csv(data / "changes.csv"))
+    assert zz["recent_columns"] == list(build.RECENT_COLUMNS)
+    index = json.loads((data / "index.json").read_text())
+    assert index["snapshot_day"] == DAY2
+    assert index["states"] == ["ZZ"]
+    assert index["file_bytes"]["changes.csv"] == (data / "changes.csv").stat().st_size
+    assert index["file_bytes"]["states/ZZ.json"] == (data / "states" / "ZZ.json").stat().st_size
+    assert index["change_rows_so_far"] == len(zz["changes"])
+
+
+def test_the_tables_do_not_depend_on_the_clock(tmp_path: Path) -> None:
+    dated_fixture(tmp_path)
+    first = tree_bytes(tmp_path)
+    assert run(tmp_path, "build") == 0
+    assert tree_bytes(tmp_path) == first
+    assert str(build.window(DAY2)) == "('2025-01-02', '2026-01-02')"
+
+
+def test_nothing_that_must_be_dropped_reaches_any_committed_file(tmp_path: Path) -> None:
+    make_two_days(tmp_path)
+    assert run(tmp_path, "build") == 0
+    everything = tree_bytes(tmp_path).decode()
+    for secret in (*SECRETS, EXTRA_VALUE):
+        assert secret not in everything
+
+
+# ---- check ----------------------------------------------------------------------------------
+
+
+def test_check_passes_on_a_fresh_build_and_fails_when_a_file_is_changed(tmp_path: Path) -> None:
+    make_two_days(tmp_path)
+    assert run(tmp_path, "build") == 0
+    assert run(tmp_path, "check") == 0
+    target = tmp_path / "data" / "areas" / "proposed.csv"
+    original = target.read_bytes()
+    target.write_bytes(original + b"extra\n")
+    assert run(tmp_path, "check") == 1
+    target.write_bytes(original)
+    assert run(tmp_path, "check") == 0
+    (tmp_path / "data" / "areas" / "states" / "QQ.json").write_text("{}\n")
+    assert run(tmp_path, "check") == 1
+
+
+def test_check_fails_on_a_web_address_or_a_telephone_number(tmp_path: Path) -> None:
+    make_two_days(tmp_path)
+    assert run(tmp_path, "build") == 0
+    note = tmp_path / "data" / "areas" / "states" / "ZZ.json"
+    note.write_text(
+        note.read_text().replace('"state": "ZZ"', '"state": "ZZ", "x": "(555) 010-0100"')
+    )
+    assert run(tmp_path, "check") == 1
+
+
+def test_check_without_a_snapshot_says_what_to_run(tmp_path: Path) -> None:
+    assert run(tmp_path, "check") == 1
+
+
+def test_changes_command_compares_two_folders(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    pc, mua, sites = day_one()
+    write_day(tmp_path, DAY1, pc=pc, mua=mua, sites=sites)
+    one = snapshot.build(tmp_path, DAY1)
+    pc, mua, sites = day_two()
+    write_day(tmp_path, DAY2, pc=pc, mua=mua, sites=sites)
+    two = snapshot.build(tmp_path, DAY2)
+    for folder, snap in (("one", one), ("two", two)):
+        for name, content in snap.files().items():
+            target = tmp_path / folder / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(content)
+    assert run(tmp_path, "changes", str(tmp_path / "one"), str(tmp_path / "two")) == 0
+    out = capsys.readouterr().out
+    assert "hpsa: withdrawn: 1" in out
+    assert "sites: site moved: 1" in out
+    assert "(555)" not in out
