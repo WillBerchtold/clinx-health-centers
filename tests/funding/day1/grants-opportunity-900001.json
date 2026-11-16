@@ -1,0 +1,116 @@
+{
+ "errorcode": 0,
+ "msg": "Webservice Succeeds",
+ "token": "TOKEN-MADE-UP",
+ "data": {
+  "id": 900001,
+  "revision": 1,
+  "opportunityNumber": "MADE-26-001",
+  "opportunityTitle": "Made-Up Health Center Growth Program &ndash; Round 1",
+  "owningAgencyCode": "HHS-HRSA",
+  "publisherUid": "PUBLISHER-MADE-UP",
+  "docType": "forecast",
+  "ost": "FORECASTED",
+  "opportunityCategory": {
+   "category": "D",
+   "description": "Discretionary"
+  },
+  "agencyDetails": {
+   "code": "HRSA",
+   "seed": "HHS-HRSA",
+   "agencyName": "Made-Up Health Services Agency",
+   "agencyCode": "HHS-HRSA",
+   "topAgencyCode": "HHS"
+  },
+  "cfdas": [
+   {
+    "id": 1,
+    "opportunityId": 900001,
+    "cfdaNumber": "93.224",
+    "programTitle": "Health Center Program"
+   }
+  ],
+  "forecast": {
+   "agencyContactName": "CONTACT-NAME-MADE-UP",
+   "agencyContactPhone": "CONTACT-PHONE-MADE-UP",
+   "agencyContactEmail": "CONTACT-EMAIL-MADE-UP",
+   "agencyContactEmailDesc": "CONTACT-EMAIL-MADE-UP",
+   "opportunityId": 900001,
+   "version": 2,
+   "fiscalYear": 2027,
+   "postingDate": "Jan 05, 2026 12:00:00 AM EST",
+   "postingDateStr": "2026-01-05-00-00-00",
+   "archiveDate": "Sep 30, 2027 12:00:00 AM EDT",
+   "archiveDateStr": "2027-09-30-00-00-00",
+   "estSynopsisPostingDate": "Mar 20, 2026 12:00:00 AM EDT",
+   "estSynopsisPostingDateStr": "2026-03-20-00-00-00",
+   "estApplicationResponseDate": "May 15, 2026 12:00:00 AM EDT",
+   "estApplicationResponseDateStr": "2026-05-15-00-00-00",
+   "estApplicationResponseDateDesc": "Applications are due by 11:59 p.m. on the listed day.",
+   "estAwardDate": "Aug 01, 2026 12:00:00 AM EDT",
+   "estAwardDateStr": "2026-08-01-00-00-00",
+   "estProjectStartDate": "Sep 01, 2026 12:00:00 AM EDT",
+   "estProjectStartDateStr": "2026-09-01-00-00-00",
+   "costSharing": false,
+   "numberOfAwards": "4",
+   "estimatedFunding": "1200000",
+   "awardCeiling": "400000",
+   "awardFloor": "0",
+   "estimatedFundingFormatted": "1,200,000",
+   "awardCeilingFormatted": "400,000",
+   "awardFloorFormatted": "0",
+   "forecastDesc": "<p>Made-up support for health centers &amp; partners.&nbsp;</p><p>Second paragraph.</p>",
+   "applicantEligibilityDesc": "Public or private nonprofit entities.",
+   "modComments": "Updated the estimated posting date.",
+   "lastUpdatedDate": "Feb 02, 2026 10:00:00 AM EST",
+   "applicantTypes": [
+    {
+     "id": "12",
+     "description": "Nonprofits having a 501(c)(3) status"
+    }
+   ],
+   "fundingInstruments": [
+    {
+     "id": "G",
+     "description": "Grant"
+    }
+   ],
+   "fundingActivityCategories": [
+    {
+     "id": "HL",
+     "description": "Health"
+    }
+   ],
+   "agencyDetails": {
+    "code": "HRSA",
+    "seed": "HHS-HRSA",
+    "agencyName": "Made-Up Health Services Agency",
+    "agencyCode": "HHS-HRSA",
+    "topAgencyCode": "HHS"
+   },
+   "fundingDescLinkUrl": "https://example.gov/made-up",
+   "fundingDescLinkDesc": "Made-up program page"
+  },
+  "opportunityHistoryDetails": [
+   {
+    "oppHistId": {
+     "opportunityId": 900001,
+     "revision": 0
+    },
+    "publisherUid": "PUBLISHER-MADE-UP",
+    "forecast": {
+     "agencyContactName": "CONTACT-NAME-MADE-UP",
+     "agencyContactPhone": "CONTACT-PHONE-MADE-UP",
+     "agencyContactEmail": "CONTACT-EMAIL-MADE-UP",
+     "agencyContactEmailDesc": "CONTACT-EMAIL-MADE-UP",
+     "estimatedFunding": "HISTORY-ONLY-MARK"
+    }
+   }
+  ],
+  "modifiedComments": "Updated the estimated posting date.",
+  "opportunityPkgs": [],
+  "synopsisAttachmentFolders": [],
+  "relatedOpps": [],
+  "listed": "L"
+ }
+}

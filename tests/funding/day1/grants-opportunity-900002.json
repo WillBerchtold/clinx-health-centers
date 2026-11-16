@@ -1,0 +1,117 @@
+{
+ "errorcode": 0,
+ "msg": "Webservice Succeeds",
+ "token": "TOKEN-MADE-UP",
+ "data": {
+  "id": 900002,
+  "revision": 0,
+  "opportunityNumber": "MADE-26-002",
+  "opportunityTitle": "Made-Up Workforce Notice",
+  "publisherUid": "PUBLISHER-MADE-UP",
+  "docType": "synopsis",
+  "ost": "POSTED",
+  "opportunityCategory": {
+   "category": "D",
+   "description": "Discretionary"
+  },
+  "agencyDetails": {
+   "code": "HRSA",
+   "seed": "HHS-HRSA",
+   "agencyName": "Made-Up Health Services Agency",
+   "agencyCode": "HHS-HRSA",
+   "topAgencyCode": "HHS"
+  },
+  "cfdas": [
+   {
+    "id": 2,
+    "opportunityId": 900002,
+    "cfdaNumber": "93.999",
+    "programTitle": "Made-Up Workforce Program"
+   }
+  ],
+  "originalDueDate": "Apr 10, 2026 12:00:00 AM EST",
+  "originalDueDateDesc": "Applications are due by 11:59 p.m. on the listed day.",
+  "forecast": {
+   "agencyContactName": "CONTACT-NAME-MADE-UP",
+   "agencyContactPhone": "CONTACT-PHONE-MADE-UP",
+   "agencyContactEmail": "CONTACT-EMAIL-MADE-UP",
+   "agencyContactEmailDesc": "CONTACT-EMAIL-MADE-UP",
+   "postingDate": "Dec 01, 2025 12:00:00 AM EST",
+   "postingDateStr": "2025-12-01-00-00-00",
+   "estSynopsisPostingDate": "Feb 01, 2026 12:00:00 AM EST",
+   "estSynopsisPostingDateStr": "2026-02-01-00-00-00",
+   "estApplicationResponseDate": "Mar 31, 2026 12:00:00 AM EDT",
+   "estApplicationResponseDateStr": "2026-03-31-00-00-00",
+   "estAwardDate": "Jun 01, 2026 12:00:00 AM EDT",
+   "estAwardDateStr": "2026-06-01-00-00-00",
+   "estProjectStartDate": "Jul 01, 2026 12:00:00 AM EDT",
+   "estProjectStartDateStr": "2026-07-01-00-00-00",
+   "estimatedFunding": "EARLIER-FORECAST-MONEY"
+  },
+  "synopsis": {
+   "agencyContactName": "CONTACT-NAME-MADE-UP",
+   "agencyContactPhone": "CONTACT-PHONE-MADE-UP",
+   "agencyContactEmail": "CONTACT-EMAIL-MADE-UP",
+   "agencyContactEmailDesc": "CONTACT-EMAIL-MADE-UP",
+   "opportunityId": 900002,
+   "version": 1,
+   "agencyPhone": "CONTACT-PHONE-MADE-UP",
+   "agencyContactDesc": "CONTACT-NAME-MADE-UP",
+   "agencyAddressDesc": "CONTACT-NAME-MADE-UP",
+   "postingDate": "Feb 10, 2026 12:00:00 AM EST",
+   "postingDateStr": "2026-02-10-00-00-00",
+   "archiveDate": "Jun 30, 2026 12:00:00 AM EDT",
+   "archiveDateStr": "2026-06-30-00-00-00",
+   "responseDate": "Apr 10, 2026 12:00:00 AM EDT",
+   "responseDateStr": "2026-04-10-00-00-00",
+   "responseDateDesc": "Applications are due by 11:59 p.m. on the listed day.",
+   "costSharing": true,
+   "numberOfAwards": "None",
+   "estimatedFunding": "500000",
+   "awardCeiling": "500000",
+   "awardFloor": "50000",
+   "synopsisDesc": "<p>Made-up notice. Questions go to PLACEHOLDER-DESCRIPTION-CONTACT.</p>",
+   "applicantTypes": [
+    {
+     "id": "25",
+     "description": "Others"
+    }
+   ],
+   "fundingInstruments": [
+    {
+     "id": "CA",
+     "description": "Cooperative Agreement"
+    }
+   ],
+   "fundingActivityCategories": [
+    {
+     "id": "HL",
+     "description": "Health"
+    }
+   ],
+   "lastUpdatedDate": "Feb 10, 2026 09:00:00 AM EST"
+  },
+  "opportunityHistoryDetails": [],
+  "opportunityPkgs": [
+   {
+    "packageId": "PKG0000001",
+    "openingDate": "2026-02-10",
+    "openingDateStr": "2026-02-10-00-00-00",
+    "closingDate": "2026-04-10",
+    "closingDateStr": "2026-04-10-00-00-00",
+    "contactInfo": "CONTACT-NAME-MADE-UP"
+   }
+  ],
+  "synopsisAttachmentFolders": [
+   {
+    "folderName": "Full Announcement",
+    "synopsisAttachments": [
+     {
+      "fileName": "MADE-26-002 Full Announcement.pdf",
+      "fileDescription": "x"
+     }
+    ]
+   }
+  ]
+ }
+}

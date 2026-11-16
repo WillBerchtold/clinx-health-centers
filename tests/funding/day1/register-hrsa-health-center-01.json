@@ -1,0 +1,46 @@
+{
+ "count": 2,
+ "total_pages": 1,
+ "results": [
+  {
+   "document_number": "2026-00001",
+   "title": "Made-Up Information Collection &amp; Comment Request",
+   "type": "Notice",
+   "action": "Notice.",
+   "agency_names": [
+    "Made-Up Department",
+    "Made-Up Health Services Agency"
+   ],
+   "publication_date": "2026-02-20",
+   "comments_close_on": "2026-04-20",
+   "effective_on": null,
+   "dates": "Comments are due April 20, 2026.",
+   "abstract": "Made-up abstract.",
+   "html_url": "https://example.gov/2026-00001",
+   "pdf_url": "https://example.gov/2026-00001.pdf",
+   "docket_ids": [],
+   "regulation_id_numbers": [],
+   "internal_note": "UNKNOWN-FIELD-MADE-UP"
+  },
+  {
+   "document_number": "2026-00002",
+   "title": "Made-Up Rule for federally qualified health centers",
+   "type": "Rule",
+   "action": "Notice.",
+   "agency_names": [
+    "Made-Up Department",
+    "Made-Up Health Services Agency"
+   ],
+   "publication_date": "2026-02-20",
+   "comments_close_on": null,
+   "effective_on": "2026-06-01",
+   "dates": "Effective June 1, 2026.",
+   "abstract": "Made-up abstract.",
+   "html_url": "https://example.gov/2026-00002",
+   "pdf_url": "https://example.gov/2026-00002.pdf",
+   "docket_ids": [],
+   "regulation_id_numbers": [],
+   "internal_note": "UNKNOWN-FIELD-MADE-UP"
+  }
+ ]
+}

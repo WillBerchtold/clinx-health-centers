@@ -1,0 +1,385 @@
+{
+  "counts": {
+    "opportunities": 49,
+    "opportunities_by_status": {
+      "forecasted": 47,
+      "posted": 2
+    },
+    "opportunities_with_date_conflicts": 0,
+    "register_documents": 32
+  },
+  "day": "2026-11-16",
+  "dropped_fields_by_name": {
+    ".data.agencyDetails.code": 49,
+    ".data.agencyDetails.seed": 49,
+    ".data.agencyDetails.topAgencyCode": 49,
+    ".data.assistCompatible": 49,
+    ".data.assistURL": 49,
+    ".data.cfdas[].id": 49,
+    ".data.cfdas[].opportunityId": 49,
+    ".data.closedOpportunityPkgs[]": 49,
+    ".data.draftMode": 49,
+    ".data.errorMessages[]": 49,
+    ".data.flag2006": 49,
+    ".data.forecast.agencyCode": 49,
+    ".data.forecast.agencyContactEmail": 49,
+    ".data.forecast.agencyContactEmailDesc": 49,
+    ".data.forecast.agencyContactName": 49,
+    ".data.forecast.agencyContactPhone": 49,
+    ".data.forecast.agencyDetails.agencyCode": 49,
+    ".data.forecast.agencyDetails.agencyName": 49,
+    ".data.forecast.agencyDetails.code": 49,
+    ".data.forecast.agencyDetails.seed": 49,
+    ".data.forecast.agencyDetails.topAgencyCode": 49,
+    ".data.forecast.applicantEligibilityDesc": 1,
+    ".data.forecast.applicantTypes[].description": 2,
+    ".data.forecast.applicantTypes[].id": 2,
+    ".data.forecast.archiveDate": 2,
+    ".data.forecast.archiveDateStr": 2,
+    ".data.forecast.awardCeiling": 2,
+    ".data.forecast.awardCeilingFormatted": 49,
+    ".data.forecast.awardFloor": 2,
+    ".data.forecast.awardFloorFormatted": 49,
+    ".data.forecast.costSharing": 2,
+    ".data.forecast.createTimeStamp": 49,
+    ".data.forecast.createTimeStampStr": 49,
+    ".data.forecast.createdDate": 49,
+    ".data.forecast.estApplicationResponseDateDesc": 2,
+    ".data.forecast.estimatedFunding": 2,
+    ".data.forecast.estimatedFundingFormatted": 49,
+    ".data.forecast.fiscalYear": 2,
+    ".data.forecast.forecastDesc": 2,
+    ".data.forecast.fundingActivityCategories[].description": 2,
+    ".data.forecast.fundingActivityCategories[].id": 2,
+    ".data.forecast.fundingInstruments[].description": 2,
+    ".data.forecast.fundingInstruments[].id": 2,
+    ".data.forecast.lastUpdatedDate": 2,
+    ".data.forecast.modComments": 2,
+    ".data.forecast.numberOfAwards": 2,
+    ".data.forecast.opportunityId": 49,
+    ".data.forecast.sendEmail": 16,
+    ".data.forecast.version": 49,
+    ".data.forecastHistCount": 49,
+    ".data.forecastModifiedFields[]": 49,
+    ".data.listed": 16,
+    ".data.opportunityCategory.category": 49,
+    ".data.opportunityHistoryDetails[] (every field of every earlier revision)": 49,
+    ".data.opportunityPkgs[].agencyDetails.agencyCode": 2,
+    ".data.opportunityPkgs[].agencyDetails.agencyName": 2,
+    ".data.opportunityPkgs[].agencyDetails.code": 2,
+    ".data.opportunityPkgs[].agencyDetails.seed": 2,
+    ".data.opportunityPkgs[].agencyDetails.topAgencyCode": 2,
+    ".data.opportunityPkgs[].cfdaNumber": 2,
+    ".data.opportunityPkgs[].competitionId": 2,
+    ".data.opportunityPkgs[].competitionTitle": 2,
+    ".data.opportunityPkgs[].contactInfo": 2,
+    ".data.opportunityPkgs[].dialect": 2,
+    ".data.opportunityPkgs[].electronicRequired": 2,
+    ".data.opportunityPkgs[].expectedApplicationCount": 2,
+    ".data.opportunityPkgs[].expectedApplicationSize": 2,
+    ".data.opportunityPkgs[].extension": 2,
+    ".data.opportunityPkgs[].familyId": 2,
+    ".data.opportunityPkgs[].gracePeriod": 2,
+    ".data.opportunityPkgs[].id": 2,
+    ".data.opportunityPkgs[].isMultiProject": 2,
+    ".data.opportunityPkgs[].lastUpdate": 2,
+    ".data.opportunityPkgs[].mimetype": 2,
+    ".data.opportunityPkgs[].openToApplicantType": 2,
+    ".data.opportunityPkgs[].opportunityNumber": 2,
+    ".data.opportunityPkgs[].opportunityTitle": 2,
+    ".data.opportunityPkgs[].owningAgencyCode": 2,
+    ".data.opportunityPkgs[].programTitle": 2,
+    ".data.opportunityPkgs[].topAgencyDetails.agencyCode": 2,
+    ".data.opportunityPkgs[].topAgencyDetails.agencyName": 2,
+    ".data.opportunityPkgs[].topAgencyDetails.code": 2,
+    ".data.opportunityPkgs[].topAgencyDetails.seed": 2,
+    ".data.opportunityPkgs[].topAgencyDetails.topAgencyCode": 2,
+    ".data.opportunityPkgs[].topportunityId": 2,
+    ".data.opportunityPkgs[].workspaceCompatibleFlag": 2,
+    ".data.owningAgencyCode": 49,
+    ".data.publisherUid": 49,
+    ".data.relatedOpps[]": 49,
+    ".data.synAttChangeComments[]": 49,
+    ".data.synPostDateInPast": 49,
+    ".data.synopsis.agencyAddressDesc": 2,
+    ".data.synopsis.agencyCode": 2,
+    ".data.synopsis.agencyContactDesc": 2,
+    ".data.synopsis.agencyContactEmail": 2,
+    ".data.synopsis.agencyContactEmailDesc": 2,
+    ".data.synopsis.agencyContactName": 2,
+    ".data.synopsis.agencyContactPhone": 2,
+    ".data.synopsis.agencyDetails.agencyCode": 2,
+    ".data.synopsis.agencyDetails.agencyName": 2,
+    ".data.synopsis.agencyDetails.code": 2,
+    ".data.synopsis.agencyDetails.seed": 2,
+    ".data.synopsis.agencyDetails.topAgencyCode": 2,
+    ".data.synopsis.agencyName": 2,
+    ".data.synopsis.agencyPhone": 2,
+    ".data.synopsis.awardCeilingFormatted": 2,
+    ".data.synopsis.awardFloorFormatted": 2,
+    ".data.synopsis.createTimeStamp": 2,
+    ".data.synopsis.createTimeStampStr": 2,
+    ".data.synopsis.createdDate": 2,
+    ".data.synopsis.estimatedFundingFormatted": 2,
+    ".data.synopsis.opportunityId": 2,
+    ".data.synopsis.topAgencyDetails.agencyCode": 2,
+    ".data.synopsis.topAgencyDetails.agencyName": 2,
+    ".data.synopsis.topAgencyDetails.code": 2,
+    ".data.synopsis.topAgencyDetails.seed": 2,
+    ".data.synopsis.topAgencyDetails.topAgencyCode": 2,
+    ".data.synopsis.version": 2,
+    ".data.synopsisAttachmentFolders[].createdDate": 2,
+    ".data.synopsisAttachmentFolders[].folderName": 2,
+    ".data.synopsisAttachmentFolders[].folderType": 2,
+    ".data.synopsisAttachmentFolders[].id": 2,
+    ".data.synopsisAttachmentFolders[].lastUpdatedDate": 2,
+    ".data.synopsisAttachmentFolders[].opportunityId": 2,
+    ".data.synopsisAttachmentFolders[].synopsisAttachments[].createdDate": 2,
+    ".data.synopsisAttachmentFolders[].synopsisAttachments[].fileDescription": 2,
+    ".data.synopsisAttachmentFolders[].synopsisAttachments[].fileLobSize": 2,
+    ".data.synopsisAttachmentFolders[].synopsisAttachments[].id": 2,
+    ".data.synopsisAttachmentFolders[].synopsisAttachments[].mimeType": 2,
+    ".data.synopsisAttachmentFolders[].synopsisAttachments[].opportunityId": 2,
+    ".data.synopsisAttachmentFolders[].synopsisAttachments[].synopsisAttFolderId": 2,
+    ".data.synopsisAttachmentFolders[].zipLobSize": 2,
+    ".data.synopsisDocumentURLs[]": 49,
+    ".data.synopsisHistCount": 49,
+    ".data.synopsisModifiedFields[]": 49,
+    ".data.topAgencyDetails.agencyCode": 49,
+    ".data.topAgencyDetails.agencyName": 49,
+    ".data.topAgencyDetails.code": 49,
+    ".data.topAgencyDetails.seed": 49,
+    ".data.topAgencyDetails.topAgencyCode": 49,
+    ".errorcode": 49,
+    ".msg": 49,
+    ".search.data (all but oppHits)": 1,
+    ".search.errorcode": 1,
+    ".search.msg": 1,
+    ".search.oppHits[].agency": 49,
+    ".search.oppHits[].agencyCode": 49,
+    ".search.oppHits[].cfdaList": 49,
+    ".search.oppHits[].docType": 49,
+    ".search.oppHits[].id": 49,
+    ".search.oppHits[].number": 49,
+    ".search.oppHits[].title": 49,
+    ".search.token": 1,
+    ".token": 49
+  },
+  "files": [
+    {
+      "file": "grants-search-00000.json",
+      "sha256": "8a319e36f1551e9fd0b30c99423a3957ef7d4e5db8ad7f0676bcf687c07bd9e1"
+    },
+    {
+      "file": "grants-opportunity-363111.json",
+      "sha256": "ef0657de942958a3cafa0d5b4da366d4be1962c720797443ab83f73b3fbc1667"
+    },
+    {
+      "file": "grants-opportunity-363112.json",
+      "sha256": "7558f191aa6bf61bd2287321858842dae209ddbc983f2884d9d997d5b5a09b68"
+    },
+    {
+      "file": "grants-opportunity-363113.json",
+      "sha256": "956d72353841058e4b5670213ff2879fac635f0f9a4fb5b320e9a16c46881234"
+    },
+    {
+      "file": "grants-opportunity-363159.json",
+      "sha256": "02fb87a85123dbba4a915595f05ea81015f6fce2113a21958bcb71f739cd2cc1"
+    },
+    {
+      "file": "grants-opportunity-363160.json",
+      "sha256": "9d6bd3b944961c917f355e0f708f8507b3cfdbe91e27246d17b3b9519ff6082f"
+    },
+    {
+      "file": "grants-opportunity-363163.json",
+      "sha256": "58ad1624aab0fe2eae85bbe9c0c682dfa171acde014b24be003052cbf85e62e0"
+    },
+    {
+      "file": "grants-opportunity-363166.json",
+      "sha256": "2e6d429d4b69163c9dfe29d8f7a788b6eaeb83cf69cfd3f9bcfa335e8f023d1c"
+    },
+    {
+      "file": "grants-opportunity-363167.json",
+      "sha256": "5e2270628c66911b954c53ea442d53a0ea30e3663e0a4eee845e0284faaabdf9"
+    },
+    {
+      "file": "grants-opportunity-363272.json",
+      "sha256": "c1940ae137608e0a989f6dd9033bae7dd65020ca50f0b4a326f087a93a9c27a8"
+    },
+    {
+      "file": "grants-opportunity-363274.json",
+      "sha256": "f44325a019cbe93ffd5b692398b2c040b2b9f98b8bb0ac24b7f4b01481f0920b"
+    },
+    {
+      "file": "grants-opportunity-363275.json",
+      "sha256": "789a5913d7a27bf57ee669db5ef462365aa38a3efe2247e74231da4936672a38"
+    },
+    {
+      "file": "grants-opportunity-363277.json",
+      "sha256": "da428412b283f29a3ee90ad59212015fc174b557e212f0f90dd883b06b760f7b"
+    },
+    {
+      "file": "grants-opportunity-363324.json",
+      "sha256": "e27be97996bf92fd995967e0d38706bb4323711a7c57d5695a2c25bd1e1cfe62"
+    },
+    {
+      "file": "grants-opportunity-363392.json",
+      "sha256": "720a41370f146f68c868851aec2e58bcc3578e7d4861be144314c47a86dc263c"
+    },
+    {
+      "file": "grants-opportunity-363407.json",
+      "sha256": "59424c543beabea5bee8e2c10623337915338776f3962c7c9e6d3c3c0dbc78eb"
+    },
+    {
+      "file": "grants-opportunity-363409.json",
+      "sha256": "5dad65b626be7f80803cbfaf90c8bbfd6621f30d7d96ec1f06b798a8c7ded6ac"
+    },
+    {
+      "file": "grants-opportunity-363410.json",
+      "sha256": "b8f86bd83d50d1f49f27bd2767093359c398177345485672478925bee597fc33"
+    },
+    {
+      "file": "grants-opportunity-363411.json",
+      "sha256": "daff992f1a51a9fb0930aeb7dcac9618ec4bafcfba467feb342f37324d6c93a0"
+    },
+    {
+      "file": "grants-opportunity-363412.json",
+      "sha256": "fecbe9aa8ddd08c860f717132ba641376e9d0f7f0aadc59fdc3d394141889eaa"
+    },
+    {
+      "file": "grants-opportunity-363413.json",
+      "sha256": "c60d064ee67891ad06471d91edbf7b1a29b68c14f7f01be86856d40912e64d1e"
+    },
+    {
+      "file": "grants-opportunity-363414.json",
+      "sha256": "6c0c0195c6d66407ee172eb3beea05b881e08fd09083c2aa2bf6a83508e09351"
+    },
+    {
+      "file": "grants-opportunity-363415.json",
+      "sha256": "2eb53b821f5b256c058b139ad4d64e5903140f04e6d770a3e6954f96d8196bdb"
+    },
+    {
+      "file": "grants-opportunity-363419.json",
+      "sha256": "9503334dcc1f2997997cf7261b2eb8b8cdc1446ee1bd8464e6d55ed4e73486c4"
+    },
+    {
+      "file": "grants-opportunity-363420.json",
+      "sha256": "0857b8be0469b26f88057d0288dc2d7c86ae1aaf3fa26877c11e7e3e43b4cf89"
+    },
+    {
+      "file": "grants-opportunity-363421.json",
+      "sha256": "7fed251264dce07d86ae08c95ee2bd1a85b901bfb69f014e93671944874bc99b"
+    },
+    {
+      "file": "grants-opportunity-363450.json",
+      "sha256": "a358bc6e2ded0e4b8b74631fc0e98fb887179df5bfa433056e5f2a21b6092f00"
+    },
+    {
+      "file": "grants-opportunity-363508.json",
+      "sha256": "9adf3c182017c172dc424e20ae0cf12c630c3b7a2e687523f571b34ea6b5dfc0"
+    },
+    {
+      "file": "grants-opportunity-363509.json",
+      "sha256": "253f28fb57ca18753aac0d3c46ee5b8a011cbb45c31e00cbbd470497fa8942aa"
+    },
+    {
+      "file": "grants-opportunity-363511.json",
+      "sha256": "1cadce714c4f3a3cd75d6ad9c062cab6d91c4ceba35a6521e9de890700378301"
+    },
+    {
+      "file": "grants-opportunity-363512.json",
+      "sha256": "7f67edead344fdaa825c24ca95169d061500acf7b6c7bd7c3cb4b4e60f37b663"
+    },
+    {
+      "file": "grants-opportunity-363516.json",
+      "sha256": "9e9257b2d19cffe4e35c733865d719f6cb76a7f28ba069d8d4ac36822175624c"
+    },
+    {
+      "file": "grants-opportunity-363523.json",
+      "sha256": "fefa9d55c8ce875e284c3e93fa73a511cf0d9bc8be0bd48e793c42ae9ee5497e"
+    },
+    {
+      "file": "grants-opportunity-363532.json",
+      "sha256": "8951a7c3ab2d8594f6c4203c10281447fed4fb7e515c0a72d3759bbbe21439fe"
+    },
+    {
+      "file": "grants-opportunity-363533.json",
+      "sha256": "4d408a0cd0da338e4719eb49ebb5e0dee0e9f62867879e53530d94906952eb2b"
+    },
+    {
+      "file": "grants-opportunity-363546.json",
+      "sha256": "ba88f8c15d60284e475647532e5d3e9b74a4e9978975166d31bd86fefc39ba24"
+    },
+    {
+      "file": "grants-opportunity-363577.json",
+      "sha256": "e502031388c716d2fa37d6f8aac67b6e6ca50cca30963752ef12eb06cea1c50f"
+    },
+    {
+      "file": "grants-opportunity-363580.json",
+      "sha256": "6bad6205a18a0adb01df561aa369bf1b4456ebc25ab55395be8c6a40b1f6307a"
+    },
+    {
+      "file": "grants-opportunity-363581.json",
+      "sha256": "e7d1b7ff7888557c17f3c4ce5fa54297a669ed0599ce99cc5ca994d09a9e29b0"
+    },
+    {
+      "file": "grants-opportunity-363582.json",
+      "sha256": "3f3bb06dd6177342d7e689c0f3e6dc14d0c8ceb2fdb37d661be0c43645590e38"
+    },
+    {
+      "file": "grants-opportunity-363600.json",
+      "sha256": "966e3a72515a08e316d76745897ecb3b17800cc6059f8d6999bbf7b6f1bb9c99"
+    },
+    {
+      "file": "grants-opportunity-363601.json",
+      "sha256": "30f92e9e074ccf4be35954da6a5e28485448853ba5567d2cbfab468318ff845f"
+    },
+    {
+      "file": "grants-opportunity-363686.json",
+      "sha256": "837f31e4dec4912f43ef9a144b1fcd0cc4f3fa08e4b550cbd291ac336b9da00f"
+    },
+    {
+      "file": "grants-opportunity-363687.json",
+      "sha256": "63e76424936061f65ca07506826e99a0a65df8cdf0cd9b1d41b502474024d506"
+    },
+    {
+      "file": "grants-opportunity-363693.json",
+      "sha256": "aaa7cdea998a36f29e53cb52345c3b8f008e845c9ef7b370e01ddb3c2cc14596"
+    },
+    {
+      "file": "grants-opportunity-363694.json",
+      "sha256": "e85a32df54bdc14be095eabf1a9be93b8c3b42a6f01e93f61facdcc926fb88f5"
+    },
+    {
+      "file": "grants-opportunity-363697.json",
+      "sha256": "ffbfeaac0e1c13edc0623108ca8422a1a8718a99a26f6d20a309cfe5b3126390"
+    },
+    {
+      "file": "grants-opportunity-363777.json",
+      "sha256": "7b79700264d569eaa018b02c405456d9eb2e72a92ab2fe359e49fae3efc03abf"
+    },
+    {
+      "file": "grants-opportunity-363781.json",
+      "sha256": "903203b43c9ba7101900ae4fbde1aa76cbbedc44348e079320668adece6c7666"
+    },
+    {
+      "file": "grants-opportunity-364232.json",
+      "sha256": "c1a3a940b39af4dc109572aa3525e98a3cc24cd10c2fae3836d50beb2bcf27d7"
+    },
+    {
+      "file": "register-any-agency-fqhc-01.json",
+      "sha256": "2e6eaf1b5d825bb302fb6d921093e1b8b45c1b4dbc2ad83fd48fe2bfbe0b44c8"
+    },
+    {
+      "file": "register-hrsa-health-center-01.json",
+      "sha256": "a1873899f91141f872f1ff4176bd4fc4b9246b5318b3b99dffdc1c74496c937c"
+    }
+  ],
+  "removed_from_free_text": {
+    "register 2026-15633 dates: email": 1
+  },
+  "removed_from_free_text_total": {
+    "email": 1,
+    "phone": 0
+  }
+}
