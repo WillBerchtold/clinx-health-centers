@@ -2,10 +2,31 @@
 
 This part reads the yearly workbooks that HRSA publishes about the health centers it funds
 (the Uniform Data System, "UDS") and turns what ClinX keeps of them into plain tables. It covers
-the states listed in `reference/records/states.csv` (Rhode Island and Massachusetts) and the
-years 2021 to 2025. Every value in the tables is the text HRSA published, with HRSA's own marks
+the twelve places listed in `reference/records/states.csv` (Connecticut, Delaware, the District
+of Columbia, Maine, Maryland, Massachusetts, New Hampshire, New Jersey, New York, Pennsylvania,
+Rhode Island and Vermont) and the years 2021 to 2025: 258 health centers and 1,273 rows of one
+center in one year. Every value in the tables is the text HRSA published, with HRSA's own marks
 kept as marks. ClinX changes, rounds or fills in nothing, with one exception, the small-count
-rule below.
+rule below. For every other state and territory it keeps one thing, the number of health centers
+HRSA lists there each year (see "Coverage" below).
+
+| Place | Centers in 2021 | 2022 | 2023 | 2024 | 2025 | Centers in any year |
+| --- | --- | --- | --- | --- | --- | --- |
+| CT | 16 | 16 | 16 | 16 | 16 | 16 |
+| DC | 8 | 8 | 8 | 8 | 8 | 8 |
+| DE | 3 | 3 | 3 | 3 | 3 | 3 |
+| MA | 37 | 37 | 37 | 37 | 37 | 37 |
+| MD | 17 | 17 | 17 | 16 | 16 | 17 |
+| ME | 18 | 18 | 18 | 18 | 18 | 18 |
+| NH | 9 | 9 | 9 | 9 | 9 | 9 |
+| NJ | 24 | 23 | 23 | 23 | 23 | 25 |
+| NY | 63 | 63 | 63 | 63 | 64 | 64 |
+| PA | 42 | 42 | 42 | 42 | 40 | 42 |
+| RI | 8 | 8 | 8 | 8 | 8 | 8 |
+| VT | 11 | 11 | 11 | 11 | 11 | 11 |
+| All twelve | 256 | 255 | 255 | 254 | 253 | 258 |
+
+The rows are in the order of the two-letter codes.
 
 ## Sources
 
@@ -33,7 +54,8 @@ LibreOffice at `/Applications/LibreOffice.app` and the workbook.
 
 | In HRSA's workbook | In the snapshot |
 | --- | --- |
-| HealthCenterInfo, every health center | The 45 centers of the listed states, 17 named columns |
+| HealthCenterInfo, every health center | The centers of the listed states (253 to 256 a year), 17 named columns |
+| HealthCenterInfo, the state code of every row | `state_counts.csv`: each state code and how many health centers have it. Nothing else is kept about a center outside the listed states |
 | HealthCenterSiteInfo, HealthCenterZipCodes | Rows of those centers, named columns only |
 | Fourteen base tables (3A, 3B, 4, 5, 6A, 6B, 7_1, 7_2, 8A, 9D, 9E, HIT, OtherDataElements, Workforce) | The rows of those centers, every column, marks as published |
 | UIIDInfo (the dictionary) | All rows |
@@ -58,10 +80,12 @@ the `mark` column.
 In a column that counts patients, a published whole number from 1 to 15 becomes the token
 `withheld_by_clinx`, and the value and number stay empty. This applies in every committed file,
 the snapshot included. The check in `snapshot.json` (`small_count_check`) and in `index.json`
-gives the count per table. Findings: In 2023, 2024 and 2025 no cell needed it (0 cells
-withheld by ClinX). In 2021, 4 cells of Table 5 and in 2022, 36 cells of Table 5 held a
-number from 1 to 15 in a column HRSA uses `--` for in that year's file; ClinX withheld them. The
-ZIP code file has no such cells in the kept rows.
+gives the count per table. Findings for the twelve places: In 2023, 2024 and 2025 no cell
+needed it (0 cells withheld by ClinX). In 2021, 14 cells of Table 5 and in 2022, 174 cells of
+Table 5 held a whole number from 1 to 15 in a column titled "Patients (c)"; ClinX withheld
+them. HRSA's files of 2021 and 2022 use `--` nowhere in Table 5, and its files of 2023 to 2025
+do. No other table had such a cell in any year. The ZIP code file has no such cells in the kept
+rows.
 
 ## Output files in `data/records/`
 
@@ -78,10 +102,15 @@ ZIP code file has no such cells in the kept rows.
 | `verification.csv` | year and sheet | cells compared, agreed, differing, withheld cells confirmed |
 | `notes.csv` | note | exponent numbers (see below) |
 | `sum_rules.csv`, `differences.csv` | rule, difference | sums read from line titles and those that do not add up |
+| `coverage.csv`, `.json` | year and state code | year, state, health_centers, covered, verification (see "Coverage" below) |
 | `index.json` | the build | files, counts, reads per year, sum check counts |
 
-`key` is the BHCMISID, a text with leading zeros (for example `010030`). It is stable across
-2021 to 2025, as is the grant number. `number` is empty for a mark, a withheld cell, free text
+`key` is the BHCMISID, a text with leading zeros (for example `010030`). A key has the same
+grant number in every year it appears, and the build stops if one does not. Of the 258 keys,
+251 appear in all five years and 7 in some of them, each without a gap. The program never joins
+two keys: one name appears under one key and grant number in 2021 and 2022 and under another key
+and grant number in 2023 to 2025, and the tables keep them as two centers, as HRSA lists them.
+`number` is empty for a mark, a withheld cell, free text
 and any value with a leading zero. The funding flags were renamed in 2025 (MHC, HO and PH became
 MSAW, HP and RPH). They stay as published, side by side, and are never merged.
 
@@ -99,8 +128,8 @@ wins, and `kind_rule` is the rule's number (0 for `other`). One rule uses eviden
 * A number column that holds something which is not a number has that cell blanked and counted
   (none were found).
 * Typed free text is dropped, its marks kept. Counts per column and year are in `snapshot.json`
-  (`free_text_cells_dropped`): 353 cells in 24 columns in 2021, 409 in 26 in 2022, 372 in 27 in
-  2023, 368 in 25 in 2024 and 372 in 28 in 2025.
+  (`free_text_cells_dropped`): 1,576 cells in 27 columns in 2021, 1,870 in 29 in 2022, 1,813 in
+  29 in 2023, 1,876 in 28 in 2024 and 1,819 in 31 in 2025.
 
 ## Unnamed rows
 
@@ -108,7 +137,10 @@ In 2021 to 2024, Tables 5, 8A and 9D hold rows whose ID is `---` and whose cells
 The reader requires that. Then `table_status.csv` says `row_withheld_unnamed` for a center with
 no named row only if the number of unnamed rows equals the number of centers in the file that
 have no named row; otherwise it says `row_absent`. The program never says which unnamed row is
-whose.
+whose. The two numbers are equal in each of those tables and years, so no row says `row_absent`.
+Of the twelve places' centers, 240 have no named row in each of the three tables in 2021, 104
+(Table 5), 111 (Table 8A) and 108 (Table 9D) in 2022, 131, 136 and 133 in 2023, and 131, 129 and
+133 in 2024. In 2025 every center has a named row in every table.
 
 ## Dictionary notes
 
@@ -122,9 +154,12 @@ dictionary's titles; the snapshot keeps both (`row_two_titles`).
 
 `verify` converts each workbook to CSV with LibreOffice and compares every kept text cell with
 the same cell in that CSV. A cell ClinX withheld must show a whole number from 1 to 15 there.
-All five years were read twice with no difference, so every row of `values.csv` says
-`two_reads`. Any row not covered would say `one_read`. The result per year is
-`snapshots/uds/<year>/verification.json`. The reading in the first pass is this program's own
+All five years were read twice with no difference (434,972 cells in 2021, 496,723 in 2022,
+741,813 in 2023, 742,158 in 2024 and 791,745 in 2025), so every row of `values.csv` says
+`two_reads`. Any row not covered would say `one_read`. All 188 cells ClinX withheld showed a
+whole number from 1 to 15. The count of health centers per state is read twice as well: the rows
+of LibreOffice's HealthCenterInfo file are counted by state, and all 59 counts agree in every
+year. The result per year is `snapshots/uds/<year>/verification.json`. The reading in the first pass is this program's own
 reader, which uses only the standard library.
 
 ## Sums that do not add up
@@ -133,18 +168,47 @@ Some titles state how a total is made ("Sum of Lines 11a through 11h", "Line 8a 
 those titles are read, with ranges following the dictionary's own order. When a total and all its
 parts are numbers they are added. The rule list is `sum_rules.csv` (rules that could not be read
 say why). `differences.csv` lists each total as published, its parts as published, and the sum
-ClinX calculated for the check, which is not a published figure. There are 31 such rows, all in
-Table 8A line 11, column Cc ("Total Cost After Allocation ..."), in 2022 (15), 2023 (6), 2024
-(5) and 2025 (5). `index.json` gives the number of sums checked per year. Nothing is corrected.
+ClinX calculated for the check, which is not a published figure. There are 227 such rows, all in
+Table 8A line 11, column Cc ("Total Cost After Allocation ..."), in 2022 (74), 2023 (52), 2024
+(52) and 2025 (49). `index.json` gives the number of sums checked per year (38,942 in all).
+Nothing is corrected.
 
 In every one of those rows the total is larger than the sum. Column c is cost after overhead is
 allocated, and the gap may be overhead added to line 11 and not to lines 11a to 11h. That reading
 has not been checked against HRSA's reporting manual, so ClinX does not call these rows errors and
 its pages do not show them as differences.
 
+## Coverage: the count of health centers in every state
+
+`coverage.csv` and `coverage.json` say, for each year and each state or territory code in the
+HealthCenterInfo sheet, how many health centers HRSA lists there (`health_centers`) and whether
+the records here cover that state (`covered`, `yes` or `no`). A state is covered when it is in
+`reference/records/states.csv` at the time the snapshot is made. Each workbook holds 59 codes:
+the 50 states, DC, and AS, FM, GU, MH, MP, PR, PW and VI. HRSA lists 1,373 health centers in
+2021, 1,370 in 2022, 1,363 in 2023, 1,359 in 2024 and 1,356 in 2025.
+
+The count for a state that is not covered is taken when the snapshot is made and kept in
+`snapshots/uds/<year>/state_counts.csv`, which holds a state code and a count and nothing else:
+no name, no ID and no address of a health center outside the listed states. A state text that is
+not two capital letters stops the snapshot. For a covered state the build requires the count to
+equal the number of centers kept for that state and year, and stops if it does not.
+
+`verification` says `two_reads` when the second read counted the same number for that state and
+year, and `one_read` otherwise. A code with no health center in a year has no row for that year.
+
+`coverage.csv` has one row per year and code, in the order of year and code. `coverage.json`
+holds the same rows under `rows`, and beside them `years`, `latest_year`, `covered_states` (the
+codes covered in the latest year), `totals` (for each year: the number of codes, the number of
+covered codes, the health centers in all, and the health centers in covered states) and a `note`
+that says what is counted. The counts are of health centers. They say nothing about patients, so
+the small-count rule does not touch them.
+
 ## Limits
 
 * Only the listed states and years.
 * The 2021 and 2022 workbooks read without guessing, with the notes above.
 * The shared string list of each workbook is held in memory while it is read.
-* The tables are large (about 38 MB for `data/records/`).
+* The tables are large: `data/records/` holds about 204 million bytes in 274 files. `values.csv`
+  is about 90 million bytes (1,847,014 rows) and the 258 files of `centers/` about 95 million.
+  The snapshots in `snapshots/uds/` are about 18 million bytes.
+* `build` and `check` hold every value in memory at once, about 1.3 GB for the twelve places.

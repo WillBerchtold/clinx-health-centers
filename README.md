@@ -22,7 +22,7 @@ Every part works in three steps, and each step is a folder.
 
 ## Each part in full
 
-- [Records](docs/records.md): what is kept from a workbook, HRSA's three marks, the small-count rule, the second read.
+- [Records](docs/records.md): which states are covered, what is kept from a workbook, HRSA's three marks, the small-count rule, the second read, and the count of health centers in every state.
 - [Funding](docs/funding.md): what is kept from an opportunity and a document, how a date is read, what "estimated" means.
 - [Areas](docs/areas.md): what is kept from each file, how two copies are compared, what a date in the file does and does not say.
 
