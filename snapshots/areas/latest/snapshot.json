@@ -1,0 +1,777 @@
+{
+  "day": "2026-11-16",
+  "ids_holding_more_than_one_designation": {
+    "BCD_HPSA_FCT_DET_DH.csv": [
+      "620153"
+    ],
+    "BCD_HPSA_FCT_DET_MH.csv": [],
+    "BCD_HPSA_FCT_DET_PC.csv": [
+      "12099920F8"
+    ],
+    "MUA_DET.csv": [
+      "00001",
+      "00002",
+      "00233",
+      "00307",
+      "00518",
+      "00520",
+      "01458",
+      "01489",
+      "01601",
+      "03742"
+    ]
+  },
+  "note": "The day is the folder the downloads were saved in. Every date in the tables is HRSA's own, as published.",
+  "rows_out": {
+    "hpsa.csv": 42941,
+    "mua.csv": 4930,
+    "sites.csv": 19616
+  },
+  "source_files": {
+    "BCD_HPSA_FCT_DET_DH.csv": {
+      "dates_that_could_not_be_read": {},
+      "dropped_columns": {
+        "(unnamed trailing column)": {
+          "reason": "an empty column at the end of the header",
+          "rows_with_a_value": 0
+        },
+        "Common Postal Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 7143
+        },
+        "Common Region Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "Common State Abbreviation": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "Common State County FIPS Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "Common State FIPS Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "Common State Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "County Equivalent Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "County or County Equivalent Federal Information Processing Standard Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "Data Warehouse Record Create Date": {
+          "reason": "the warehouse's own record date",
+          "rows_with_a_value": 47645
+        },
+        "Data Warehouse Record Create Date Text": {
+          "reason": "the warehouse's own record date",
+          "rows_with_a_value": 47645
+        },
+        "Discipline Class Number": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "HPSA Component Name": {
+          "reason": "belongs to one component; the components are counted and fingerprinted instead",
+          "rows_with_a_value": 47645
+        },
+        "HPSA Component Source Identification Number": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 7236
+        },
+        "HPSA Component State Abbreviation": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 40409
+        },
+        "HPSA Component Type Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "HPSA Designation Population Type Description": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "HPSA Metropolitan Indicator Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "HPSA Population Type Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 40409
+        },
+        "HPSA Status Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "HPSA Type Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "HPSA Withdrawn Date String": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 23122
+        },
+        "Latitude": {
+          "reason": "a coordinate",
+          "rows_with_a_value": 7232
+        },
+        "Longitude": {
+          "reason": "a coordinate",
+          "rows_with_a_value": 7232
+        },
+        "Primary State FIPS Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "Primary State Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "Rural Status Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 46095
+        },
+        "State FIPS Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "State Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "State and County Federal Information Processing Standard Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 47645
+        },
+        "U.S. - Mexico Border 100 Kilometer Indicator": {
+          "reason": "not needed to identify a designation or to see it change",
+          "rows_with_a_value": 47632
+        },
+        "U.S. - Mexico Border County Indicator": {
+          "reason": "not needed to identify a designation or to see it change",
+          "rows_with_a_value": 47645
+        }
+      },
+      "duplicate_component_rows": 97,
+      "rows_in": 47645,
+      "rows_out": 13427,
+      "unknown_columns_dropped": []
+    },
+    "BCD_HPSA_FCT_DET_MH.csv": {
+      "dates_that_could_not_be_read": {},
+      "dropped_columns": {
+        "(unnamed trailing column)": {
+          "reason": "an empty column at the end of the header",
+          "rows_with_a_value": 0
+        },
+        "Common Postal Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 7527
+        },
+        "Common Region Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "Common State Abbreviation": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "Common State County FIPS Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "Common State FIPS Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "Common State Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "County Equivalent Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "County or County Equivalent Federal Information Processing Standard Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "Data Warehouse Record Create Date": {
+          "reason": "the warehouse's own record date",
+          "rows_with_a_value": 42213
+        },
+        "Data Warehouse Record Create Date Text": {
+          "reason": "the warehouse's own record date",
+          "rows_with_a_value": 42213
+        },
+        "Discipline Class Number": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "HPSA Component Name": {
+          "reason": "belongs to one component; the components are counted and fingerprinted instead",
+          "rows_with_a_value": 42213
+        },
+        "HPSA Component Source Identification Number": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 7784
+        },
+        "HPSA Component State Abbreviation": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 34429
+        },
+        "HPSA Component Type Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "HPSA Designation Population Type Description": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "HPSA Metropolitan Indicator Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "HPSA Population Type Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 34429
+        },
+        "HPSA Status Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "HPSA Type Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "HPSA Withdrawn Date String": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 18457
+        },
+        "Latitude": {
+          "reason": "a coordinate",
+          "rows_with_a_value": 7782
+        },
+        "Longitude": {
+          "reason": "a coordinate",
+          "rows_with_a_value": 7782
+        },
+        "Primary State FIPS Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "Primary State Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "Rural Status Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 40943
+        },
+        "State FIPS Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "State Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "State and County Federal Information Processing Standard Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 42213
+        },
+        "U.S. - Mexico Border 100 Kilometer Indicator": {
+          "reason": "not needed to identify a designation or to see it change",
+          "rows_with_a_value": 42201
+        },
+        "U.S. - Mexico Border County Indicator": {
+          "reason": "not needed to identify a designation or to see it change",
+          "rows_with_a_value": 42213
+        }
+      },
+      "duplicate_component_rows": 0,
+      "rows_in": 42213,
+      "rows_out": 11589,
+      "unknown_columns_dropped": []
+    },
+    "BCD_HPSA_FCT_DET_PC.csv": {
+      "dates_that_could_not_be_read": {},
+      "dropped_columns": {
+        "(unnamed trailing column)": {
+          "reason": "an empty column at the end of the header",
+          "rows_with_a_value": 0
+        },
+        "Common Postal Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 7610
+        },
+        "Common Region Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "Common State Abbreviation": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "Common State County FIPS Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "Common State FIPS Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "Common State Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "County Equivalent Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "County or County Equivalent Federal Information Processing Standard Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "Data Warehouse Record Create Date": {
+          "reason": "the warehouse's own record date",
+          "rows_with_a_value": 81033
+        },
+        "Data Warehouse Record Create Date Text": {
+          "reason": "the warehouse's own record date",
+          "rows_with_a_value": 81033
+        },
+        "Discipline Class Number": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "HPSA Component Name": {
+          "reason": "belongs to one component; the components are counted and fingerprinted instead",
+          "rows_with_a_value": 81033
+        },
+        "HPSA Component Source Identification Number": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 7965
+        },
+        "HPSA Component State Abbreviation": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 73068
+        },
+        "HPSA Component Type Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "HPSA Designation Population Type Description": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "HPSA Metropolitan Indicator Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "HPSA Population Type Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 73068
+        },
+        "HPSA Status Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "HPSA Type Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "HPSA Withdrawn Date String": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 48531
+        },
+        "Latitude": {
+          "reason": "a coordinate",
+          "rows_with_a_value": 7930
+        },
+        "Longitude": {
+          "reason": "a coordinate",
+          "rows_with_a_value": 7930
+        },
+        "Primary State FIPS Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "Primary State Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "Rural Status Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 56141
+        },
+        "State FIPS Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "State Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "State and County Federal Information Processing Standard Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 81033
+        },
+        "U.S. - Mexico Border 100 Kilometer Indicator": {
+          "reason": "not needed to identify a designation or to see it change",
+          "rows_with_a_value": 80997
+        },
+        "U.S. - Mexico Border County Indicator": {
+          "reason": "not needed to identify a designation or to see it change",
+          "rows_with_a_value": 81033
+        }
+      },
+      "duplicate_component_rows": 4,
+      "rows_in": 81033,
+      "rows_out": 17925,
+      "unknown_columns_dropped": []
+    },
+    "Health_Center_Service_Delivery_and_LookAlike_Sites.csv": {
+      "dates_that_could_not_be_read": {},
+      "dropped_columns": {
+        "(unnamed trailing column)": {
+          "reason": "an empty column at the end of the header",
+          "rows_with_a_value": 0
+        },
+        "Congressional District Code": {
+          "reason": "names a member of Congress",
+          "rows_with_a_value": 19616
+        },
+        "Congressional District Name": {
+          "reason": "names a member of Congress",
+          "rows_with_a_value": 19616
+        },
+        "Congressional District Number": {
+          "reason": "names a member of Congress",
+          "rows_with_a_value": 19616
+        },
+        "County Description": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 19231
+        },
+        "County Equivalent Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 19231
+        },
+        "Data Warehouse Record Create Date": {
+          "reason": "the warehouse's own record date",
+          "rows_with_a_value": 19616
+        },
+        "FQHC Site Medicare Billing Number": {
+          "reason": "a billing or provider number",
+          "rows_with_a_value": 8736
+        },
+        "FQHC Site NPI Number": {
+          "reason": "a billing or provider number",
+          "rows_with_a_value": 6158
+        },
+        "Geocoding Artifact Address Primary X Coordinate": {
+          "reason": "a coordinate",
+          "rows_with_a_value": 19237
+        },
+        "Geocoding Artifact Address Primary Y Coordinate": {
+          "reason": "a coordinate",
+          "rows_with_a_value": 19237
+        },
+        "HHS Region Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 19616
+        },
+        "HHS Region Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 19239
+        },
+        "Health Center Location Identification Number": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 19616
+        },
+        "Health Center Location Setting Identification Number": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 19616
+        },
+        "Health Center Operating Calendar Surrogate Key": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 19616
+        },
+        "Health Center Operating Schedule Identification Number": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 19616
+        },
+        "Health Center Operator Identification Number": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 19616
+        },
+        "Health Center Organization City": {
+          "reason": "not needed to identify a designation or to see it change",
+          "rows_with_a_value": 19608
+        },
+        "Health Center Organization State": {
+          "reason": "not needed to identify a designation or to see it change",
+          "rows_with_a_value": 19608
+        },
+        "Health Center Organization Street Address": {
+          "reason": "not needed to identify a designation or to see it change",
+          "rows_with_a_value": 19608
+        },
+        "Health Center Organization ZIP Code": {
+          "reason": "not needed to identify a designation or to see it change",
+          "rows_with_a_value": 19599
+        },
+        "Health Center Status Identification Number": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 19616
+        },
+        "Health Center Type Identification Number": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 19616
+        },
+        "Name of U.S. Senator Number One": {
+          "reason": "names a member of Congress",
+          "rows_with_a_value": 19325
+        },
+        "Name of U.S. Senator Number Two": {
+          "reason": "names a member of Congress",
+          "rows_with_a_value": 19325
+        },
+        "Site Telephone Number": {
+          "reason": "a telephone number",
+          "rows_with_a_value": 19604
+        },
+        "Site Web Address": {
+          "reason": "a web address",
+          "rows_with_a_value": 10867
+        },
+        "State FIPS Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 19616
+        },
+        "State FIPS and Congressional District Number Code": {
+          "reason": "names a member of Congress",
+          "rows_with_a_value": 19616
+        },
+        "State Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 19616
+        },
+        "State and County Federal Information Processing Standard Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 19616
+        },
+        "U.S. - Mexico Border 100 Kilometer Indicator": {
+          "reason": "not needed to identify a designation or to see it change",
+          "rows_with_a_value": 19616
+        },
+        "U.S. - Mexico Border County Indicator": {
+          "reason": "not needed to identify a designation or to see it change",
+          "rows_with_a_value": 19616
+        },
+        "U.S. Congressional Representative Name": {
+          "reason": "names a member of Congress",
+          "rows_with_a_value": 19590
+        }
+      },
+      "duplicate_component_rows": 0,
+      "rows_in": 19616,
+      "rows_out": 19616,
+      "unknown_columns_dropped": []
+    },
+    "MUA_DET.csv": {
+      "dates_that_could_not_be_read": {},
+      "dropped_columns": {
+        "Census Tract": {
+          "reason": "belongs to one component; the components are counted and fingerprinted instead",
+          "rows_with_a_value": 20153
+        },
+        "Common Region Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "Common Region Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "Common State Abbreviation": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "Common State County FIPS Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "Common State FIPS Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "Common State Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "Complete County Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "County Description": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "County Equivalent Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "County Subdivision FIPS Code": {
+          "reason": "belongs to one component; the components are counted and fingerprinted instead",
+          "rows_with_a_value": 3250
+        },
+        "County Subdivision Name": {
+          "reason": "belongs to one component; the components are counted and fingerprinted instead",
+          "rows_with_a_value": 3250
+        },
+        "County or County Equivalent Federal Information Processing Standard Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "Data Warehouse Record Create Date": {
+          "reason": "the warehouse's own record date",
+          "rows_with_a_value": 20153
+        },
+        "Designation Date": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "Designation Type Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "HHS Region Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "HHS Region Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "MUA/P Population Type Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "MUA/P Status Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "MUA/P Update Date": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "Medically Underserved Area/Population (MUA/P) Component Geographic Name": {
+          "reason": "belongs to one component; the components are counted and fingerprinted instead",
+          "rows_with_a_value": 20153
+        },
+        "Medically Underserved Area/Population (MUA/P) Component Geographic Type Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "Medically Underserved Area/Population (MUA/P) Metropolitan Description": {
+          "reason": "has the same value on every row",
+          "rows_with_a_value": 20153
+        },
+        "Medically Underserved Area/Population (MUA/P) Metropolitan Indicator": {
+          "reason": "has the same value on every row",
+          "rows_with_a_value": 20153
+        },
+        "Medically Underserved Area/Population (MUA/P) Withdrawal Date": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 2046
+        },
+        "Primary HHS Region Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "Primary HHS Region Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "Primary State FIPS Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "Primary State Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "Rural Status Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "State FIPS Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "State Name": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "State and County Federal Information Processing Standard Code": {
+          "reason": "a code or a repeated form of a kept column",
+          "rows_with_a_value": 20153
+        },
+        "U.S. - Mexico Border 100 Kilometer Indicator": {
+          "reason": "not needed to identify a designation or to see it change",
+          "rows_with_a_value": 20153
+        },
+        "U.S. - Mexico Border County Indicator": {
+          "reason": "not needed to identify a designation or to see it change",
+          "rows_with_a_value": 20015
+        }
+      },
+      "duplicate_component_rows": 358,
+      "rows_in": 20153,
+      "rows_out": 4930,
+      "unknown_columns_dropped": []
+    }
+  },
+  "sources": [
+    {
+      "bytes": 29013615,
+      "file": "BCD_HPSA_FCT_DET_DH.csv",
+      "retrieved_utc": "2026-11-16T14:42:38Z",
+      "sha256": "ea96f0656f97d67bfff88008ebc64032fd7ec9ca170f61a04093bcc7942c8aa4"
+    },
+    {
+      "bytes": 25672626,
+      "file": "BCD_HPSA_FCT_DET_MH.csv",
+      "retrieved_utc": "2026-11-16T14:42:40Z",
+      "sha256": "e024aa5d9168a60dabd11be3cc5c9b2b5aa1159f30f1fa6e2238779db8cf568c"
+    },
+    {
+      "bytes": 49341295,
+      "file": "BCD_HPSA_FCT_DET_PC.csv",
+      "retrieved_utc": "2026-11-16T14:42:40Z",
+      "sha256": "6b314f265bf4ad4ea4b535b9927e3ac3835242f6fc5ef54a723af50304026000"
+    },
+    {
+      "bytes": 14245765,
+      "file": "Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "retrieved_utc": "2026-11-16T14:42:42Z",
+      "sha256": "cc3c2e44a98193cc1c129af215700617150ba3f5dda2fcb758216a5d59aa7fed"
+    },
+    {
+      "bytes": 8818611,
+      "file": "MUA_DET.csv",
+      "retrieved_utc": "2026-11-16T14:42:43Z",
+      "sha256": "0f761155695999f9671200daf13ed0298e9f1aea00266c6f82cd869d6e0bd0f6"
+    }
+  ]
+}
