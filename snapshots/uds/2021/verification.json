@@ -1,0 +1,115 @@
+{
+  "differences": [],
+  "method": "Each sheet was converted to CSV by LibreOffice and every text cell of the snapshot was compared with the same row and column of its CSV. A cell ClinX withheld must show a whole number from 1 to 15 in LibreOffice's text.",
+  "sheets": {
+    "HITInformation": {
+      "cells_agreed": 1402,
+      "cells_compared": 1402,
+      "withheld_by_clinx_confirmed": 0,
+      "withheld_by_clinx_not_confirmed": 0
+    },
+    "HealthCenterInfo": {
+      "cells_agreed": 585,
+      "cells_compared": 585,
+      "withheld_by_clinx_confirmed": 0,
+      "withheld_by_clinx_not_confirmed": 0
+    },
+    "HealthCenterSiteInfo": {
+      "cells_agreed": 5378,
+      "cells_compared": 5378,
+      "withheld_by_clinx_confirmed": 0,
+      "withheld_by_clinx_not_confirmed": 0
+    },
+    "HealthCenterZipCodes": {
+      "cells_agreed": 36450,
+      "cells_compared": 36450,
+      "withheld_by_clinx_confirmed": 0,
+      "withheld_by_clinx_not_confirmed": 0
+    },
+    "OtherDataElements": {
+      "cells_agreed": 711,
+      "cells_compared": 711,
+      "withheld_by_clinx_confirmed": 0,
+      "withheld_by_clinx_not_confirmed": 0
+    },
+    "Table3A": {
+      "cells_agreed": 3600,
+      "cells_compared": 3600,
+      "withheld_by_clinx_confirmed": 0,
+      "withheld_by_clinx_not_confirmed": 0
+    },
+    "Table3B": {
+      "cells_agreed": 1575,
+      "cells_compared": 1575,
+      "withheld_by_clinx_confirmed": 0,
+      "withheld_by_clinx_not_confirmed": 0
+    },
+    "Table4": {
+      "cells_agreed": 2674,
+      "cells_compared": 2674,
+      "withheld_by_clinx_confirmed": 0,
+      "withheld_by_clinx_not_confirmed": 0
+    },
+    "Table5": {
+      "cells_agreed": 695,
+      "cells_compared": 695,
+      "withheld_by_clinx_confirmed": 4,
+      "withheld_by_clinx_not_confirmed": 0
+    },
+    "Table6A": {
+      "cells_agreed": 5040,
+      "cells_compared": 5040,
+      "withheld_by_clinx_confirmed": 0,
+      "withheld_by_clinx_not_confirmed": 0
+    },
+    "Table6B": {
+      "cells_agreed": 2565,
+      "cells_compared": 2565,
+      "withheld_by_clinx_confirmed": 0,
+      "withheld_by_clinx_not_confirmed": 0
+    },
+    "Table7_1": {
+      "cells_agreed": 6480,
+      "cells_compared": 6480,
+      "withheld_by_clinx_confirmed": 0,
+      "withheld_by_clinx_not_confirmed": 0
+    },
+    "Table7_2": {
+      "cells_agreed": 2790,
+      "cells_compared": 2790,
+      "withheld_by_clinx_confirmed": 0,
+      "withheld_by_clinx_not_confirmed": 0
+    },
+    "Table8A": {
+      "cells_agreed": 294,
+      "cells_compared": 294,
+      "withheld_by_clinx_confirmed": 0,
+      "withheld_by_clinx_not_confirmed": 0
+    },
+    "Table9D": {
+      "cells_agreed": 496,
+      "cells_compared": 496,
+      "withheld_by_clinx_confirmed": 0,
+      "withheld_by_clinx_not_confirmed": 0
+    },
+    "Table9E": {
+      "cells_agreed": 1331,
+      "cells_compared": 1331,
+      "withheld_by_clinx_confirmed": 0,
+      "withheld_by_clinx_not_confirmed": 0
+    },
+    "UIIDInfo": {
+      "cells_agreed": 6300,
+      "cells_compared": 6300,
+      "withheld_by_clinx_confirmed": 0,
+      "withheld_by_clinx_not_confirmed": 0
+    },
+    "Workforce": {
+      "cells_agreed": 3084,
+      "cells_compared": 3084,
+      "withheld_by_clinx_confirmed": 0,
+      "withheld_by_clinx_not_confirmed": 0
+    }
+  },
+  "tool": "LibreOffice 26.8.0.3 bce0998afefdbc355585ca324285661a2170ba77"
+}

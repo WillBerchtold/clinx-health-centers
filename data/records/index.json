@@ -1,0 +1,908 @@
+{
+  "files": {
+    "centers/010030.json": 297570,
+    "centers/010120.json": 290281,
+    "centers/010160.json": 410291,
+    "centers/010170.json": 467948,
+    "centers/010330.json": 369122,
+    "centers/010480.json": 348510,
+    "centers/010580.json": 411647,
+    "centers/010600.json": 581557,
+    "centers/010700.json": 372173,
+    "centers/010710.json": 467060,
+    "centers/010720.json": 487336,
+    "centers/010800.json": 468148,
+    "centers/010830.json": 379573,
+    "centers/010840.json": 285198,
+    "centers/010860.json": 339459,
+    "centers/011190.json": 351630,
+    "centers/011210.json": 409300,
+    "centers/0112210.json": 312367,
+    "centers/011280.json": 405183,
+    "centers/011430.json": 428278,
+    "centers/0114410.json": 360088,
+    "centers/011450.json": 270240,
+    "centers/011460.json": 375900,
+    "centers/011640.json": 463918,
+    "centers/011720.json": 309904,
+    "centers/011820.json": 388391,
+    "centers/011890.json": 397297,
+    "centers/011930.json": 278315,
+    "centers/011990.json": 312681,
+    "centers/012010.json": 293140,
+    "centers/012070.json": 360802,
+    "centers/012120.json": 292240,
+    "centers/012160.json": 376926,
+    "centers/012230.json": 323917,
+    "centers/013260.json": 313675,
+    "centers/013600.json": 394827,
+    "centers/013840.json": 354185,
+    "centers/013900.json": 474804,
+    "centers/015160.json": 325127,
+    "centers/01E00040.json": 280765,
+    "centers/01E00089.json": 351754,
+    "centers/01E00090.json": 348437,
+    "centers/01E00272.json": 254642,
+    "centers/01E01166.json": 308214,
+    "centers/01E01168.json": 515848,
+    "differences.csv": 5897,
+    "health-centers.csv": 30184,
+    "health-centers.json": 117695,
+    "line_comparison.csv": 1138190,
+    "lines.csv": 1109960,
+    "lines.json": 2782303,
+    "notes.csv": 2002,
+    "sites.csv": 376019,
+    "sum_rules.csv": 16064,
+    "table_status.csv": 117942,
+    "values.csv": 15636614,
+    "verification.csv": 3001,
+    "zips.csv": 1610126
+  },
+  "files_note": "Sizes in bytes of every other file in this folder.",
+  "health_centers": [
+    {
+      "key": "010030",
+      "name": "HOLYOKE HEALTH CENTER, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "010120",
+      "name": "CITY OF SPRINGFIELD, MASSACHUSETTS",
+      "state": "MA"
+    },
+    {
+      "key": "010160",
+      "name": "NORTH END COMMUNITY HLTH COMMITTEE, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "010170",
+      "name": "HARBOR HEALTH SERVICES",
+      "state": "MA"
+    },
+    {
+      "key": "010330",
+      "name": "HILLTOWN COMMUNITY HEALTH CENTER, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "010480",
+      "name": "NORTHWEST COMMUNITY HEALTH CARE",
+      "state": "RI"
+    },
+    {
+      "key": "010580",
+      "name": "THE PROVIDENCE COMMUNITY HLTH CENTERS, INC.",
+      "state": "RI"
+    },
+    {
+      "key": "010600",
+      "name": "FENWAY COMMUNITY HEALTH CENTER, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "010700",
+      "name": "BROCKTON NEIGHBORHOOD HEALTH CENTER, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "010710",
+      "name": "SOUTH COVE COMMUNITY HEALTH CTR, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "010720",
+      "name": "NEIGHBORHEALTH CORPORATION",
+      "state": "MA"
+    },
+    {
+      "key": "010800",
+      "name": "FAMILY HEALTH CENTER OF WORCESTER, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "010830",
+      "name": "EDWARD M. KENNEDY COMMUNITY HEALTH CENTER, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "010840",
+      "name": "CARING HEALTH CENTER",
+      "state": "MA"
+    },
+    {
+      "key": "010860",
+      "name": "NORTH SHORE COMMUNITY HEALTH, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "011190",
+      "name": "OUTER CAPE HEALTH SERVICES, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "011210",
+      "name": "BOSTON HEALTH CARE FOR THE HOMELESS, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "0112210",
+      "name": "COMPREHENSIVE COMMUNITY ACTION, INC",
+      "state": "RI"
+    },
+    {
+      "key": "011280",
+      "name": "NEW ENGLAND HOSPITAL DBA DIMOCK CHC",
+      "state": "MA"
+    },
+    {
+      "key": "011430",
+      "name": "LYNN COMMUNITY HEALTH CENTER, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "0114410",
+      "name": "COMMUNITY HEALTH CENTER OF CAPE COD, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "011450",
+      "name": "MA LEAGUE OF COMUNITY HEALTH CENTERS",
+      "state": "MA"
+    },
+    {
+      "key": "011460",
+      "name": "LOWELL COMMUNITY HEALTH CENTER",
+      "state": "MA"
+    },
+    {
+      "key": "011640",
+      "name": "MANET COMMUNITY HEALTH CENTER, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "011720",
+      "name": "DUFFY HEALTH CENTER, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "011820",
+      "name": "THUNDERMIST HEALTH CENTER",
+      "state": "RI"
+    },
+    {
+      "key": "011890",
+      "name": "CHARLES RIVER COMMUNITY HEALTH, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "011930",
+      "name": "GREATER NEW BEDFORD COMMUNITY HEALTH CTR",
+      "state": "MA"
+    },
+    {
+      "key": "011990",
+      "name": "BLACKSTONE VALLEY COMMUNITY HEALTH CARE INC.",
+      "state": "RI"
+    },
+    {
+      "key": "012010",
+      "name": "MATTAPAN COMMUNITY HEALTH CENTER",
+      "state": "MA"
+    },
+    {
+      "key": "012070",
+      "name": "WHITTIER STREET HEALTH COMMITTEE, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "012120",
+      "name": "HEALTHFIRST FAMILY CARE CENTER, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "012160",
+      "name": "GREATER LAWRENCE FAMILY HEALTH CENTER, INC",
+      "state": "MA"
+    },
+    {
+      "key": "012230",
+      "name": "WOOD RIVER HEALTH SERVICES INC.",
+      "state": "RI"
+    },
+    {
+      "key": "013260",
+      "name": "COMM HLTH CNTR OF FRANKLIN COUNTY, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "013600",
+      "name": "SOUTH BOSTON COMMUNITY HEALTH CENTER",
+      "state": "MA"
+    },
+    {
+      "key": "013840",
+      "name": "COMMUNITY HEALTH PROGRAMS, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "013900",
+      "name": "COMMUNITY HEALTH CONNECTIONS, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "015160",
+      "name": "EAST BAY COMMUNITY ACTION PROGRAM",
+      "state": "RI"
+    },
+    {
+      "key": "01E00040",
+      "name": "TRI-COUNTY COMMUNITY ACTION AGENCY",
+      "state": "RI"
+    },
+    {
+      "key": "01E00089",
+      "name": "DOTHOUSE HEALTH, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "01E00090",
+      "name": "CODMAN SQUARE HEALTH CENTER",
+      "state": "MA"
+    },
+    {
+      "key": "01E00272",
+      "name": "ISLAND HEALTH INC",
+      "state": "MA"
+    },
+    {
+      "key": "01E01166",
+      "name": "UPHAMS CORNER HEALTH COMMITTEE, INC.",
+      "state": "MA"
+    },
+    {
+      "key": "01E01168",
+      "name": "HARVARD STREET NEIGHBORHOOD HEALTH CENTER INC",
+      "state": "MA"
+    }
+  ],
+  "latest_year": 2025,
+  "reads": {
+    "2021": "two_reads",
+    "2022": "two_reads",
+    "2023": "two_reads",
+    "2024": "two_reads",
+    "2025": "two_reads"
+  },
+  "states": [
+    "MA",
+    "RI"
+  ],
+  "sum_checks": {
+    "2021": {
+      "differences": 0,
+      "rules_read": 17,
+      "sums_checked": 534
+    },
+    "2022": {
+      "differences": 15,
+      "rules_read": 29,
+      "sums_checked": 1400
+    },
+    "2023": {
+      "differences": 6,
+      "rules_read": 31,
+      "sums_checked": 1625
+    },
+    "2024": {
+      "differences": 5,
+      "rules_read": 31,
+      "sums_checked": 1433
+    },
+    "2025": {
+      "differences": 5,
+      "rules_read": 31,
+      "sums_checked": 1425
+    }
+  },
+  "tables": {
+    "2021": {
+      "HITInformation": {
+        "no_entry": 401,
+        "no_value_mark": 911,
+        "values": 1312,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "OtherDataElements": {
+        "no_entry": 308,
+        "no_value_mark": 310,
+        "values": 621,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 3
+      },
+      "Table3A": {
+        "no_entry": 0,
+        "no_value_mark": 3259,
+        "values": 3510,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 251
+      },
+      "Table3B": {
+        "no_entry": 4,
+        "no_value_mark": 1247,
+        "values": 1485,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 234
+      },
+      "Table4": {
+        "no_entry": 593,
+        "no_value_mark": 1914,
+        "values": 2584,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 77
+      },
+      "Table5": {
+        "no_entry": 125,
+        "no_value_mark": 562,
+        "values": 691,
+        "withheld_by_clinx": 4,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "Table6A": {
+        "no_entry": 48,
+        "no_value_mark": 4397,
+        "values": 4950,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 505
+      },
+      "Table6B": {
+        "no_entry": 44,
+        "no_value_mark": 2114,
+        "values": 2475,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 317
+      },
+      "Table7_1": {
+        "no_entry": 428,
+        "no_value_mark": 4371,
+        "values": 6390,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 1591
+      },
+      "Table7_2": {
+        "no_entry": 92,
+        "no_value_mark": 1717,
+        "values": 2700,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 891
+      },
+      "Table8A": {
+        "no_entry": 71,
+        "no_value_mark": 215,
+        "values": 286,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "Table9D": {
+        "no_entry": 220,
+        "no_value_mark": 268,
+        "values": 488,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "Table9E": {
+        "no_entry": 339,
+        "no_value_mark": 902,
+        "values": 1241,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "Workforce": {
+        "no_entry": 1491,
+        "no_value_mark": 1503,
+        "values": 2994,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      }
+    },
+    "2022": {
+      "HITInformation": {
+        "no_entry": 388,
+        "no_value_mark": 842,
+        "values": 1230,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "OtherDataElements": {
+        "no_entry": 310,
+        "no_value_mark": 311,
+        "values": 623,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 2
+      },
+      "Table3A": {
+        "no_entry": 7,
+        "no_value_mark": 3270,
+        "values": 3510,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 233
+      },
+      "Table3B": {
+        "no_entry": 0,
+        "no_value_mark": 1260,
+        "values": 1485,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 225
+      },
+      "Table4": {
+        "no_entry": 570,
+        "no_value_mark": 1938,
+        "values": 2584,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 76
+      },
+      "Table5": {
+        "no_entry": 801,
+        "no_value_mark": 4512,
+        "values": 5349,
+        "withheld_by_clinx": 36,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "Table6A": {
+        "no_entry": 68,
+        "no_value_mark": 4438,
+        "values": 5040,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 534
+      },
+      "Table6B": {
+        "no_entry": 38,
+        "no_value_mark": 2113,
+        "values": 2475,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 324
+      },
+      "Table7_1": {
+        "no_entry": 359,
+        "no_value_mark": 4331,
+        "values": 6390,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 1700
+      },
+      "Table7_2": {
+        "no_entry": 85,
+        "no_value_mark": 1723,
+        "values": 2700,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 892
+      },
+      "Table8A": {
+        "no_entry": 188,
+        "no_value_mark": 1749,
+        "values": 1937,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "Table9D": {
+        "no_entry": 1596,
+        "no_value_mark": 2308,
+        "values": 3904,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "Table9E": {
+        "no_entry": 415,
+        "no_value_mark": 848,
+        "values": 1263,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "Workforce": {
+        "no_entry": 1538,
+        "no_value_mark": 1459,
+        "values": 2997,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      }
+    },
+    "2023": {
+      "HITInformation": {
+        "no_entry": 381,
+        "no_value_mark": 846,
+        "values": 1227,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "OtherDataElements": {
+        "no_entry": 309,
+        "no_value_mark": 311,
+        "values": 622,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 2
+      },
+      "Table3A": {
+        "no_entry": 62,
+        "no_value_mark": 3229,
+        "values": 3510,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 219
+      },
+      "Table3B": {
+        "no_entry": 1150,
+        "no_value_mark": 4518,
+        "values": 6975,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 1307
+      },
+      "Table4": {
+        "no_entry": 510,
+        "no_value_mark": 1989,
+        "values": 2583,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 84
+      },
+      "Table5": {
+        "no_entry": 353,
+        "no_value_mark": 1589,
+        "values": 2123,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 181
+      },
+      "Table6A": {
+        "no_entry": 96,
+        "no_value_mark": 4546,
+        "values": 5130,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 488
+      },
+      "Table6B": {
+        "no_entry": 40,
+        "no_value_mark": 2115,
+        "values": 2475,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 320
+      },
+      "Table7_1": {
+        "no_entry": 14456,
+        "no_value_mark": 15737,
+        "values": 33165,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 2972
+      },
+      "Table7_2": {
+        "no_entry": 6004,
+        "no_value_mark": 6539,
+        "values": 14175,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 1632
+      },
+      "Table8A": {
+        "no_entry": 120,
+        "no_value_mark": 742,
+        "values": 862,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "Table9D": {
+        "no_entry": 526,
+        "no_value_mark": 878,
+        "values": 1404,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "Table9E": {
+        "no_entry": 335,
+        "no_value_mark": 955,
+        "values": 1290,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "Workforce": {
+        "no_entry": 1276,
+        "no_value_mark": 1714,
+        "values": 2990,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      }
+    },
+    "2024": {
+      "HITInformation": {
+        "no_entry": 380,
+        "no_value_mark": 850,
+        "values": 1230,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "OtherDataElements": {
+        "no_entry": 309,
+        "no_value_mark": 355,
+        "values": 667,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 3
+      },
+      "Table3A": {
+        "no_entry": 38,
+        "no_value_mark": 3266,
+        "values": 3510,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 206
+      },
+      "Table3B": {
+        "no_entry": 1099,
+        "no_value_mark": 4271,
+        "values": 6975,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 1605
+      },
+      "Table4": {
+        "no_entry": 550,
+        "no_value_mark": 1967,
+        "values": 2580,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 63
+      },
+      "Table5": {
+        "no_entry": 472,
+        "no_value_mark": 1961,
+        "values": 2651,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 218
+      },
+      "Table6A": {
+        "no_entry": 88,
+        "no_value_mark": 4518,
+        "values": 5130,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 524
+      },
+      "Table6B": {
+        "no_entry": 49,
+        "no_value_mark": 2114,
+        "values": 2475,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 312
+      },
+      "Table7_1": {
+        "no_entry": 12860,
+        "no_value_mark": 16612,
+        "values": 33165,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 3693
+      },
+      "Table7_2": {
+        "no_entry": 5485,
+        "no_value_mark": 6636,
+        "values": 14175,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 2054
+      },
+      "Table8A": {
+        "no_entry": 165,
+        "no_value_mark": 842,
+        "values": 1007,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "Table9D": {
+        "no_entry": 682,
+        "no_value_mark": 839,
+        "values": 1521,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "Table9E": {
+        "no_entry": 437,
+        "no_value_mark": 867,
+        "values": 1304,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "Workforce": {
+        "no_entry": 1814,
+        "no_value_mark": 1175,
+        "values": 2989,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      }
+    },
+    "2025": {
+      "HITInformation": {
+        "no_entry": 384,
+        "no_value_mark": 838,
+        "values": 1228,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 6
+      },
+      "OtherDataElements": {
+        "no_entry": 312,
+        "no_value_mark": 354,
+        "values": 670,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 4
+      },
+      "Table3A": {
+        "no_entry": 36,
+        "no_value_mark": 3265,
+        "values": 3510,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 209
+      },
+      "Table3B": {
+        "no_entry": 1090,
+        "no_value_mark": 4202,
+        "values": 6975,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 1683
+      },
+      "Table4": {
+        "no_entry": 514,
+        "no_value_mark": 2007,
+        "values": 2585,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 64
+      },
+      "Table5": {
+        "no_entry": 386,
+        "no_value_mark": 1562,
+        "values": 8082,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 6120,
+        "withheld_small": 14
+      },
+      "Table6A": {
+        "no_entry": 76,
+        "no_value_mark": 4779,
+        "values": 5400,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 545
+      },
+      "Table6B": {
+        "no_entry": 44,
+        "no_value_mark": 2352,
+        "values": 2745,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 349
+      },
+      "Table7_1": {
+        "no_entry": 12359,
+        "no_value_mark": 16862,
+        "values": 33165,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 3944
+      },
+      "Table7_2": {
+        "no_entry": 4937,
+        "no_value_mark": 6956,
+        "values": 14175,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 2282
+      },
+      "Table8A": {
+        "no_entry": 103,
+        "no_value_mark": 828,
+        "values": 3299,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 2368,
+        "withheld_small": 0
+      },
+      "Table9D": {
+        "no_entry": 413,
+        "no_value_mark": 759,
+        "values": 5302,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 4130,
+        "withheld_small": 0
+      },
+      "Table9E": {
+        "no_entry": 330,
+        "no_value_mark": 710,
+        "values": 1040,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      },
+      "Workforce": {
+        "no_entry": 1510,
+        "no_value_mark": 1472,
+        "values": 2982,
+        "withheld_by_clinx": 0,
+        "withheld_confidential": 0,
+        "withheld_small": 0
+      }
+    }
+  },
+  "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ]
+}

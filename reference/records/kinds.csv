@@ -1,0 +1,14 @@
+order,field,test,text,kind,why
+1,column_number,equals,other,text,The dictionary numbers this column "other": it holds what the health center typed.
+2,column_number,equals,otherspecify,text,The dictionary numbers this column "otherspecify": it holds what the health center typed.
+3,uiid,ends,_other,text,A UIID ending in _other is the typed explanation beside a line.
+4,any_title,regex,\bspecify\b|\bplease describe\b,text,A title that asks the health center to specify or describe holds typed text.
+5,column_title,starts,FTEs,fte,The column title names full-time equivalents.
+6,column_title,contains,visits,visits,The column title names visits.
+7,column_title,regex,\b(cost|charges|collected|collection|payback|adjustments?|discounts?|write-off|amount|allocation)\b,dollars,The column title names money.
+8,column_title,regex,\bpercent(age)?\b,percent,The column title names a percentage.
+9,column_title,contains,patient,patients,The column title names patients.
+10,evidence,small_mark_seen,,patients,HRSA put its own small-count mark (--) somewhere in this column in this year's file; the coversheet says that mark stands for suppressed patient counts.
+11,column_title,starts,Number of,count,The column title asks for a number of things that are not patients or visits.
+12,column_title,starts,Personnel,count,The column title names a number of personnel.
+13,column_title,starts,Live Births,count,The column title names a number of live births.
