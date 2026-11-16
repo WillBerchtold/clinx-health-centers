@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+dist/
+.DS_Store
+
+# The files as downloaded. They are large, and some name people (a project director, an agency
+# contact). They stay on the machine that downloaded them. sources/manifest.csv records each
+# one's address, date, size and SHA-256, and snapshots/ holds the small part that is kept.
+raw
