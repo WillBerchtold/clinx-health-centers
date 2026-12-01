@@ -1,0 +1,12 @@
+{
+  "file": "FQHC14-ALL-YEARS.zip",
+  "reports": 541,
+  "retrieved_utc": "2026-12-01T13:07:59Z",
+  "sha256": "92bb395dd7eb3e82859bb506d83e04d8e5510ae3e4cdaf40315bedafc3e07e4c",
+  "states": [
+    "MA",
+    "RI"
+  ],
+  "url": "https://downloads.cms.gov/Files/hcris/FQHC14-ALL-YEARS.zip",
+  "values": 10900
+}

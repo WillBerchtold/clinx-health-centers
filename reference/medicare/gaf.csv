@@ -1,0 +1,7 @@
+calendar_year,state,locality,gaf,source_file,source_url,retrieved_on
+2020,MA,01 METROPOLITAN BOSTON,1.104,FQHC_GAFs__effective_010120_123120__Update_12102020_ (with 1.0 work floor column),https://www.cms.gov/medicare/medicare-fee-for-service-payment/fqhcpps/downloads/2020-fqhc-gafs.zip,2026-12-01
+2020,MA,99 REST OF MASSACHUSETTS,1.038,FQHC_GAFs__effective_010120_123120__Update_12102020_ (with 1.0 work floor column),https://www.cms.gov/medicare/medicare-fee-for-service-payment/fqhcpps/downloads/2020-fqhc-gafs.zip,2026-12-01
+2020,RI,01 RHODE ISLAND,1.034,FQHC_GAFs__effective_010120_123120__Update_12102020_ (with 1.0 work floor column),https://www.cms.gov/medicare/medicare-fee-for-service-payment/fqhcpps/downloads/2020-fqhc-gafs.zip,2026-12-01
+2027,MA,01 METROPOLITAN BOSTON,1.113,Section-508-Webpost_Version_CY_2027_GAF_w_Floor_11182026.csv,https://www.cms.gov/files/zip/fqhc-gafs-01-01-2027-12-31-2027.zip,2026-12-01
+2027,MA,99 REST OF MASSACHUSETTS,1.029,Section-508-Webpost_Version_CY_2027_GAF_w_Floor_11182026.csv,https://www.cms.gov/files/zip/fqhc-gafs-01-01-2027-12-31-2027.zip,2026-12-01
+2027,RI,01 RHODE ISLAND,1.020,Section-508-Webpost_Version_CY_2027_GAF_w_Floor_11182026.csv,https://www.cms.gov/files/zip/fqhc-gafs-01-01-2027-12-31-2027.zip,2026-12-01

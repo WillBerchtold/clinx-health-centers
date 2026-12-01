@@ -6,6 +6,8 @@ Three groups, one for each part of this repository:
 ``areas``    HRSA's daily files of shortage area designations, underserved areas and health
              center sites. HRSA lists each with "Usage limitations: None".
 ``funding``  Grants.gov's and the Federal Register's own data services (see funding/fetch.py).
+``hcris``    CMS's Medicare cost reports of health centers (Form CMS-224-14), all years in one
+             ZIP, refreshed by CMS each quarter. CMS's README states no limits on reuse.
 """
 
 from __future__ import annotations
@@ -26,4 +28,7 @@ AREAS = {
     ),
 }
 
-GROUPS = {"uds": UDS, "areas": AREAS}
+HCRIS_FILE = "FQHC14-ALL-YEARS.zip"
+HCRIS = {HCRIS_FILE: f"https://downloads.cms.gov/Files/hcris/{HCRIS_FILE}"}
+
+GROUPS = {"uds": UDS, "areas": AREAS, "hcris": HCRIS}

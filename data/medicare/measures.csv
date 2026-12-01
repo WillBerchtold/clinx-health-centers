@@ -1,0 +1,31 @@
+code,group,worksheet,line,column,where,label
+cost_total,cost,A000000,10000,00300,"Worksheet A, line 100, column 3","Total costs (line 100, total of salaries and other)"
+cost_total_net,cost,A000000,10000,00700,"Worksheet A, line 100, column 7","Net expenses for allocation, total (line 100, after reclassifications and adjustments)"
+cost_admin_overhead,cost,A000000,00800,00300,"Worksheet A, line 8, column 3",Subtotal - Administrative Overhead
+cost_overhead,cost,A000000,01300,00300,"Worksheet A, line 13, column 3",Subtotal - Total Overhead
+cost_direct_care,cost,A000000,03700,00300,"Worksheet A, line 37, column 3",Subtotal - Direct Patient Care Services
+cost_pass_through,cost,A000000,05000,00300,"Worksheet A, line 50, column 3",Subtotal - Reimbursable Pass through Costs
+cost_other_fqhc,cost,A000000,07000,00300,"Worksheet A, line 70, column 3",Subtotal - Other FQHC Services
+cost_retail_pharmacy,cost,A000000,07700,00300,"Worksheet A, line 77, column 3",Retail Pharmacy
+cost_nonreimbursable,cost,A000000,08000,00300,"Worksheet A, line 80, column 3",Subtotal - Non-Reimbursable Costs
+medicare_pps,medicare,E000000,00100,00100,"Worksheet E, line 1, column 1",FQHC PPS amount
+medicare_advantage_supplemental,medicare,E000000,00400,00100,"Worksheet E, line 4, column 1",Medicare advantage supplemental payments (for information only)
+medicare_coinsurance,medicare,E000000,00800,00100,"Worksheet E, line 8, column 1",Coinsurance billed to program beneficiaries
+medicare_balance_due,medicare,E000000,02000,00100,"Worksheet E, line 20, column 1",Balance due FQHC/program
+revenue_gross_medicare,revenue,F100000,00100,00100,"Worksheet F-1, line 1, column 1","Gross patient revenues, Title XVIII Medicare"
+revenue_gross_medicaid,revenue,F100000,00100,00200,"Worksheet F-1, line 1, column 2","Gross patient revenues, Title XIX Medicaid"
+revenue_gross_other,revenue,F100000,00100,00300,"Worksheet F-1, line 1, column 3","Gross patient revenues, Other"
+revenue_gross_total,revenue,F100000,00100,00400,"Worksheet F-1, line 1, column 4","Gross patient revenues, Total"
+revenue_net_patient,revenue,F100000,00300,00200,"Worksheet F-1, line 3, column 2",Net patient revenues
+expenses_operating_total,revenue,F100000,01700,00200,"Worksheet F-1, line 17, column 2",Total operating expenses
+income_sale_of_drugs,revenue,F100000,02500,00100,"Worksheet F-1, line 25, column 1",Sale of drugs to other than patients
+income_government_appropriations,revenue,F100000,02700,00100,"Worksheet F-1, line 27, column 1",Government Appropriations
+income_covid_phe,revenue,F100000,02850,00100,"Worksheet F-1, line 28.50, column 1",COVID-19 PHE Funding
+income_other_total,revenue,F100000,03200,00200,"Worksheet F-1, line 32, column 2",Total Other Income
+net_income,revenue,F100000,03300,00200,"Worksheet F-1, line 33, column 2",Net Income or Loss for the period
+visits_medical_medicare,visits,S300001,00200,00200,"Worksheet S-3 Part I, line 2, column 2","Total Medical Visits, Title XVIII"
+visits_medical_medicaid,visits,S300001,00200,00300,"Worksheet S-3 Part I, line 2, column 3","Total Medical Visits, Title XIX"
+visits_medical_all,visits,S300001,00200,00500,"Worksheet S-3 Part I, line 2, column 5","Total Medical Visits, Total All Patients"
+visits_mental_health_all,visits,S300001,00400,00500,"Worksheet S-3 Part I, line 4, column 5","Total Mental Health Visits, Total All Patients"
+visits_fqhc_medical_all,visits,S300001,02000,00500,"Worksheet S-3 Part I, line 20, column 5","Total FQHC Medical Visits, all sites in the report, Total All Patients"
+visits_fqhc_all,visits,S300001,02600,00500,"Worksheet S-3 Part I, line 26, column 5","Total FQHC Visits, all sites in the report, Total All Patients"

@@ -14,6 +14,7 @@ from healthcenters import __version__
 from healthcenters.areas import cli as areas_cli
 from healthcenters.funding import cli as funding_cli
 from healthcenters.funding import fetch as funding_fetch
+from healthcenters.medicare import cli as medicare_cli
 from healthcenters.reader import RefusedError, download
 from healthcenters.records import cli as records_cli
 from healthcenters.sources import GROUPS
@@ -50,6 +51,7 @@ def parser() -> argparse.ArgumentParser:
     records_cli.register(commands)
     funding_cli.register(commands)
     areas_cli.register(commands)
+    medicare_cli.register(commands)
     return top
 
 

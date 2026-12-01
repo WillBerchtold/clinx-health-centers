@@ -1,0 +1,191 @@
+"""Build the tables in ``data/medicare/`` from the snapshot and ``reference/medicare/``.
+
+Nothing here reads ``raw/``. The same inputs always give the same bytes.
+
+Two kinds of table:
+
+The rate line (``rate.csv``, ``gaf.csv``, ``fee-schedule.csv``): Medicare's national per-visit
+rate for health centers each year, each with the sentence from CMS that states it. The only
+arithmetic is the change from the year before, which must agree with the update CMS states.
+
+The cost reports (``cost-reports.csv``): one row per report as filed, with the kept numbers
+side by side. A report is tied to a health center in the ClinX records when its grant field
+holds that center's exact grant number, or when ``reference/medicare/ties.csv`` names it with
+a reason. A name alone never ties a report. Numbers are never added across reports.
+"""
+
+from __future__ import annotations
+
+import re
+from collections import Counter
+from decimal import ROUND_HALF_UP, Decimal
+from pathlib import Path
+
+from healthcenters.common import DATA, REFERENCE, csv_bytes, json_bytes, read_csv
+from healthcenters.medicare.measures import MEASURES
+from healthcenters.medicare.snapshot import folder as snapshot_folder
+
+GRANT = re.compile(r"H80CS\d{5}")
+FILES = (
+    "rate.csv",
+    "gaf.csv",
+    "fee-schedule.csv",
+    "measures.csv",
+    "cost-reports.csv",
+    "index.json",
+)
+RATE_COLUMNS = (
+    "calendar_year", "base_rate_usd", "change_percent", "update_percent_stated",
+    "source_document", "source_url", "source_date", "quote", "retrieved_on",
+)  # fmt: skip
+MEASURE_COLUMNS = ("code", "group", "worksheet", "line", "column", "where", "label")
+REPORT_COLUMNS = (
+    "rpt_rec_num", "file_year", "state", "ccn", "status", "fy_begin", "fy_end",
+    "name_as_filed", "street_as_filed", "city_as_filed", "zip_as_filed", "grant_field_as_filed",
+    "health_center", "grant_number", "tie", "tie_reason",
+    *(m.code for m in MEASURES),
+)  # fmt: skip
+TENTH = Decimal("0.1")
+
+
+class BuildError(ValueError):
+    """An input breaks a rule of this part."""
+
+
+def data_dir(root: Path) -> Path:
+    """Return the folder of this part's tables."""
+    return root / DATA / "medicare"
+
+
+def _ref(root: Path, name: str) -> list[dict[str, str]]:
+    return read_csv(root / REFERENCE / "medicare" / name)
+
+
+def rate_rows(root: Path) -> list[dict[str, str]]:
+    """Return the rate line, each year with its change from the year before.
+
+    The change is worked out from the two rates and must match the update CMS states for that
+    year, to a tenth of a point. A year that does not follow the year before is refused.
+    """
+    rows = sorted(_ref(root, "rate.csv"), key=lambda r: int(r["calendar_year"]))
+    out: list[dict[str, str]] = []
+    before: dict[str, str] | None = None
+    for row in rows:
+        if not row["quote"] or row["base_rate_usd"] not in row["quote"]:
+            raise BuildError(f"{row['calendar_year']}: the quote does not state the rate")
+        change = ""
+        if before is not None:
+            if int(row["calendar_year"]) != int(before["calendar_year"]) + 1:
+                raise BuildError(f"{row['calendar_year']}: the year before is missing")
+            ratio = Decimal(row["base_rate_usd"]) / Decimal(before["base_rate_usd"]) - 1
+            computed = (ratio * 100).quantize(TENTH, rounding=ROUND_HALF_UP)
+            stated = row["update_percent_stated"]
+            if stated and abs(computed - Decimal(stated)) > TENTH:
+                raise BuildError(
+                    f"{row['calendar_year']}: the rates change {computed}%, CMS states {stated}%"
+                )
+            change = str(computed)
+        out.append({**row, "change_percent": change})
+        before = row
+    return out
+
+
+def _uds_grants(root: Path) -> dict[str, tuple[str, str]]:
+    """Map each grant number in the ClinX records to its health center and state."""
+    grants: dict[str, tuple[str, str]] = {}
+    for row in read_csv(root / DATA / "records" / "health-centers.csv"):
+        grants[row["grant_number"]] = (row["health_center"], row["state"])
+    return grants
+
+
+def report_rows(root: Path) -> list[dict[str, str]]:
+    """Return one row per kept report, tied where a rule allows, numbers as filed."""
+    snap = snapshot_folder(root)
+    values: dict[str, dict[str, str]] = {}
+    for row in read_csv(snap / "values.csv"):
+        values.setdefault(row["rpt_rec_num"], {})[row["measure"]] = row["value"]
+    grants = _uds_grants(root)
+    centers = dict(grants.values())
+    hand = {row["ccn"]: row for row in _ref(root, "ties.csv")}
+    for row in hand.values():
+        if row["health_center"] not in centers:
+            raise BuildError(f"ties.csv: {row['health_center']} is not in the records")
+        if not row["reason"].strip():
+            raise BuildError(f"ties.csv: CCN {row['ccn']} has no reason")
+    out = []
+    for report in read_csv(snap / "reports.csv"):
+        tie = {"health_center": "", "grant_number": "", "tie": "", "tie_reason": ""}
+        found = GRANT.findall(report["grant_field_as_filed"].upper().replace(" ", ""))
+        exact = [g for g in dict.fromkeys(found) if grants.get(g, ("", ""))[1] == report["state"]]
+        if len(exact) == 1:
+            tie = {
+                "health_center": grants[exact[0]][0],
+                "grant_number": exact[0],
+                "tie": "exact_grant",
+                "tie_reason": "",
+            }
+        elif report["ccn"] in hand:
+            row = hand[report["ccn"]]
+            if centers[row["health_center"]] != report["state"]:
+                raise BuildError(f"ties.csv: CCN {report['ccn']} is tied across states")
+            grant = next(g for g, (c, _) in grants.items() if c == row["health_center"])
+            tie = {
+                "health_center": row["health_center"],
+                "grant_number": grant,
+                "tie": "hand_checked",
+                "tie_reason": row["reason"],
+            }
+        kept = values.get(report["rpt_rec_num"], {})
+        out.append({**report, **tie, **{m.code: kept.get(m.code, "") for m in MEASURES}})
+    return out
+
+
+def tables(root: Path) -> dict[str, bytes]:
+    """Build every table of this part and return its bytes by file name."""
+    rates = rate_rows(root)
+    gaf = _ref(root, "gaf.csv")
+    fee = _ref(root, "fee-schedule.csv")
+    for row in fee:
+        if row["conversion_factor"] not in row["quote"]:
+            raise BuildError(f"fee-schedule.csv {row['calendar_year']}: quote lacks the factor")
+    reports = report_rows(root)
+    meta = read_json(snapshot_folder(root) / "meta.json")
+    ties = Counter(r["tie"] or "not_tied" for r in reports)
+    index = {
+        "part": "medicare",
+        "rate_years": [int(r["calendar_year"]) for r in rates],
+        "cost_reports": {
+            "source": meta,
+            "states": sorted({r["state"] for r in reports}),
+            "file_years": sorted({int(r["file_year"]) for r in reports}),
+            "reports": len(reports),
+            "ties": dict(sorted(ties.items())),
+            "health_centers_tied": len({r["health_center"] for r in reports if r["health_center"]}),
+        },
+        "files": list(FILES),
+        "note": (
+            "Numbers are as filed in each Medicare cost report. A report covers its own fiscal "
+            "year, which is often not a calendar year. Numbers are never added across reports."
+        ),
+    }
+    return {
+        "rate.csv": csv_bytes(RATE_COLUMNS, [[r[c] for c in RATE_COLUMNS] for r in rates]),
+        "gaf.csv": csv_bytes(tuple(gaf[0]), [list(r.values()) for r in gaf]),
+        "fee-schedule.csv": csv_bytes(tuple(fee[0]), [list(r.values()) for r in fee]),
+        "measures.csv": csv_bytes(
+            MEASURE_COLUMNS,
+            [[m.code, m.group, m.worksheet, m.line, m.column, m.where, m.label] for m in MEASURES],
+        ),
+        "cost-reports.csv": csv_bytes(
+            REPORT_COLUMNS, [[r[c] for c in REPORT_COLUMNS] for r in reports]
+        ),
+        "index.json": json_bytes(index),
+    }
+
+
+def read_json(path: Path) -> dict[str, object]:
+    """Read a JSON object."""
+    import json  # noqa: PLC0415 - only this one place
+
+    document: dict[str, object] = json.loads(path.read_text(encoding="utf-8"))
+    return document

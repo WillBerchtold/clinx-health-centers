@@ -1,0 +1,61 @@
+{
+  "cost_reports": {
+    "file_years": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "health_centers_tied": 38,
+    "reports": 541,
+    "source": {
+      "file": "FQHC14-ALL-YEARS.zip",
+      "reports": 541,
+      "retrieved_utc": "2026-12-01T13:07:59Z",
+      "sha256": "92bb395dd7eb3e82859bb506d83e04d8e5510ae3e4cdaf40315bedafc3e07e4c",
+      "states": [
+        "MA",
+        "RI"
+      ],
+      "url": "https://downloads.cms.gov/Files/hcris/FQHC14-ALL-YEARS.zip",
+      "values": 10900
+    },
+    "states": [
+      "MA",
+      "RI"
+    ],
+    "ties": {
+      "exact_grant": 398,
+      "hand_checked": 35,
+      "not_tied": 108
+    }
+  },
+  "files": [
+    "rate.csv",
+    "gaf.csv",
+    "fee-schedule.csv",
+    "measures.csv",
+    "cost-reports.csv",
+    "index.json"
+  ],
+  "note": "Numbers are as filed in each Medicare cost report. A report covers its own fiscal year, which is often not a calendar year. Numbers are never added across reports.",
+  "part": "medicare",
+  "rate_years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+  ]
+}
