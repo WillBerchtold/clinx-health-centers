@@ -48,7 +48,7 @@
     "index.json"
   ],
   "medicaid": {
-    "confirmed": 0,
+    "confirmed": 9,
     "fields": [
       "method",
       "base_rate",
@@ -58,7 +58,7 @@
       "billable_visit",
       "published_rates"
     ],
-    "not_confirmed": 14,
+    "not_confirmed": 5,
     "states_read": [
       "MA",
       "RI"

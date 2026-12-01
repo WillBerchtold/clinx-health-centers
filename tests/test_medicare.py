@@ -197,8 +197,9 @@ def test_medicaid_fields_not_confirmed_hold_no_value(tmp_path: Path) -> None:
     root = make_root(tmp_path)
     rows = build.medicaid_rows(root)
     assert {r["state"] for r in rows} == {"MA", "RI"}
-    assert all(r["status"] == "not_confirmed" and not r["value"] for r in rows)
-    _medicaid(root, "MA,base_rate,not_confirmed,,", "MA,base_rate,not_confirmed,a guess,")
+    assert all(r["value"] for r in rows if r["status"] == "confirmed")
+    assert all(not r["value"] for r in rows if r["status"] == "not_confirmed")
+    _medicaid(root, "MA,billable_visit,not_confirmed,,", "MA,billable_visit,not_confirmed,a guess,")
     with pytest.raises(build.BuildError, match="holds a value"):
         build.medicaid_rows(root)
 
