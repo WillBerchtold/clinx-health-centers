@@ -25,7 +25,10 @@ from healthcenters.common import DATA, REFERENCE, csv_bytes, json_bytes, read_cs
 from healthcenters.medicare.measures import MEASURES
 from healthcenters.medicare.snapshot import folder as snapshot_folder
 
-GRANT = re.compile(r"H80CS\d{5}")
+# A grant number alone, or in HRSA's award-number form: the grant number with a budget-period
+# suffix of two digits, or two and two ("6H80CS0062418", "4 H80CS00453-19-03"). What comes before
+# the number cannot change it; any other run of digits after it is not a match ("H80CS000061").
+GRANT = re.compile(r"(H80CS\d{5})(?:-?\d{2}(?:-?\d{2})?)?(?![0-9])")
 FILES = (
     "rate.csv",
     "gaf.csv",
@@ -36,7 +39,7 @@ FILES = (
     "index.json",
 )
 RATE_COLUMNS = (
-    "calendar_year", "base_rate_usd", "change_percent", "update_percent_stated",
+    "calendar_year", "base_rate_usd", "change_percent", "update_percent_stated", "update_quote",
     "source_document", "source_url", "source_date", "quote", "retrieved_on",
 )  # fmt: skip
 MEASURE_COLUMNS = ("code", "group", "worksheet", "line", "column", "where", "label")
@@ -91,6 +94,8 @@ def rate_rows(root: Path) -> list[dict[str, str]]:
             ratio = Decimal(row["base_rate_usd"]) / Decimal(before["base_rate_usd"]) - 1
             computed = (ratio * 100).quantize(TENTH, rounding=ROUND_HALF_UP)
             stated = row["update_percent_stated"]
+            if stated and f"{stated} percent" not in row["update_quote"]:
+                raise BuildError(f"{row['calendar_year']}: no quote states the {stated}% update")
             if stated and abs(computed - Decimal(stated)) > TENTH:
                 raise BuildError(
                     f"{row['calendar_year']}: the rates change {computed}%, CMS states {stated}%"
@@ -109,43 +114,93 @@ def _uds_grants(root: Path) -> dict[str, tuple[str, str]]:
     return grants
 
 
+def _street_number(street: str) -> str:
+    """Return a street's leading number (1290 in "1290 Tremont St"), or empty."""
+    found = re.match(r"\s*(\d+)", street)
+    return found.group(1) if found else ""
+
+
+def _uds_addresses(root: Path) -> dict[str, set[tuple[str, str]]]:
+    """Each health center's (street number, five-digit ZIP) pairs in its HRSA records, any year."""
+    places: dict[str, set[tuple[str, str]]] = {}
+    for row in read_csv(root / DATA / "records" / "health-centers.csv"):
+        number = _street_number(row["street"])
+        if number and row["zip"][:5]:
+            places.setdefault(row["health_center"], set()).add((number, row["zip"][:5]))
+    return places
+
+
+def _exact(report: dict[str, str], grants: dict[str, tuple[str, str]]) -> str:
+    """Return the one records grant number the report's grant field holds exactly, or empty."""
+    found = GRANT.findall(report["grant_field_as_filed"].upper().replace(" ", ""))
+    exact = [g for g in dict.fromkeys(found) if grants.get(g, ("", ""))[1] == report["state"]]
+    return exact[0] if len(exact) == 1 else ""
+
+
+def _hand_reason(report: dict[str, str], years: list[str], grant: str) -> str:
+    field = report["grant_field_as_filed"] or "nothing"
+    return (
+        f"Its grant field holds {field!r}. The same Medicare number's reports for "
+        f"{', '.join(years)} hold this health center's exact grant number {grant}, and this "
+        f"report's street number and ZIP ({report['street_as_filed']}, "
+        f"{report['zip_as_filed'][:5]}) match the health center's HRSA record."
+    )
+
+
 def report_rows(root: Path) -> list[dict[str, str]]:
-    """Return one row per kept report, tied where a rule allows, numbers as filed."""
+    """Return one row per kept report, tied where a rule allows, numbers as filed.
+
+    A report is tied by ``exact_grant`` when its grant field holds one grant number of the same
+    state exactly, with no digit running on. A report of a CCN listed in
+    ``reference/medicare/ties.csv`` is tied by ``hand_checked`` only when the same CCN has a
+    report tied by exact grant to the same health center, and the report's street number and
+    five-digit ZIP match that health center's HRSA record in some year. Otherwise it is not tied.
+    """
     snap = snapshot_folder(root)
     values: dict[str, dict[str, str]] = {}
     for row in read_csv(snap / "values.csv"):
         values.setdefault(row["rpt_rec_num"], {})[row["measure"]] = row["value"]
     grants = _uds_grants(root)
     centers = dict(grants.values())
+    places = _uds_addresses(root)
     hand = {row["ccn"]: row for row in _ref(root, "ties.csv")}
     for row in hand.values():
         if row["health_center"] not in centers:
             raise BuildError(f"ties.csv: {row['health_center']} is not in the records")
         if not row["reason"].strip():
             raise BuildError(f"ties.csv: CCN {row['ccn']} has no reason")
+    reports = read_csv(snap / "reports.csv")
+    exact = {r["rpt_rec_num"]: _exact(r, grants) for r in reports}
+    anchors: dict[tuple[str, str], list[str]] = {}
+    for r in reports:
+        if exact[r["rpt_rec_num"]]:
+            key = (r["ccn"], grants[exact[r["rpt_rec_num"]]][0])
+            anchors.setdefault(key, []).append(r["file_year"])
     out = []
-    for report in read_csv(snap / "reports.csv"):
+    for report in reports:
         tie = {"health_center": "", "grant_number": "", "tie": "", "tie_reason": ""}
-        found = GRANT.findall(report["grant_field_as_filed"].upper().replace(" ", ""))
-        exact = [g for g in dict.fromkeys(found) if grants.get(g, ("", ""))[1] == report["state"]]
-        if len(exact) == 1:
+        grant = exact[report["rpt_rec_num"]]
+        if grant:
             tie = {
-                "health_center": grants[exact[0]][0],
-                "grant_number": exact[0],
+                "health_center": grants[grant][0],
+                "grant_number": grant,
                 "tie": "exact_grant",
                 "tie_reason": "",
             }
         elif report["ccn"] in hand:
-            row = hand[report["ccn"]]
-            if centers[row["health_center"]] != report["state"]:
+            center = hand[report["ccn"]]["health_center"]
+            if centers[center] != report["state"]:
                 raise BuildError(f"ties.csv: CCN {report['ccn']} is tied across states")
-            grant = next(g for g, (c, _) in grants.items() if c == row["health_center"])
-            tie = {
-                "health_center": row["health_center"],
-                "grant_number": grant,
-                "tie": "hand_checked",
-                "tie_reason": row["reason"],
-            }
+            years = sorted(set(anchors.get((report["ccn"], center), [])))
+            place = (_street_number(report["street_as_filed"]), report["zip_as_filed"][:5])
+            if years and place in places.get(center, set()):
+                center_grant = next(g for g, (c, _) in grants.items() if c == center)
+                tie = {
+                    "health_center": center,
+                    "grant_number": center_grant,
+                    "tie": "hand_checked",
+                    "tie_reason": _hand_reason(report, years, center_grant),
+                }
         kept = values.get(report["rpt_rec_num"], {})
         out.append({**report, **tie, **{m.code: kept.get(m.code, "") for m in MEASURES}})
     return out

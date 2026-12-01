@@ -18,6 +18,7 @@ RPT = [
     "101,1,221800,,1,07/01/2022,06/30/2023,12/01/2023,N,N,F,1,1,,,,,",
     "102,1,330001,,1,01/01/2023,12/31/2023,06/01/2024,N,N,F,1,1,,,,,",
     "103,1,221999,,4,01/01/2023,12/31/2023,06/01/2024,N,N,F,1,1,,,,,",
+    "104,1,411801,,1,01/01/2022,12/31/2022,06/01/2023,N,N,F,1,1,,,,,",
 ]
 ALPHA = [
     "100,S100001,00100,00100,MADE UP HEALTH CENTER",
@@ -30,6 +31,9 @@ ALPHA = [
     "101,S100001,01700,00300,6 H80CS00378-23-04",
     "102,S100001,00100,00100,OUT OF STATE",
     "103,S100001,00100,00100,NO GRANT HERE",
+    "104,S100001,00200,00100,1 MADE UP STREET",
+    "104,S100001,00300,00300,02905",
+    "104,S100001,01700,00300,H80CS00999",
 ]
 NMRC = [
     "100,A000000,10000,00300,1000000",
@@ -62,9 +66,9 @@ def make_root(tmp_path: Path, ties: str = "") -> Path:
     records = tmp_path / "data" / "records"
     records.mkdir(parents=True)
     (records / "health-centers.csv").write_text(
-        "health_center,grant_number,year,state\n"
-        "010580,H80CS00999,2023,RI\n"
-        "011111,H80CS00378,2023,MA\n"
+        "health_center,grant_number,year,state,street,zip\n"
+        "010580,H80CS00999,2023,RI,1 Made Up St,02905-1234\n"
+        "011111,H80CS00378,2023,MA,9 Other Road,02108\n"
     )
     return tmp_path
 
@@ -77,8 +81,8 @@ def test_snapshot_keeps_listed_cells_of_ri_and_ma_only(tmp_path: Path) -> None:
     root = make_root(tmp_path)
     assert run(root, "medicare", "snapshot") == 0
     reports = read_csv(root / "snapshots" / "hcris" / "reports.csv")
-    assert [r["ccn"] for r in reports] == ["221800", "221999", "411801"]
-    first = next(r for r in reports if r["ccn"] == "411801")
+    assert [r["ccn"] for r in reports] == ["221800", "221999", "411801", "411801"]
+    first = next(r for r in reports if r["rpt_rec_num"] == "100")
     assert first["state"] == "RI"
     assert first["status"] == "settled without audit"
     assert first["fy_begin"] == "2023-01-01"
@@ -102,13 +106,31 @@ def test_no_person_is_kept(tmp_path: Path) -> None:
 def test_ties_exact_grant_and_hand_and_none(tmp_path: Path) -> None:
     root = make_root(tmp_path, ties="411801,010580,checked by hand,2026-12-01\n")
     run(root, "medicare", "snapshot")
-    rows = {r["ccn"]: r for r in build.report_rows(root)}
-    assert rows["221800"]["tie"] == "exact_grant"
-    assert rows["221800"]["health_center"] == "011111"
-    assert rows["411801"]["tie"] == "hand_checked"
-    assert rows["411801"]["grant_number"] == "H80CS00999"
-    assert rows["221999"]["tie"] == ""
-    assert rows["411801"]["cost_total"] == "1000000"
+    rows = {r["rpt_rec_num"]: r for r in build.report_rows(root)}
+    assert rows["101"]["tie"] == "exact_grant"
+    assert rows["101"]["health_center"] == "011111"
+    assert rows["104"]["tie"] == "exact_grant"
+    assert rows["100"]["tie"] == "hand_checked"
+    assert rows["100"]["grant_number"] == "H80CS00999"
+    assert "'6 C8ECS43799-01-01'" in rows["100"]["tie_reason"]
+    assert rows["103"]["tie"] == ""
+    assert rows["100"]["cost_total"] == "1000000"
+
+
+def test_a_hand_tie_holds_only_at_the_center_address(tmp_path: Path) -> None:
+    root = make_root(tmp_path, ties="411801,010580,checked by hand,2026-12-01\n")
+    path = root / "data" / "records" / "health-centers.csv"
+    path.write_text(path.read_text().replace("02905-1234", "02903"))
+    run(root, "medicare", "snapshot")
+    rows = {r["rpt_rec_num"]: r for r in build.report_rows(root)}
+    assert rows["100"]["tie"] == ""
+
+
+def test_a_hand_tie_needs_an_exact_report_of_the_same_ccn(tmp_path: Path) -> None:
+    root = make_root(tmp_path, ties="221999,011111,checked by hand,2026-12-01\n")
+    run(root, "medicare", "snapshot")
+    rows = {r["rpt_rec_num"]: r for r in build.report_rows(root)}
+    assert rows["103"]["tie"] == ""
 
 
 def test_a_hand_tie_needs_a_reason(tmp_path: Path) -> None:
@@ -125,8 +147,8 @@ def test_a_grant_of_another_state_does_not_tie(tmp_path: Path) -> None:
     path.write_text(
         path.read_text().replace("011111,H80CS00378,2023,MA", "011111,H80CS00378,2023,RI")
     )
-    rows = {r["ccn"]: r for r in build.report_rows(root)}
-    assert rows["221800"]["tie"] == ""
+    rows = {r["rpt_rec_num"]: r for r in build.report_rows(root)}
+    assert rows["101"]["tie"] == ""
 
 
 def test_build_then_check(tmp_path: Path) -> None:
@@ -149,7 +171,8 @@ def test_rate_line_changes_match_what_cms_states() -> None:
 def test_a_rate_that_disagrees_with_cms_is_refused(tmp_path: Path) -> None:
     root = make_root(tmp_path)
     path = root / "reference" / "medicare" / "rate.csv"
-    path.write_text(path.read_text().replace("2023,187.19,3.9", "2023,187.19,2.0"))
+    text = path.read_text().replace("2023,187.19,3.9,", "2023,187.19,2.0,")
+    path.write_text(text.replace("reflects a 3.9 percent", "reflects a 2.0 percent"))
     with pytest.raises(build.BuildError, match="CMS states"):
         build.rate_rows(root)
 
@@ -212,3 +235,19 @@ def test_every_medicaid_state_has_every_field(tmp_path: Path) -> None:
     )
     with pytest.raises(build.BuildError, match="RI: missing scope_change"):
         build.medicaid_rows(root)
+
+
+def test_an_update_no_quote_states_is_refused(tmp_path: Path) -> None:
+    root = make_root(tmp_path)
+    path = root / "reference" / "medicare" / "rate.csv"
+    text = path.read_text().replace("reflects a 3.9 percent increase", "reflects an increase")
+    path.write_text(text)
+    with pytest.raises(build.BuildError, match=r"no quote states the 3\.9% update"):
+        build.rate_rows(root)
+
+
+def test_the_award_number_form_ties_and_a_run_on_number_does_not() -> None:
+    assert build.GRANT.findall("6H80CS0062418") == ["H80CS00624"]
+    assert build.GRANT.findall("4H80CS00453-19-03") == ["H80CS00453"]
+    assert build.GRANT.findall("H80CS000061") == []
+    assert build.GRANT.findall("H80CS006241") == []
