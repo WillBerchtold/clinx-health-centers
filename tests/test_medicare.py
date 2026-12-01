@@ -113,7 +113,8 @@ def test_ties_exact_grant_and_hand_and_none(tmp_path: Path) -> None:
     assert rows["100"]["tie"] == "hand_checked"
     assert rows["100"]["grant_number"] == "H80CS00999"
     assert "'6 C8ECS43799-01-01'" in rows["100"]["tie_reason"]
-    assert rows["103"]["tie"] == ""
+    assert rows["103"]["tie"] == "not_tied"
+    assert rows["103"]["health_center"] == ""
     assert rows["100"]["cost_total"] == "1000000"
 
 
@@ -123,14 +124,14 @@ def test_a_hand_tie_holds_only_at_the_center_address(tmp_path: Path) -> None:
     path.write_text(path.read_text().replace("02905-1234", "02903"))
     run(root, "medicare", "snapshot")
     rows = {r["rpt_rec_num"]: r for r in build.report_rows(root)}
-    assert rows["100"]["tie"] == ""
+    assert rows["100"]["tie"] == "not_tied"
 
 
 def test_a_hand_tie_needs_an_exact_report_of_the_same_ccn(tmp_path: Path) -> None:
     root = make_root(tmp_path, ties="221999,011111,checked by hand,2026-12-01\n")
     run(root, "medicare", "snapshot")
     rows = {r["rpt_rec_num"]: r for r in build.report_rows(root)}
-    assert rows["103"]["tie"] == ""
+    assert rows["103"]["tie"] == "not_tied"
 
 
 def test_a_hand_tie_needs_a_reason(tmp_path: Path) -> None:
@@ -148,7 +149,7 @@ def test_a_grant_of_another_state_does_not_tie(tmp_path: Path) -> None:
         path.read_text().replace("011111,H80CS00378,2023,MA", "011111,H80CS00378,2023,RI")
     )
     rows = {r["rpt_rec_num"]: r for r in build.report_rows(root)}
-    assert rows["101"]["tie"] == ""
+    assert rows["101"]["tie"] == "not_tied"
 
 
 def test_build_then_check(tmp_path: Path) -> None:

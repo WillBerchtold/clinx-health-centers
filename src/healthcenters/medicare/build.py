@@ -154,7 +154,8 @@ def report_rows(root: Path) -> list[dict[str, str]]:
     state exactly, with no digit running on. A report of a CCN listed in
     ``reference/medicare/ties.csv`` is tied by ``hand_checked`` only when the same CCN has a
     report tied by exact grant to the same health center, and the report's street number and
-    five-digit ZIP match that health center's HRSA record in some year. Otherwise it is not tied.
+    five-digit ZIP match that health center's HRSA record in some year. Otherwise its tie is
+    ``not_tied`` and it counts toward no health center.
     """
     snap = snapshot_folder(root)
     values: dict[str, dict[str, str]] = {}
@@ -178,7 +179,7 @@ def report_rows(root: Path) -> list[dict[str, str]]:
             anchors.setdefault(key, []).append(r["file_year"])
     out = []
     for report in reports:
-        tie = {"health_center": "", "grant_number": "", "tie": "", "tie_reason": ""}
+        tie = {"health_center": "", "grant_number": "", "tie": "not_tied", "tie_reason": ""}
         grant = exact[report["rpt_rec_num"]]
         if grant:
             tie = {
@@ -268,7 +269,7 @@ def tables(root: Path) -> dict[str, bytes]:
     reports = report_rows(root)
     medicaid = medicaid_rows(root)
     meta = read_json(snapshot_folder(root) / "meta.json")
-    ties = Counter(r["tie"] or "not_tied" for r in reports)
+    ties = Counter(r["tie"] for r in reports)
     index = {
         "part": "medicare",
         "rate_years": [int(r["calendar_year"]) for r in rates],

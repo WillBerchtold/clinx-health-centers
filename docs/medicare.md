@@ -51,8 +51,8 @@ person is kept.
    reasons used so far need two things: the same CCN's other reports carry the center's exact
    grant number, and this report's street and ZIP match the center's HRSA record.
 
-A name alone never ties a report. Reports that fit neither way stay in the table with an empty
-tie. School-based sites, the tribal clinic and look-alikes have no H80 grant.
+A name alone never ties a report. Reports that fit neither way stay in the table with the tie `not_tied` and no health
+center: they count toward no center. School-based sites, the tribal clinic and look-alikes have no H80 grant.
 
 **What a reader should know.**
 
