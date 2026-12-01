@@ -63,6 +63,24 @@ tie. School-based sites, the tribal clinic and look-alikes have no H80 grant.
 - **As filed.** Numbers are as filed. Revenue by payer can jump between years when a center
   changes how it fills in Worksheet F-1. The tables show this and draw no conclusion.
 
+## Medicaid's payment to health centers, by state
+
+`reference/medicaid/fields.csv` holds, for each state read so far, seven fields of the state's
+Medicaid payment to health centers: `method`, `base_rate`, `yearly_update`, `scope_change`,
+`managed_care`, `billable_visit` and `published_rates`. The build writes them to
+`data/medicare/medicaid.csv`.
+
+A field is `confirmed` only with its value, the verbatim quote that states it, the document, page,
+state plan number and effective day, the SHA-256 of the saved copy the quote was matched against,
+a checker's `agree`, and the days it was last verified and is next due. A field that is
+`not_confirmed` holds no value and no source, only a note saying why, so a guess is never shown.
+Every state listed has all seven fields. A state not listed has not been read.
+
+On 1 December 2026 Rhode Island and Massachusetts are listed, every field `not_confirmed`: the
+pilot's readers wrote values that said more than their quotes, and the states' sites refused a
+download. They wait for copies saved by hand
+(`planning/medicare-payment/HAND-SAVE-LIST.md` in the ClinX planning folder).
+
 ## Commands
 
 ```

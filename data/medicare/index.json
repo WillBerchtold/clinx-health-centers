@@ -44,8 +44,26 @@
     "fee-schedule.csv",
     "measures.csv",
     "cost-reports.csv",
+    "medicaid.csv",
     "index.json"
   ],
+  "medicaid": {
+    "confirmed": 0,
+    "fields": [
+      "method",
+      "base_rate",
+      "yearly_update",
+      "scope_change",
+      "managed_care",
+      "billable_visit",
+      "published_rates"
+    ],
+    "not_confirmed": 14,
+    "states_read": [
+      "MA",
+      "RI"
+    ]
+  },
   "note": "Numbers are as filed in each Medicare cost report. A report covers its own fiscal year, which is often not a calendar year. Numbers are never added across reports.",
   "part": "medicare",
   "rate_years": [

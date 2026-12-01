@@ -1,0 +1,15 @@
+state,field,status,value,quote,document,spa,page,effective_date,source_url,saved_copy_sha256,checker,last_verified,next_check,note
+MA,method,not_confirmed,,,,,,,,,,,,"Read in the 1 Dec 2026 pilot. The readers' values said more than their quotes, or a source was refused. Waits for a saved copy of the state's document and a fresh read."
+MA,base_rate,not_confirmed,,,,,,,,,,,,"Read in the 1 Dec 2026 pilot. The readers' values said more than their quotes, or a source was refused. Waits for a saved copy of the state's document and a fresh read."
+MA,yearly_update,not_confirmed,,,,,,,,,,,,A checker matched the quote on the public copy of SPA MA-23-0039. It is shown once a saved copy of the state's document matches the quote.
+MA,scope_change,not_confirmed,,,,,,,,,,,,"Read in the 1 Dec 2026 pilot. The readers' values said more than their quotes, or a source was refused. Waits for a saved copy of the state's document and a fresh read."
+MA,managed_care,not_confirmed,,,,,,,,,,,,"Read in the 1 Dec 2026 pilot. The readers' values said more than their quotes, or a source was refused. Waits for a saved copy of the state's document and a fresh read."
+MA,billable_visit,not_confirmed,,,,,,,,,,,,"Read in the 1 Dec 2026 pilot. The readers' values said more than their quotes, or a source was refused. Waits for a saved copy of the state's document and a fresh read."
+MA,published_rates,not_confirmed,,,,,,,,,,,,"Read in the 1 Dec 2026 pilot. The readers' values said more than their quotes, or a source was refused. Waits for a saved copy of the state's document and a fresh read."
+RI,method,not_confirmed,,,,,,,,,,,,"Read in the 1 Dec 2026 pilot. The readers disagreed on which state plan page governs, and the state's site refused. Waits for a saved copy of the state's document and a fresh read."
+RI,base_rate,not_confirmed,,,,,,,,,,,,"Read in the 1 Dec 2026 pilot. The readers disagreed on which state plan page governs, and the state's site refused. Waits for a saved copy of the state's document and a fresh read."
+RI,yearly_update,not_confirmed,,,,,,,,,,,,"Read in the 1 Dec 2026 pilot. The readers disagreed on which state plan page governs, and the state's site refused. Waits for a saved copy of the state's document and a fresh read."
+RI,scope_change,not_confirmed,,,,,,,,,,,,"Read in the 1 Dec 2026 pilot. The readers disagreed on which state plan page governs, and the state's site refused. Waits for a saved copy of the state's document and a fresh read."
+RI,managed_care,not_confirmed,,,,,,,,,,,,"Read in the 1 Dec 2026 pilot. The readers disagreed on which state plan page governs, and the state's site refused. Waits for a saved copy of the state's document and a fresh read."
+RI,billable_visit,not_confirmed,,,,,,,,,,,,"Read in the 1 Dec 2026 pilot. The readers disagreed on which state plan page governs, and the state's site refused. Waits for a saved copy of the state's document and a fresh read."
+RI,published_rates,not_confirmed,,,,,,,,,,,,"Read in the 1 Dec 2026 pilot. The readers disagreed on which state plan page governs, and the state's site refused. Waits for a saved copy of the state's document and a fresh read."

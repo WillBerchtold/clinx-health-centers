@@ -32,6 +32,7 @@ FILES = (
     "fee-schedule.csv",
     "measures.csv",
     "cost-reports.csv",
+    "medicaid.csv",
     "index.json",
 )
 RATE_COLUMNS = (
@@ -46,6 +47,16 @@ REPORT_COLUMNS = (
     *(m.code for m in MEASURES),
 )  # fmt: skip
 TENTH = Decimal("0.1")
+MEDICAID_FIELDS = (
+    "method", "base_rate", "yearly_update", "scope_change",
+    "managed_care", "billable_visit", "published_rates",
+)  # fmt: skip
+SHOWN_ONLY_WHEN_CONFIRMED = (
+    "value", "quote", "document", "spa", "page", "effective_date",
+    "source_url", "saved_copy_sha256", "checker", "last_verified", "next_check",
+)  # fmt: skip
+SHA256 = re.compile(r"[0-9a-f]{64}")
+DAY = re.compile(r"\d{4}-\d{2}-\d{2}")
 
 
 class BuildError(ValueError):
@@ -140,6 +151,57 @@ def report_rows(root: Path) -> list[dict[str, str]]:
     return out
 
 
+def _check_medicaid_row(row: dict[str, str], where: str) -> None:
+    """Refuse a Medicaid row that breaks the rule of its status."""
+    if row["status"] == "not_confirmed":
+        if any(row[c] for c in SHOWN_ONLY_WHEN_CONFIRMED):
+            raise BuildError(f"{where}: a field not confirmed holds a value or a source")
+        if not row["note"].strip():
+            raise BuildError(f"{where}: a field not confirmed needs its note")
+    elif row["status"] == "confirmed":
+        missing = [c for c in SHOWN_ONLY_WHEN_CONFIRMED if not row[c].strip()]
+        if missing:
+            raise BuildError(f"{where}: confirmed without {', '.join(missing)}")
+        if row["checker"] != "agree":
+            raise BuildError(f"{where}: confirmed without the checker's agree")
+        if not SHA256.fullmatch(row["saved_copy_sha256"]):
+            raise BuildError(f"{where}: the saved copy's checksum is not a SHA-256")
+        if not row["source_url"].startswith("https://"):
+            raise BuildError(f"{where}: the source is not an https address")
+        for day in ("effective_date", "last_verified", "next_check"):
+            if not DAY.fullmatch(row[day]):
+                raise BuildError(f"{where}: {day} is not a day")
+    else:
+        raise BuildError(f"{where}: status must be confirmed or not_confirmed")
+
+
+def medicaid_rows(root: Path) -> list[dict[str, str]]:
+    """Return each state's Medicaid payment fields, read so far.
+
+    A field is ``confirmed`` only with its quote, document, page, the checksum of the saved copy
+    the quote was matched against, a checker's ``agree`` and the days it was verified and is due
+    again. A field that is ``not_confirmed`` holds no value or quote at all, only its note, so a
+    guess can never be shown. Every state read has every field once.
+    """
+    rows = read_csv(root / REFERENCE / "medicaid" / "fields.csv")
+    seen: dict[str, set[str]] = {}
+    for row in rows:
+        where = f"medicaid {row['state']} {row['field']}"
+        if row["field"] not in MEDICAID_FIELDS:
+            raise BuildError(f"{where}: not a field of this table")
+        if row["field"] in seen.setdefault(row["state"], set()):
+            raise BuildError(f"{where}: listed twice")
+        seen[row["state"]].add(row["field"])
+        _check_medicaid_row(row, where)
+    for state, fields in seen.items():
+        if fields != set(MEDICAID_FIELDS):
+            raise BuildError(
+                f"medicaid {state}: missing {', '.join(sorted(set(MEDICAID_FIELDS) - fields))}"
+            )
+    order = {f: i for i, f in enumerate(MEDICAID_FIELDS)}
+    return sorted(rows, key=lambda r: (r["state"], order[r["field"]]))
+
+
 def tables(root: Path) -> dict[str, bytes]:
     """Build every table of this part and return its bytes by file name."""
     rates = rate_rows(root)
@@ -149,6 +211,7 @@ def tables(root: Path) -> dict[str, bytes]:
         if row["conversion_factor"] not in row["quote"]:
             raise BuildError(f"fee-schedule.csv {row['calendar_year']}: quote lacks the factor")
     reports = report_rows(root)
+    medicaid = medicaid_rows(root)
     meta = read_json(snapshot_folder(root) / "meta.json")
     ties = Counter(r["tie"] or "not_tied" for r in reports)
     index = {
@@ -161,6 +224,12 @@ def tables(root: Path) -> dict[str, bytes]:
             "reports": len(reports),
             "ties": dict(sorted(ties.items())),
             "health_centers_tied": len({r["health_center"] for r in reports if r["health_center"]}),
+        },
+        "medicaid": {
+            "states_read": sorted({r["state"] for r in medicaid}),
+            "fields": list(MEDICAID_FIELDS),
+            "confirmed": sum(r["status"] == "confirmed" for r in medicaid),
+            "not_confirmed": sum(r["status"] == "not_confirmed" for r in medicaid),
         },
         "files": list(FILES),
         "note": (
@@ -179,6 +248,7 @@ def tables(root: Path) -> dict[str, bytes]:
         "cost-reports.csv": csv_bytes(
             REPORT_COLUMNS, [[r[c] for c in REPORT_COLUMNS] for r in reports]
         ),
+        "medicaid.csv": csv_bytes(tuple(medicaid[0]), [list(r.values()) for r in medicaid]),
         "index.json": json_bytes(index),
     }
 

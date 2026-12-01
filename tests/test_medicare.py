@@ -55,6 +55,7 @@ def make_root(tmp_path: Path, ties: str = "") -> Path:
         "hcris,FQHC14-ALL-YEARS.zip,https://example.invalid/z,,2026-12-01T00:00:00Z,1,abc\n"
     )
     shutil.copytree(REPO / "reference" / "medicare", tmp_path / "reference" / "medicare")
+    shutil.copytree(REPO / "reference" / "medicaid", tmp_path / "reference" / "medicaid")
     (tmp_path / "reference" / "medicare" / "ties.csv").write_text(
         "ccn,health_center,reason,checked_on\n" + ties
     )
@@ -161,3 +162,53 @@ def test_every_measure_has_a_unique_code_and_cell() -> None:
 
 def test_the_kept_tables_match_their_inputs() -> None:
     assert run(REPO, "medicare", "check") == 0
+
+
+def _medicaid(root: Path, old: str, new: str) -> None:
+    path = root / "reference" / "medicaid" / "fields.csv"
+    path.write_text(path.read_text().replace(old, new, 1))
+
+
+def test_medicaid_fields_not_confirmed_hold_no_value(tmp_path: Path) -> None:
+    root = make_root(tmp_path)
+    rows = build.medicaid_rows(root)
+    assert {r["state"] for r in rows} == {"MA", "RI"}
+    assert all(r["status"] == "not_confirmed" and not r["value"] for r in rows)
+    _medicaid(root, "MA,base_rate,not_confirmed,,", "MA,base_rate,not_confirmed,a guess,")
+    with pytest.raises(build.BuildError, match="holds a value"):
+        build.medicaid_rows(root)
+
+
+def test_a_medicaid_field_is_confirmed_only_with_a_saved_copy_and_a_checker(
+    tmp_path: Path,
+) -> None:
+    root = make_root(tmp_path)
+    sha = "a" * 64
+    row = (
+        "MA,yearly_update,confirmed,MEI each 1 January,the quote,SPA,23-0039,2,2023-04-01,"
+        f"https://www.medicaid.gov/x.pdf,{sha},disagree,2026-12-02,2027-03-02,"
+    )
+    path = root / "reference" / "medicaid" / "fields.csv"
+    lines = [
+        row if line.startswith("MA,yearly_update,") else line
+        for line in path.read_text().splitlines()
+    ]
+    path.write_text("\n".join(lines) + "\n")
+    with pytest.raises(build.BuildError, match="checker's agree"):
+        build.medicaid_rows(root)
+    _medicaid(root, ",disagree,", ",agree,")
+    assert any(r["status"] == "confirmed" for r in build.medicaid_rows(root))
+    _medicaid(root, sha, "not-a-checksum")
+    with pytest.raises(build.BuildError, match="SHA-256"):
+        build.medicaid_rows(root)
+
+
+def test_every_medicaid_state_has_every_field(tmp_path: Path) -> None:
+    root = make_root(tmp_path)
+    path = root / "reference" / "medicaid" / "fields.csv"
+    path.write_text(
+        "\n".join(line for line in path.read_text().splitlines() if not line.startswith("RI,scope"))
+        + "\n"
+    )
+    with pytest.raises(build.BuildError, match="RI: missing scope_change"):
+        build.medicaid_rows(root)
