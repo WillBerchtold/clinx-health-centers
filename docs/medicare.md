@@ -78,8 +78,7 @@ Every state listed has all seven fields. A state not listed has not been read.
 
 On 1 December 2026 Rhode Island and Massachusetts are listed, every field `not_confirmed`: the
 pilot's readers wrote values that said more than their quotes, and the states' sites refused a
-download. They wait for copies saved by hand
-(`planning/medicare-payment/HAND-SAVE-LIST.md` in the ClinX planning folder).
+download. They wait for copies saved by hand.
 
 ## Commands
 
