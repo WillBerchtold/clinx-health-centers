@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-from healthcenters.areas import build, changes, fields, snapshot
+from healthcenters.areas import build, changes, fields, snapshot, vocabulary
 from healthcenters.areas.cli import _shrunk
 from healthcenters.areas.read import (
     ShapeError,
@@ -417,6 +417,157 @@ def test_an_id_that_gains_a_second_designation_is_not_reported_as_added_and_remo
     )
     added = [r for r in rows if r["kind"] == "added"]
     assert [r["key"] for r in added] == ["PC/1000000002~2025-05-05~geographic-hpsa"]
+
+
+def _steady_sites() -> list[dict[str, str]]:
+    """Sites that stay the same, so a test never trips the guard against a shrunken file."""
+    return [
+        site_row(**{"BPHC Assigned Number": f"BPS-H80-00010{n}", "Site Name": f"Steady {n}"})
+        for n in range(6)
+    ]
+
+
+def test_labels_and_addresses_that_hrsa_only_wrote_differently_are_not_changes(
+    tmp_path: Path,
+) -> None:
+    """HRSA's December 2026 files renamed labels and restyled addresses under the same codes."""
+    facility = {
+        "Designation Type": "Rural Health Clinic",
+        "Common County Name": "Not Determined",
+        "HPSA Address": "8540 Alondra Blvd STE B2",
+        "HPSA City": "St Ignatius",
+        "HPSA Postal Code": "00001-1203",
+    }
+    shared = {"HPSA Designation Date": "10/08/2008", "HPSA Status": "Withdrawn"}
+    pc1 = [
+        comp("1000000001", "99001"),
+        comp("1000000002", "99002", **{"Designation Type": "High Needs Geographic HPSA"}),
+        comp("1000000003", "99003", **facility),
+        comp("1000000004", "99004", **shared),
+        comp("1000000004", "99005"),
+        comp("1000000005", "99006", **facility),
+    ]
+    renamed = {"Designation Type": "HPSA Geographic"}
+    pc2 = [
+        comp("1000000001", "99001", **renamed),
+        comp("1000000002", "99002", **{"Designation Type": "HPSA Geographic High Needs"}),
+        comp(
+            "1000000003",
+            "99003",
+            **{
+                **facility,
+                "Common County Name": "",
+                "HPSA Address": "8540 ALONDRA BLVD, Suite B 2",
+                "HPSA City": "Saint Ignatius",
+                "HPSA Postal Code": "00001-1255",
+            },
+        ),
+        comp("1000000004", "99004", **{**shared, **renamed}),
+        comp("1000000004", "99005", **renamed),
+        # A real change: the facility's address is gone and its state is unknown.
+        comp(
+            "1000000005",
+            "99006",
+            **{
+                **facility,
+                "HPSA Address": "",
+                "HPSA City": "",
+                "HPSA Postal Code": "",
+                "Primary State Abbreviation": "XX",
+            },
+        ),
+    ]
+    sites1 = [
+        site_row(
+            **{
+                "Health Center Service Delivery Site Location Setting Description": "School",
+                "Health Center Location Type Description": "Mobile Van",
+                "Site Address": "1532 San Bernardino Ave, Ste B7",
+            }
+        ),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000002",
+                "Health Center Type Description": "Administrative",
+            }
+        ),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000003",
+                "Health Center Type Description": "Administrative/Service Delivery Site",
+                "Health Center Service Delivery Site Location Setting Description": (
+                    "All Other Clinic Types"
+                ),
+            }
+        ),
+    ]
+    sites2 = [
+        site_row(
+            **{
+                "Health Center Type Description": "Service Site",
+                "Health Center Service Delivery Site Location Setting Description": (
+                    "Co-located with School"
+                ),
+                "Health Center Location Type Description": "Mobile",
+                "Site Address": "1532 San Bernardino Ave, Suite B7",
+                "Site Postal Code": "00001-0002",
+            }
+        ),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000003",
+                "Health Center Type Description": "Service Site",
+                "Health Center Service Delivery Site Location Setting Description": "Freestanding",
+            }
+        ),
+    ]
+    _, mua, _ = day_one()
+    write_day(tmp_path, DAY1, pc=pc1, mua=mua, sites=sites1 + _steady_sites())
+    assert run(tmp_path, "snapshot") == 0
+    write_day(tmp_path, DAY2, pc=pc2, mua=mua, sites=sites2 + _steady_sites())
+    assert run(tmp_path, "snapshot") == 0
+    rows = read_csv(tmp_path / "data" / "areas" / "changes.csv")
+    assert {r["key"] for r in rows} == {"PC/1000000005"}
+    assert {r["field"] for r in rows} == {
+        "address",
+        "city",
+        "postal_code",
+        "primary_state",
+    }
+    # The snapshot keeps HRSA's new wording as published.
+    new = snapshot.load(tmp_path / "snapshots" / "areas" / "latest")
+    assert {r["designation_type"] for r in new.hpsa if r["id"] == "1000000001"} == {
+        "HPSA Geographic"
+    }
+    assert {r["site_role"] for r in new.sites if "Steady" not in r["site_name"]} == {"Service Site"}
+
+
+def test_a_site_of_a_role_that_is_still_published_is_reported_when_it_goes(
+    tmp_path: Path,
+) -> None:
+    admin = {"Health Center Type Description": "Administrative"}
+    sites1 = [site_row(), site_row(**{"BPHC Assigned Number": "BPS-H80-000002", **admin})]
+    sites2 = [site_row(**admin)]
+    pc, mua, _ = day_one()
+    write_day(tmp_path, DAY1, pc=pc, mua=mua, sites=sites1 + _steady_sites())
+    assert run(tmp_path, "snapshot") == 0
+    write_day(tmp_path, DAY2, pc=pc, mua=mua, sites=sites2 + _steady_sites())
+    assert run(tmp_path, "snapshot") == 0
+    rows = read_csv(tmp_path / "data" / "areas" / "changes.csv")
+    gone = [r["key"] for r in rows if r["kind"] == "site no longer listed"]
+    assert gone == ["BPS-H80-000002"]
+
+
+def test_street_and_zip_styles_are_compared_as_one() -> None:
+    assert vocabulary.street("1111 N China Lake Blvd, #190") == vocabulary.street(
+        "1111 N China Lake Blvd STE 190"
+    )
+    assert vocabulary.street("1129 W Fourth St") == vocabulary.street("1129 W 4th Street")
+    assert vocabulary.street("1401 Dekalb Pike") != vocabulary.street("1401 Dekalb St")
+    assert vocabulary.same("postal_code", "49801-3650", "49801-3639")
+    assert not vocabulary.same("postal_code", "49801", "")
+    assert not vocabulary.same("designation_type", "HPSA Geographic", "Geographic HPSA")
+    assert not vocabulary.same("site_role", "Administrative", "Service Site")
 
 
 # ---- the day-one tables ---------------------------------------------------------------------

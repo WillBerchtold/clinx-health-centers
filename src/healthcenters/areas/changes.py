@@ -4,6 +4,10 @@ Each change is one row: ``from_day, to_day, file, key, state, name, kind, field,
 after``. A row says what changed and never why. The kinds are fixed strings (see ``KINDS``).
 The rows are appended to ``data/areas/changes.csv`` by the ``snapshot`` command, before the
 newer snapshot replaces ``latest``.
+
+A value that HRSA only wrote differently (a renamed label, an address in another style, a ZIP+4
+suffix) is not a change; ``vocabulary.same`` decides that. A site of a role HRSA no longer
+publishes at all is not reported as no longer listed.
 """
 
 from __future__ import annotations
@@ -12,7 +16,7 @@ from collections import Counter
 from collections.abc import Iterable
 from pathlib import Path
 
-from healthcenters.areas import fields
+from healthcenters.areas import fields, vocabulary
 from healthcenters.areas.snapshot import Snapshot
 from healthcenters.common import csv_bytes, read_csv, write_if_changed
 
@@ -54,24 +58,36 @@ def _pair_moved_keys(old: dict[str, Row], new: dict[str, Row]) -> dict[str, str]
     """Match designations whose key changed because HRSA reused an ID for another designation.
 
     When an ID gains a second designation, the first one's key gains a ``~date~type`` suffix.
-    The two are the same designation if the ID, the discipline, the designation date and the
-    type are the same, and each of them is the only such one on its side.
+    The same happens when HRSA renames the type, which is part of the suffix. The two are the
+    same designation if the ID, the discipline and the designation date are the same, the types
+    are the same or one is HRSA's new name for the other, and each of them is the only such one
+    on its side.
     """
 
-    def token(row: Row) -> tuple[str, str, str, str]:
-        return (
-            row["id"],
-            row.get("discipline", ""),
-            row["designation_date_iso"],
-            row["designation_type"],
+    def token(row: Row) -> tuple[str, str, str]:
+        return (row["id"], row.get("discipline", ""), row["designation_date_iso"])
+
+    def kin(old_key: str, new_key: str) -> bool:
+        return vocabulary.same(
+            "designation_type", old[old_key]["designation_type"], new[new_key]["designation_type"]
         )
 
-    gone = {k: token(old[k]) for k in old.keys() - new.keys()}
-    came = {k: token(new[k]) for k in new.keys() - old.keys()}
-    gone_n = Counter(gone.values())
-    came_n = Counter(came.values())
-    by_token = {v: k for k, v in came.items() if came_n[v] == 1}
-    return {k: by_token[v] for k, v in gone.items() if gone_n[v] == 1 and v in by_token}
+    gone: dict[tuple[str, str, str], list[str]] = {}
+    came: dict[tuple[str, str, str], list[str]] = {}
+    for k in sorted(old.keys() - new.keys()):
+        gone.setdefault(token(old[k]), []).append(k)
+    for k in sorted(new.keys() - old.keys()):
+        came.setdefault(token(new[k]), []).append(k)
+    pairs: dict[str, str] = {}
+    for tok, old_keys in gone.items():
+        for old_key in old_keys:
+            matches = [k for k in came.get(tok, []) if kin(old_key, k)]
+            if len(matches) != 1:
+                continue
+            back = [k for k in old_keys if kin(k, matches[0])]
+            if back == [old_key]:
+                pairs[old_key] = matches[0]
+    return pairs
 
 
 def designation_changes(
@@ -97,7 +113,7 @@ def designation_changes(
         before, after = old[old_key], new[new_key]
         columns = [c for c in after if not _skip(c) and c in before]
         for column in columns:
-            if before[column] == after[column] or column in AREA_FIELDS:
+            if column in AREA_FIELDS or vocabulary.same(column, before[column], after[column]):
                 continue
             if column == "status":
                 kind = {
@@ -137,15 +153,19 @@ def site_changes(old_rows: list[Row], new_rows: list[Row], frm: str, to: str) ->
 
     for key in sorted(new.keys() - old.keys()):
         emit(new[key], "site added", "site_status", "", new[key]["site_status"])
+    roles_now = {r["site_role"] for r in new_rows}
     for key in sorted(old.keys() - new.keys()):
+        role = old[key]["site_role"]
+        if role in vocabulary.RETIRED_SITE_ROLES and role not in roles_now:
+            continue
         emit(old[key], "site no longer listed", "site_status", old[key]["site_status"], "")
     for key in sorted(old.keys() & new.keys()):
         before, after = old[key], new[key]
-        moved = any(before[c] != after[c] for c in ADDRESS_FIELDS)
+        moved = not all(vocabulary.same(c, before[c], after[c]) for c in ADDRESS_FIELDS)
         if moved:
             emit(after, "site moved", "address", _address(before), _address(after))
         for column in after:
-            if _skip(column) or before[column] == after[column]:
+            if _skip(column) or vocabulary.same(column, before[column], after[column]):
                 continue
             if column in ADDRESS_FIELDS:
                 continue

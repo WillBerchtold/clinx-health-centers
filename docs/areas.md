@@ -236,6 +236,16 @@ beside the status row. ISO date columns are not compared on their own because th
 the published date. If an area is redrawn, its `counties`, `states` and component summaries can
 also appear as `field changed`.
 
+A value HRSA only wrote another way is not a change (`src/healthcenters/areas/vocabulary.py`):
+a label HRSA renamed under the same code (in December 2026, "Geographic HPSA" became "HPSA
+Geographic", "Service Delivery Site" became "Service Site", "Mobile Van" became "Mobile", and the
+site file moved to a new list of location settings), a street address in another style
+(capitals, "Suite" or "STE", "#", punctuation), a ZIP+4 suffix, and a county given as "Not
+Determined" instead of left blank. Each rename is written out by hand after checking HRSA's code
+column. A site of a role HRSA no longer publishes at all (since December 2026, "Administrative"
+sites) is not reported as `site no longer listed`. The snapshot keeps HRSA's values as
+published, so the tables use HRSA's current wording.
+
 ## The day-one tables: `data/areas/`
 
 A tracker with one snapshot already has something to show, because HRSA's files carry their own
