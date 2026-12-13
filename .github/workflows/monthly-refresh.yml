@@ -1,0 +1,130 @@
+# Monthly refresh of the funding and area files (HRSA's shortage areas, underserved areas and
+# health center sites; Grants.gov and the Federal Register). It never changes main and publishes
+# nothing: when something changed, it opens a pull request for a person to read and merge.
+#
+# Three jobs, each with only the permission it needs:
+#
+# 1. refresh: runs tools/monthly_refresh.sh, which downloads, snapshots, rebuilds and checks
+#    each part. It can read this repository and nothing else. A refused download, a file much
+#    smaller than the one before, or a table that differs from a rebuild stops it here.
+# 2. propose: when the run passed and files changed, puts them on a branch of their own
+#    (refresh/<date>) and opens a pull request with the report. It runs only when the
+#    repository variable REFRESH_PR_ENABLED is "true". Until then a run changes nothing: its
+#    report and tables can be read on the run's own page. The repository setting that lets
+#    GitHub Actions create pull requests must also be on.
+# 3. report-failure: opens an issue when a run fails, so a broken refresh is seen.
+#
+# A pull request opened with the workflow's own token does not start other workflows, so the
+# secret scan runs when a person pushes to the branch or closes and reopens the pull request.
+name: monthly-refresh
+
+on:
+  schedule:
+    - cron: "41 9 5 * *" # 09:41 UTC on the 5th of each month
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: monthly-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    outputs:
+      changed: ${{ steps.run.outputs.changed }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        with:
+          version: "0.12.19"
+      - name: Install the locked dependencies
+        run: uv sync --locked
+      - name: Download, snapshot, rebuild, check
+        id: run
+        run: |
+          bash tools/monthly_refresh.sh
+          if [ "$(cat raw/report-line.txt)" = "no change" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Show the report on the run's page
+        if: always()
+        run: |
+          if [ -f raw/report.md ]; then cat raw/report.md >> "$GITHUB_STEP_SUMMARY"; fi
+      - name: Keep the new files and the report
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: refresh
+          path: |
+            data/areas/
+            data/funding/
+            snapshots/areas/
+            snapshots/funding/
+            sources/manifest.csv
+            raw/report.md
+            raw/report-line.txt
+          if-no-files-found: error
+
+  propose:
+    needs: refresh
+    if: ${{ needs.refresh.result == 'success' && needs.refresh.outputs.changed == 'true' && vars.REFRESH_PR_ENABLED == 'true' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: refresh
+          path: _new
+      - name: Open a pull request with the new files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          day="$(date -u +%F)"
+          branch="refresh/$day"
+          rm -rf data/areas data/funding snapshots/areas snapshots/funding
+          cp -R _new/data/areas _new/data/funding data/
+          cp -R _new/snapshots/areas _new/snapshots/funding snapshots/
+          cp _new/sources/manifest.csv sources/manifest.csv
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add data/areas data/funding snapshots/areas snapshots/funding sources/manifest.csv
+          if git diff --cached --quiet; then
+            echo "Nothing to propose." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git commit -m "Funding and area files of $day: $(cat _new/raw/report-line.txt)"
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Funding and area files of $day" --body-file _new/raw/report.md
+
+  report-failure:
+    needs: [refresh, propose]
+    if: ${{ always() && (needs.refresh.result == 'failure' || needs.propose.result == 'failure') }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - name: Open an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh issue create --title "Monthly refresh failed on $(date -u +%F)" --body "The refresh did not pass, so no files were changed and no pull request was opened.
+
+          Run: $RUN_URL
+
+          The run's log names the step that failed. If a report was made, it is on the run's page."
