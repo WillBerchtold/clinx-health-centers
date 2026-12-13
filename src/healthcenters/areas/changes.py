@@ -6,8 +6,11 @@ The rows are appended to ``data/areas/changes.csv`` by the ``snapshot`` command,
 newer snapshot replaces ``latest``.
 
 A value that HRSA only wrote differently (a renamed label, an address in another style, a ZIP+4
-suffix) is not a change; ``vocabulary.same`` decides that. A site of a role HRSA no longer
-publishes at all is not reported as no longer listed.
+suffix) is not a change; ``vocabulary.same`` decides that.
+
+A site that is missing from a newer file was not closed as far as the file says: the only sign of
+a closure is ``site status changed``. A missing site is ``site no longer listed``, or, when HRSA
+stopped publishing every site of its kind (role), ``site kind no longer listed by HRSA``.
 """
 
 from __future__ import annotations
@@ -17,7 +20,7 @@ from collections.abc import Iterable
 from pathlib import Path
 
 from healthcenters.areas import fields, vocabulary
-from healthcenters.areas.snapshot import Snapshot
+from healthcenters.areas.snapshot import Snapshot, carried_states
 from healthcenters.common import csv_bytes, read_csv, write_if_changed
 
 CHANGES_FILE = "changes.csv"
@@ -36,6 +39,7 @@ DESIGNATION_KINDS = (
 SITE_KINDS = (
     "site added",
     "site no longer listed",
+    "site kind no longer listed by HRSA",
     "site status changed",
     "site moved",
     "field changed",
@@ -90,10 +94,21 @@ def _pair_moved_keys(old: dict[str, Row], new: dict[str, Row]) -> dict[str, str]
     return pairs
 
 
-def designation_changes(
-    file: str, old_rows: list[Row], new_rows: list[Row], frm: str, to: str
+def designation_changes(  # noqa: PLR0913
+    file: str,
+    old_rows: list[Row],
+    new_rows: list[Row],
+    frm: str,
+    to: str,
+    *,
+    carried: dict[str, str] | None = None,
 ) -> list[list[str]]:
-    """Compare two lists of designations (``hpsa`` or ``mua``)."""
+    """Compare two lists of designations (``hpsa`` or ``mua``).
+
+    ``carried`` gives, by key, the state a designation with no state in HRSA's file is placed in
+    (see ``snapshot.carry_states``); its change rows are filed under that state.
+    """
+    carried = carried or {}
     old = {r["key"]: r for r in old_rows}
     new = {r["key"]: r for r in new_rows}
     moved = _pair_moved_keys(old, new)
@@ -101,7 +116,10 @@ def designation_changes(
     out: list[list[str]] = []
 
     def emit(row: Row, kind: str, field: str, before: str, after: str) -> None:
-        cells = [frm, to, file, row["key"], row["primary_state"], row["name"]]
+        state = row["primary_state"]
+        if state == fields.NO_STATE:
+            state = carried.get(row["key"], state)
+        cells = [frm, to, file, row["key"], state, row["name"]]
         out.append([*cells, kind, field, before, after])
 
     for key in sorted(new.keys() - old.keys() - renamed):
@@ -157,6 +175,7 @@ def site_changes(old_rows: list[Row], new_rows: list[Row], frm: str, to: str) ->
     for key in sorted(old.keys() - new.keys()):
         role = old[key]["site_role"]
         if role in vocabulary.RETIRED_SITE_ROLES and role not in roles_now:
+            emit(old[key], "site kind no longer listed by HRSA", "site_role", role, "")
             continue
         emit(old[key], "site no longer listed", "site_status", old[key]["site_status"], "")
     for key in sorted(old.keys() & new.keys()):
@@ -181,8 +200,11 @@ def _address(row: Row) -> str:
 def compare(old: Snapshot, new: Snapshot) -> list[list[str]]:
     """Return every change from ``old`` to ``new``, sorted by file, key, kind and field."""
     frm, to = old.day, new.day
-    rows = designation_changes("hpsa", old.hpsa, new.hpsa, frm, to)
-    rows += designation_changes("mua", old.mua, new.mua, frm, to)
+    carried = {
+        key: item["state"] for snap in (old, new) for key, item in carried_states(snap).items()
+    }
+    rows = designation_changes("hpsa", old.hpsa, new.hpsa, frm, to, carried=carried)
+    rows += designation_changes("mua", old.mua, new.mua, frm, to, carried=carried)
     rows += site_changes(old.sites, new.sites, frm, to)
     rows.sort(key=lambda r: (r[2], r[3], r[6], r[7]))
     return rows

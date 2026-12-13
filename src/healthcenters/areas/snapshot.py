@@ -123,6 +123,43 @@ def build(root: Path, day: str) -> Snapshot:
     return Snapshot(day, hpsa_rows, mua.rows, sites.rows, info)
 
 
+CARRIED = "states_carried_forward"
+
+
+def carried_states(snap: Snapshot) -> dict[str, dict[str, str]]:
+    """Return the designations placed in a state carried forward, by key (see ``carry_states``)."""
+    carried = snap.info.get(CARRIED, {})
+    assert isinstance(carried, dict)  # noqa: S101
+    return carried
+
+
+def carry_states(old: Snapshot, new: Snapshot) -> int:
+    """Record, for each designation HRSA now publishes with no state, the last state it had.
+
+    HRSA's December 2026 files dropped the address of a few hundred facility designations, and with
+    it every state column of their rows (all read ``XX``). No other column of the file still names
+    the state. A designation whose key (and so its ID) is the same as in ``old``, and that had a
+    state there, is placed in that state; ``last_published`` is the day of the copy that last gave
+    it. A designation already carried in ``old`` keeps its carried state and day. The tables of
+    ``new`` are not changed: they keep HRSA's ``XX`` as published. Returns how many are carried.
+    """
+    before = {r["key"]: r for r in [*old.hpsa, *old.mua]}
+    earlier = carried_states(old)
+    out: dict[str, dict[str, str]] = {}
+    for row in [*new.hpsa, *new.mua]:
+        if row["primary_state"] != fields.NO_STATE:
+            continue
+        key = row["key"]
+        known = before.get(key)
+        if known is not None and known["id"] == row["id"]:
+            if known["primary_state"] != fields.NO_STATE:
+                out[key] = {"state": known["primary_state"], "last_published": old.day}
+            elif key in earlier:
+                out[key] = dict(earlier[key])
+    new.info[CARRIED] = dict(sorted(out.items()))
+    return len(out)
+
+
 def _report(table: Table, rows_out: int) -> dict[str, object]:
     return {
         "rows_in": table.rows_in,

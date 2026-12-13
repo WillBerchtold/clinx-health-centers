@@ -67,6 +67,13 @@ def day_one() -> tuple[list[dict[str, str]], list[dict[str, str]], list[dict[str
         site_row(**{"BPHC Assigned Number": "BPS-H80-000003", "Site Name": "Third Site"}),
         site_row(**{"BPHC Assigned Number": "BPS-H80-000004", "Site Name": "Fourth Site"}),
         site_row(**{"BPHC Assigned Number": "BPS-H80-000005", "Site Name": "Fifth Site"}),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000007",
+                "Site Name": "Office",
+                "Health Center Type Description": "Administrative",
+            }
+        ),
     ]
     return pc, mua, sites
 
@@ -277,7 +284,7 @@ def test_a_snapshot_is_the_same_bytes_every_time_and_has_no_secrets(tmp_path: Pa
         assert secret not in joined
     info = json.loads(first["snapshot.json"])
     assert info["day"] == DAY1
-    assert info["rows_out"] == {"hpsa.csv": 9, "mua.csv": 2, "sites.csv": 5}
+    assert info["rows_out"] == {"hpsa.csv": 9, "mua.csv": 2, "sites.csv": 6}
     assert {s["file"] for s in info["sources"]} == {
         *fields.HPSA_SOURCES.values(),
         fields.MUA_SOURCE,
@@ -339,6 +346,11 @@ def test_the_first_snapshot_writes_no_changes_and_the_second_writes_every_kind(
         ("sites", "BPS-H80-000004", "site no longer listed"): ("site_status", "Active", ""),
         ("sites", "BPS-H80-000005", "field changed"): ("hours_per_week", "40.00", "32.00"),
         ("sites", "BPS-H80-000006", "site added"): ("site_status", "", "Active"),
+        ("sites", "BPS-H80-000007", "site kind no longer listed by HRSA"): (
+            "site_role",
+            "Administrative",
+            "",
+        ),
     }
     by = {(r["file"], r["key"], r["kind"]): r for r in rows}
     for key, change in expected.items():
@@ -527,6 +539,11 @@ def test_labels_and_addresses_that_hrsa_only_wrote_differently_are_not_changes(
     write_day(tmp_path, DAY2, pc=pc2, mua=mua, sites=sites2 + _steady_sites())
     assert run(tmp_path, "snapshot") == 0
     rows = read_csv(tmp_path / "data" / "areas" / "changes.csv")
+    gone = [r for r in rows if r["file"] == "sites"]
+    assert [(r["key"], r["kind"]) for r in gone] == [
+        ("BPS-H80-000002", "site kind no longer listed by HRSA")
+    ]
+    rows = [r for r in rows if r["file"] != "sites"]
     assert {r["key"] for r in rows} == {"PC/1000000005"}
     assert {r["field"] for r in rows} == {
         "address",
@@ -568,6 +585,88 @@ def test_street_and_zip_styles_are_compared_as_one() -> None:
     assert not vocabulary.same("postal_code", "49801", "")
     assert not vocabulary.same("designation_type", "HPSA Geographic", "Geographic HPSA")
     assert not vocabulary.same("site_role", "Administrative", "Service Site")
+
+
+def _lost_state(ident: str, area: str) -> dict[str, str]:
+    """A facility designation whose address, and so every state column, HRSA no longer gives."""
+    return comp(
+        ident,
+        area,
+        "",
+        **{"Primary State Abbreviation": "XX", "State Abbreviation": "XX"},
+    )
+
+
+def test_a_designation_that_lost_its_state_stays_in_its_last_state(tmp_path: Path) -> None:
+    pc1 = [
+        comp("1000000001", "99001"),
+        comp(
+            "1000000002",
+            "99002",
+            "Beta County, YY",
+            **{"Primary State Abbreviation": "YY", "State Abbreviation": "YY"},
+        ),
+    ]
+    pc2 = [
+        _lost_state("1000000001", "99001"),
+        comp(
+            "1000000002",
+            "99002",
+            "Beta County, YY",
+            **{"Primary State Abbreviation": "YY", "State Abbreviation": "YY"},
+        ),
+        _lost_state("1000000003", "99003"),
+    ]
+    _, mua, sites = day_one()
+    write_day(tmp_path, DAY1, pc=pc1, mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 0
+    write_day(tmp_path, DAY2, pc=pc2, mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 0
+    snap = snapshot.load(tmp_path / "snapshots" / "areas" / "latest")
+    # The snapshot keeps HRSA's XX; snapshot.json says where the designation is placed.
+    assert {r["key"]: r["primary_state"] for r in snap.hpsa}["PC/1000000001"] == "XX"
+    assert snapshot.carried_states(snap) == {
+        "PC/1000000001": {"state": "ZZ", "last_published": DAY1}
+    }
+    # A designation never published with a state stays under XX.
+    assert run(tmp_path, "build") == 0
+    data = tmp_path / "data" / "areas"
+    zz = json.loads((data / "states" / "ZZ.json").read_text())
+    xx = json.loads((data / "states" / "XX.json").read_text())
+    pc = "hpsa-pc"
+    assert zz["counts"]["designations"][pc]["Designated"]["designations"] == 1
+    assert xx["counts"]["designations"][pc]["Designated"]["designations"] == 1
+    assert zz["counts"]["designations_with_components_in_other_states"] == 0
+    # Its changes are filed under the state it is placed in, and say what HRSA published.
+    moved = [r for r in zz["changes"] if r["key"] == "PC/1000000001"]
+    assert ("primary_state", "ZZ", "XX") in {(r["field"], r["before"], r["after"]) for r in moved}
+    assert [r["key"] for r in xx["changes"]] == ["PC/1000000003"]
+    assert run(tmp_path, "check") == 0
+    # A month later it is still without a state: the state and its day are carried on.
+    day3 = "2026-01-03"
+    write_day(tmp_path, day3, pc=pc2, mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 0
+    later = snapshot.load(tmp_path / "snapshots" / "areas" / "latest")
+    assert snapshot.carried_states(later)["PC/1000000001"] == {
+        "state": "ZZ",
+        "last_published": DAY1,
+    }
+    # Running again on the same download changes nothing.
+    before = tree_bytes(tmp_path)
+    assert run(tmp_path, "snapshot", "--day", day3) == 0
+    assert tree_bytes(tmp_path) == before
+
+
+def test_a_state_comes_back_when_hrsa_gives_it_again(tmp_path: Path) -> None:
+    _, mua, sites = day_one()
+    write_day(tmp_path, DAY1, pc=[comp("1000000001", "99001")], mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 0
+    write_day(tmp_path, DAY2, pc=[_lost_state("1000000001", "99001")], mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 0
+    write_day(tmp_path, "2026-01-03", pc=[comp("1000000001", "99001")], mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 0
+    snap = snapshot.load(tmp_path / "snapshots" / "areas" / "latest")
+    assert snapshot.carried_states(snap) == {}
 
 
 # ---- the day-one tables ---------------------------------------------------------------------

@@ -242,9 +242,21 @@ Geographic", "Service Delivery Site" became "Service Site", "Mobile Van" became 
 site file moved to a new list of location settings), a street address in another style
 (capitals, "Suite" or "STE", "#", punctuation), a ZIP+4 suffix, and a county given as "Not
 Determined" instead of left blank. Each rename is written out by hand after checking HRSA's code
-column. A site of a role HRSA no longer publishes at all (since December 2026, "Administrative"
-sites) is not reported as `site no longer listed`. The snapshot keeps HRSA's values as
-published, so the tables use HRSA's current wording.
+column. The snapshot keeps HRSA's values as published, so the tables use HRSA's current wording.
+
+A site missing from a newer file was not closed as far as the file says; the only sign of a
+closure is `site status changed`. A missing site is `site no longer listed`, or `site kind no
+longer listed by HRSA` when HRSA stopped publishing every site of its kind. In December 2026 HRSA
+stopped listing administrative-only sites.
+
+A designation that HRSA's file gives no state (`XX`) is placed in the last state an earlier copy
+gave it under the same ID. In December 2026 HRSA dropped the address of 293 facility designations,
+and with it every state column of their rows; no other column of the file names the state. The
+two digits after the discipline digit of a ten-character HPSA ID are a state FIPS code, but on the 16 November 2026 file that reproduces the known state for 41,433 of 41,447
+designations, not all, so it is not used. `snapshot.json` lists each carried designation
+(`states_carried_forward`) with its state and the day of the copy it comes from; the snapshot
+tables keep `XX`, the change rows say what HRSA published, and the tables and state files place
+the designation in its carried state.
 
 ## The day-one tables: `data/areas/`
 

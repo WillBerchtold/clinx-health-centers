@@ -20,7 +20,7 @@ from typing import Any
 
 from healthcenters.areas import changes as changes_mod
 from healthcenters.areas import fields
-from healthcenters.areas.snapshot import Snapshot
+from healthcenters.areas.snapshot import Snapshot, carried_states
 from healthcenters.common import csv_bytes, json_bytes
 
 WINDOW_DAYS = 365
@@ -91,7 +91,10 @@ NOTES = {
     ),
     "state": (
         "A designation is placed in the state HRSA gives as its primary state. Components in "
-        "other states are shown in the 'states' column of a row."
+        "other states are shown in the 'states' column of a row. Where HRSA's file gives no "
+        "state (XX) for a designation that an earlier copy gave a state under the same ID, the "
+        "designation is placed in that last state; snapshot.json lists each one and the day of "
+        "the copy its state comes from."
     ),
     "updated": (
         "'updated' means only that HRSA's 'last update date' for the designation falls in the "
@@ -121,7 +124,18 @@ def _score(file: str, row: dict[str, str]) -> str:
 
 
 def _designations(snap: Snapshot) -> list[tuple[str, dict[str, str]]]:
-    return [("hpsa", r) for r in snap.hpsa] + [("mua", r) for r in snap.mua]
+    """Every designation, placed in its carried state where HRSA's file gives none."""
+    carried = carried_states(snap)
+
+    def placed(row: dict[str, str]) -> dict[str, str]:
+        item = carried.get(row["key"])
+        if item is None or row["primary_state"] != fields.NO_STATE:
+            return row
+        state = item["state"]
+        parts = {state if s == fields.NO_STATE else s for s in row["states"].split(";") if s}
+        return {**row, "primary_state": state, "states": ";".join(sorted(parts))}
+
+    return [("hpsa", placed(r)) for r in snap.hpsa] + [("mua", placed(r)) for r in snap.mua]
 
 
 def recent_rows(snap: Snapshot) -> list[dict[str, str]]:
