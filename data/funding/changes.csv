@@ -1,1 +1,138 @@
 day,change,source,source_id,title,field,before,after
+2026-12-17,appeared,grants.gov,364299,Fiscal Year (FY) 2027 Service Area Competition (SAC),,,posted
+2026-12-17,appeared,grants.gov,364392,Pediatric Emergency Care Applied Research Network (PECARN),,,forecasted
+2026-12-17,no longer listed,grants.gov,363111,Teaching Health Center Graduate Medical Education (THCGME) Program,,posted,
+2026-12-17,changed,grants.gov,363159,AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF),status,forecasted,posted
+2026-12-17,changed,grants.gov,363159,AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF),notice_posted,,"Dec 10, 2026 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363159,AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF),archive,"Dec 02, 2026 12:00:00 AM EST","Feb 24, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363159,AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF),est_notice_posting,"Sep 03, 2026 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363159,AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF),est_application_due,"Nov 02, 2026 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363159,AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF),est_award,"Apr 01, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363159,AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF),est_project_start,"Apr 01, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363159,AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF),application_due,,"Jan 25, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363159,AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF),original_application_due,,"Jan 25, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363159,AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF),award_ceiling,10000000,5000000
+2026-12-17,changed,grants.gov,363159,AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF),award_floor,0,100000
+2026-12-17,changed,grants.gov,363160,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards,status,forecasted,posted
+2026-12-17,changed,grants.gov,363160,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards,notice_posted,,"Dec 10, 2026 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363160,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards,archive,"Jan 30, 2027 12:00:00 AM EST","Mar 10, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363160,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards,est_notice_posting,"Oct 31, 2026 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363160,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards,est_application_due,"Dec 31, 2026 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363160,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards,est_award,"Apr 01, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363160,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards,est_project_start,"Apr 01, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363160,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards,application_due,,"Feb 08, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363160,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards,original_application_due,,"Feb 08, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363275,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions,status,forecasted,posted
+2026-12-17,changed,grants.gov,363275,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions,notice_posted,,"Dec 10, 2026 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363275,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions,archive,"Jan 30, 2027 12:00:00 AM EST","Mar 10, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363275,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions,est_notice_posting,"Oct 31, 2026 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363275,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions,est_application_due,"Dec 31, 2026 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363275,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions,est_award,"Apr 01, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363275,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions,est_project_start,"Apr 01, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363275,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions,application_due,,"Feb 08, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363275,HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions,original_application_due,,"Feb 08, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363392,Fiscal Year 2027 Regional Nutrition Hubs,archive,"Mar 13, 2027 12:00:00 AM EST","Mar 20, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363392,Fiscal Year 2027 Regional Nutrition Hubs,est_notice_posting,"Dec 02, 2026 12:00:00 AM EST","Dec 18, 2026 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363392,Fiscal Year 2027 Regional Nutrition Hubs,est_application_due,"Feb 11, 2027 12:00:00 AM EST","Feb 18, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363407,Alliance for Innovation on Maternal Health (AIM) Capacity Program,est_notice_posting,"Jan 15, 2027 12:00:00 AM EST","Mar 01, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363407,Alliance for Innovation on Maternal Health (AIM) Capacity Program,est_application_due,"Mar 17, 2027 12:00:00 AM EDT","Apr 30, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363409,"Fetal, Infant, and Child Death Review Program",est_notice_posting,"Mar 04, 2027 12:00:00 AM EST","Mar 01, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363409,"Fetal, Infant, and Child Death Review Program",est_application_due,"Jun 01, 2027 12:00:00 AM EDT","Apr 30, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363410,Leadership Education in Adolescent Health (LEAH),est_notice_posting,"Nov 20, 2026 12:00:00 AM EST","Mar 01, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363410,Leadership Education in Adolescent Health (LEAH),est_application_due,"Jan 20, 2027 12:00:00 AM EST","Apr 30, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363411,Maternal and Child Health (MCH) Nutrition Training Program,archive,"Feb 19, 2027 12:00:00 AM EST","May 30, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363411,Maternal and Child Health (MCH) Nutrition Training Program,est_notice_posting,"Nov 20, 2026 12:00:00 AM EST","Mar 01, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363411,Maternal and Child Health (MCH) Nutrition Training Program,est_application_due,"Jan 20, 2027 12:00:00 AM EST","Apr 30, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363412,Maternal and Child Health Encounters Networks (MCHEK),est_notice_posting,"Dec 18, 2026 12:00:00 AM EST","Mar 01, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363412,Maternal and Child Health Encounters Networks (MCHEK),est_application_due,"Mar 18, 2027 12:00:00 AM EDT","Apr 30, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363419,Fiscal Year (FY) 2027 Service Area Competition (SAC),status,forecasted,posted
+2026-12-17,changed,grants.gov,363419,Fiscal Year (FY) 2027 Service Area Competition (SAC),notice_posted,,"Nov 30, 2026 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363419,Fiscal Year (FY) 2027 Service Area Competition (SAC),est_notice_posting,"Nov 30, 2026 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363419,Fiscal Year (FY) 2027 Service Area Competition (SAC),est_application_due,"Dec 30, 2026 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363419,Fiscal Year (FY) 2027 Service Area Competition (SAC),est_award,"Jul 01, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363419,Fiscal Year (FY) 2027 Service Area Competition (SAC),est_project_start,"Jul 01, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363419,Fiscal Year (FY) 2027 Service Area Competition (SAC),application_due,,"Dec 30, 2026 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363419,Fiscal Year (FY) 2027 Service Area Competition (SAC),original_application_due,,"Dec 30, 2026 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363419,Fiscal Year (FY) 2027 Service Area Competition (SAC),estimated_funding,460992400,462446000
+2026-12-17,changed,grants.gov,363419,Fiscal Year (FY) 2027 Service Area Competition (SAC),number_of_awards,83,84
+2026-12-17,changed,grants.gov,363420,Fiscal Year (FY) 2027 Service Area Competition (SAC),status,forecasted,posted
+2026-12-17,changed,grants.gov,363420,Fiscal Year (FY) 2027 Service Area Competition (SAC),notice_posted,,"Nov 30, 2026 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363420,Fiscal Year (FY) 2027 Service Area Competition (SAC),est_notice_posting,"Nov 30, 2026 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363420,Fiscal Year (FY) 2027 Service Area Competition (SAC),est_application_due,"Dec 30, 2026 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363420,Fiscal Year (FY) 2027 Service Area Competition (SAC),est_award,"Jul 01, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363420,Fiscal Year (FY) 2027 Service Area Competition (SAC),est_project_start,"Jul 01, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363420,Fiscal Year (FY) 2027 Service Area Competition (SAC),application_due,,"Dec 30, 2026 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363420,Fiscal Year (FY) 2027 Service Area Competition (SAC),original_application_due,,"Dec 30, 2026 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363420,Fiscal Year (FY) 2027 Service Area Competition (SAC),estimated_funding,422423600,422423000
+2026-12-17,changed,grants.gov,363421,Fiscal Year (FY) 2027 Service Area Competition (SAC),status,forecasted,posted
+2026-12-17,changed,grants.gov,363421,Fiscal Year (FY) 2027 Service Area Competition (SAC),notice_posted,,"Dec 09, 2026 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363421,Fiscal Year (FY) 2027 Service Area Competition (SAC),est_notice_posting,"Dec 09, 2026 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363421,Fiscal Year (FY) 2027 Service Area Competition (SAC),est_application_due,"Jan 08, 2027 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363421,Fiscal Year (FY) 2027 Service Area Competition (SAC),est_award,"Aug 01, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363421,Fiscal Year (FY) 2027 Service Area Competition (SAC),est_project_start,"Aug 01, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363421,Fiscal Year (FY) 2027 Service Area Competition (SAC),application_due,,"Jan 08, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363421,Fiscal Year (FY) 2027 Service Area Competition (SAC),original_application_due,,"Jan 08, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363421,Fiscal Year (FY) 2027 Service Area Competition (SAC),estimated_funding,288945600,288945000
+2026-12-17,changed,grants.gov,363450,Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) Cooperative Agreements,archive,"Mar 13, 2027 12:00:00 AM EST","Apr 17, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363450,Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) Cooperative Agreements,est_notice_posting,"Dec 10, 2026 12:00:00 AM EST","Jan 18, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363450,Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) Cooperative Agreements,est_application_due,"Feb 11, 2027 12:00:00 AM EST","Mar 18, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363516,"Maternal, Infant, and Early Childhood Home Visiting Program (MIECHV)",est_notice_posting,"Dec 18, 2026 12:00:00 AM EST","Jan 05, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363516,"Maternal, Infant, and Early Childhood Home Visiting Program (MIECHV)",est_application_due,"Mar 18, 2027 12:00:00 AM EDT","Apr 05, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363523,"The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",status,forecasted,posted
+2026-12-17,changed,grants.gov,363523,"The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",notice_posted,,"Dec 17, 2026 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363523,"The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",est_notice_posting,"Nov 17, 2026 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363523,"The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",est_application_due,"Feb 23, 2027 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363523,"The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",est_award,"Jul 02, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363523,"The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",est_project_start,"Aug 01, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363523,"The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",application_due,,"Feb 16, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363523,"The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",original_application_due,,"Feb 16, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363532,Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center,status,forecasted,posted
+2026-12-17,changed,grants.gov,363532,Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center,notice_posted,,"Dec 17, 2026 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363532,Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center,est_notice_posting,"Oct 14, 2026 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363532,Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center,est_application_due,"Nov 13, 2026 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363532,Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center,est_award,"Feb 01, 2027 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363532,Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center,est_project_start,"Mar 01, 2027 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363532,Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center,application_due,,"Jan 26, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363532,Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center,original_application_due,,"Jan 26, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363532,Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center,estimated_funding,3000000,3500000
+2026-12-17,changed,grants.gov,363532,Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center,award_ceiling,3000000,3500000
+2026-12-17,changed,grants.gov,363533,Healthy Tomorrows Partnership for Children Program (HTPCP),status,forecasted,posted
+2026-12-17,changed,grants.gov,363533,Healthy Tomorrows Partnership for Children Program (HTPCP),notice_posted,,"Dec 17, 2026 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363533,Healthy Tomorrows Partnership for Children Program (HTPCP),est_notice_posting,"Nov 06, 2026 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363533,Healthy Tomorrows Partnership for Children Program (HTPCP),est_application_due,"Jan 20, 2027 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363533,Healthy Tomorrows Partnership for Children Program (HTPCP),est_award,"Jun 01, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363533,Healthy Tomorrows Partnership for Children Program (HTPCP),est_project_start,"Jul 01, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363533,Healthy Tomorrows Partnership for Children Program (HTPCP),application_due,,"Feb 15, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363533,Healthy Tomorrows Partnership for Children Program (HTPCP),original_application_due,,"Feb 15, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363600,Rural Communities Opioid Response Program - Evaluation,archive,"Apr 22, 2027 12:00:00 AM EDT","May 30, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363600,Rural Communities Opioid Response Program - Evaluation,est_notice_posting,"Jan 23, 2027 12:00:00 AM EST","Mar 01, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363600,Rural Communities Opioid Response Program - Evaluation,est_application_due,"Mar 23, 2027 12:00:00 AM EDT","Apr 30, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363600,Rural Communities Opioid Response Program - Evaluation,award_floor,5000000,4000000
+2026-12-17,changed,grants.gov,363601,Rural Communities Opioid Response Program - Behavioral Health Network Advancement,archive,"May 06, 2027 12:00:00 AM EDT","Jun 27, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363601,Rural Communities Opioid Response Program - Behavioral Health Network Advancement,est_notice_posting,"Feb 05, 2027 12:00:00 AM EST","Mar 29, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363601,Rural Communities Opioid Response Program - Behavioral Health Network Advancement,est_application_due,"Apr 06, 2027 12:00:00 AM EDT","May 28, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363601,Rural Communities Opioid Response Program - Behavioral Health Network Advancement,award_floor,0,300000
+2026-12-17,changed,grants.gov,363686,Rural Communities Opioid Response Program - Overdose Response,archive,"Apr 09, 2027 12:00:00 AM EDT","May 30, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363686,Rural Communities Opioid Response Program - Overdose Response,est_notice_posting,"Jan 11, 2027 12:00:00 AM EST","Mar 01, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363686,Rural Communities Opioid Response Program - Overdose Response,est_application_due,"Mar 10, 2027 12:00:00 AM EST","Apr 30, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363687,"Rural Communities Opioid Response Program - Child, Adolescent, and Family Behavioral Health",archive,"Apr 22, 2027 12:00:00 AM EDT","Jun 13, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363687,"Rural Communities Opioid Response Program - Child, Adolescent, and Family Behavioral Health",est_notice_posting,"Jan 22, 2027 12:00:00 AM EST","Mar 15, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363687,"Rural Communities Opioid Response Program - Child, Adolescent, and Family Behavioral Health",est_application_due,"Mar 23, 2027 12:00:00 AM EDT","May 14, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363687,"Rural Communities Opioid Response Program - Child, Adolescent, and Family Behavioral Health",award_floor,0,750000
+2026-12-17,changed,grants.gov,363693,Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks),est_notice_posting,"Nov 06, 2026 12:00:00 AM EST","Mar 01, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363693,Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks),est_application_due,"Dec 22, 2026 12:00:00 AM EST","Apr 30, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363693,Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks),est_award,"May 02, 2027 12:00:00 AM EDT","May 03, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363694,Children and Youth with Special Health Care Needs Research Network,est_notice_posting,"Dec 18, 2026 12:00:00 AM EST","Mar 01, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363694,Children and Youth with Special Health Care Needs Research Network,est_application_due,"Mar 18, 2027 12:00:00 AM EDT","Apr 30, 2027 12:00:00 AM EDT"
+2026-12-17,changed,grants.gov,363777,Fiscal Year (FY) 2027 Service Area Competition (SAC),status,forecasted,posted
+2026-12-17,changed,grants.gov,363777,Fiscal Year (FY) 2027 Service Area Competition (SAC),notice_posted,,"Dec 09, 2026 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363777,Fiscal Year (FY) 2027 Service Area Competition (SAC),est_notice_posting,"Dec 09, 2026 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363777,Fiscal Year (FY) 2027 Service Area Competition (SAC),est_application_due,"Jan 08, 2027 12:00:00 AM EST",
+2026-12-17,changed,grants.gov,363777,Fiscal Year (FY) 2027 Service Area Competition (SAC),est_award,"Aug 01, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363777,Fiscal Year (FY) 2027 Service Area Competition (SAC),est_project_start,"Aug 01, 2027 12:00:00 AM EDT",
+2026-12-17,changed,grants.gov,363777,Fiscal Year (FY) 2027 Service Area Competition (SAC),application_due,,"Jan 08, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363777,Fiscal Year (FY) 2027 Service Area Competition (SAC),original_application_due,,"Jan 08, 2027 12:00:00 AM EST"
+2026-12-17,changed,grants.gov,363777,Fiscal Year (FY) 2027 Service Area Competition (SAC),estimated_funding,49601000,48100000
+2026-12-17,changed,grants.gov,363777,Fiscal Year (FY) 2027 Service Area Competition (SAC),award_ceiling,1500231,650000
+2026-12-17,changed,grants.gov,363777,Fiscal Year (FY) 2027 Service Area Competition (SAC),number_of_awards,75,74
+2026-12-17,appeared,federal register,2026-24949,Agency Information Collection Activities: Proposed Collection: Public Comment Request; Information Collection Request Title: Health Resources and Services Administration Uniform Data System; OMB No. 0915-0193-Revision,,,Notice
