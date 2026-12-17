@@ -14,7 +14,8 @@ HRSA publishes all five files at `https://data.hrsa.gov/DataDownload/DD_Files/` 
 them daily. The repository's source list records "Usage limitations: None" for each, as HRSA
 lists them on its data download page. Each download is saved under `raw/areas/<day>/` (kept out
 of git) and recorded in `sources/manifest.csv` with its address, the time it was retrieved, its
-size and its SHA-256.
+size and its SHA-256. The five files of 17 December 2026 were saved from HRSA's data download page in a
+browser, because HRSA refused the downloader that day; their manifest rows give the time each file was saved.
 
 | File | What it is |
 | --- | --- |

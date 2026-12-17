@@ -1,5 +1,198 @@
 {
-  "changes": [],
+  "changes": [
+    {
+      "after": "Unknown=1",
+      "before": "Non-Rural=1",
+      "field": "rural_status_components",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6449994402",
+      "kind": "field changed",
+      "name": "Allen Berry Health Center",
+      "state": "RI",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Unknown=1",
+      "before": "Non-Rural=1",
+      "field": "rural_status_components",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6449994403",
+      "kind": "field changed",
+      "name": "Central Health Center Providence",
+      "state": "RI",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Unknown=1",
+      "before": "Non-Rural=1",
+      "field": "rural_status_components",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6449994410",
+      "kind": "field changed",
+      "name": "Thundermist Health Center of South County",
+      "state": "RI",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "285 Chad Brown St",
+      "before": "285A Chad Brown St",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6449994424",
+      "kind": "field changed",
+      "name": "Chad Brown Health Center",
+      "state": "RI",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "285 Chad Brown St",
+      "before": "285A Chad Brown St",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7449994422",
+      "kind": "field changed",
+      "name": "Chad Brown Health Center",
+      "state": "RI",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-000081",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "CCA INC. BEHAVIORAL HEALTH",
+      "state": "RI",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-002838",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "The Providence Community Health Centers, Inc.",
+      "state": "RI",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "2 Old County Rd, Barrington, RI 02806-1600",
+      "before": "2 County Rd, Barrington, RI 02806-4540",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-017105",
+      "kind": "site moved",
+      "name": "2 Old County Road",
+      "state": "RI",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Active",
+      "field": "site_status",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-027865",
+      "kind": "site no longer listed",
+      "name": "WRHS Westerly Site",
+      "state": "RI",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Active",
+      "before": "",
+      "field": "site_status",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-042950",
+      "kind": "site added",
+      "name": "Wood River Health Tower Street without room numbers",
+      "state": "RI",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-042983",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "The Providence Community Health Centers, Inc.",
+      "state": "RI",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-042986",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "The Providence Community Health Centers, Inc.",
+      "state": "RI",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-042987",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "The Providence Community Health Centers, Inc.",
+      "state": "RI",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-042988",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "The Providence Community Health Centers, Inc.",
+      "state": "RI",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-042989",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "The Providence Community Health Centers, Inc.",
+      "state": "RI",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-042990",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "The Providence Community Health Centers, Inc.",
+      "state": "RI",
+      "to_day": "2026-12-17"
+    }
+  ],
   "changes_columns": [
     "from_day",
     "to_day",
@@ -13,7 +206,7 @@
     "after"
   ],
   "counts": {
-    "change_rows": 0,
+    "change_rows": 16,
     "designations": {
       "hpsa-dh": {
         "Designated": {
@@ -76,18 +269,18 @@
     "designations_with_components_in_other_states": 0,
     "recent_events": {
       "hpsa-dh": {
-        "designated": 3,
-        "updated": 4,
+        "designated": 2,
+        "updated": 3,
         "withdrawn": 1
       },
       "hpsa-mh": {
-        "designated": 1,
-        "updated": 2,
+        "designated": 0,
+        "updated": 1,
         "withdrawn": 1
       },
       "hpsa-pc": {
-        "designated": 1,
-        "updated": 10,
+        "designated": 0,
+        "updated": 8,
         "withdrawn": 0
       },
       "mua": {
@@ -97,14 +290,14 @@
       }
     },
     "sites": {
-      "Active": 71
+      "Active": 63
     },
-    "sites_added_to_scope_in_window": 8,
+    "sites_added_to_scope_in_window": 3,
     "sites_not_active": 0
   },
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. Where HRSA's file gives no state (XX) for a designation that an earlier copy gave a state under the same ID, the designation is placed in that last state; snapshot.json lists each one and the day of the copy its state comes from.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },
@@ -468,118 +661,6 @@
       "state": "RI",
       "states": "RI",
       "status": "Designated"
-    },
-    {
-      "counties": "Providence County, RI",
-      "designation_type": "Federally Qualified Health Center",
-      "discipline": "PC",
-      "event": "updated",
-      "event_date_as_published": "12/05/2025",
-      "event_date_iso": "2025-12-05",
-      "file": "hpsa",
-      "id": "1449994424",
-      "key": "PC/1449994424",
-      "name": "THE PROVIDENCE COMMUNITY HEALTH CENTERS, INC.",
-      "score": "13",
-      "state": "RI",
-      "states": "RI",
-      "status": "Designated"
-    },
-    {
-      "counties": "Washington County, RI",
-      "designation_type": "Rural Health Clinic",
-      "discipline": "DH",
-      "event": "designated",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "6446505395",
-      "key": "DH/6446505395",
-      "name": "BLOCK ISLAND HEALTH SERVICES",
-      "score": "5",
-      "state": "RI",
-      "states": "RI",
-      "status": "Designated"
-    },
-    {
-      "counties": "Washington County, RI",
-      "designation_type": "Rural Health Clinic",
-      "discipline": "DH",
-      "event": "updated",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "6446505395",
-      "key": "DH/6446505395",
-      "name": "BLOCK ISLAND HEALTH SERVICES",
-      "score": "5",
-      "state": "RI",
-      "states": "RI",
-      "status": "Designated"
-    },
-    {
-      "counties": "Washington County, RI",
-      "designation_type": "Rural Health Clinic",
-      "discipline": "MH",
-      "event": "designated",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "7446012945",
-      "key": "MH/7446012945",
-      "name": "BLOCK ISLAND HEALTH SERVICES",
-      "score": "8",
-      "state": "RI",
-      "states": "RI",
-      "status": "Designated"
-    },
-    {
-      "counties": "Washington County, RI",
-      "designation_type": "Rural Health Clinic",
-      "discipline": "MH",
-      "event": "updated",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "7446012945",
-      "key": "MH/7446012945",
-      "name": "BLOCK ISLAND HEALTH SERVICES",
-      "score": "8",
-      "state": "RI",
-      "states": "RI",
-      "status": "Designated"
-    },
-    {
-      "counties": "Washington County, RI",
-      "designation_type": "Rural Health Clinic",
-      "discipline": "PC",
-      "event": "designated",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "1443110990",
-      "key": "PC/1443110990",
-      "name": "BLOCK ISLAND HEALTH SERVICES",
-      "score": "5",
-      "state": "RI",
-      "states": "RI",
-      "status": "Designated"
-    },
-    {
-      "counties": "Washington County, RI",
-      "designation_type": "Rural Health Clinic",
-      "discipline": "PC",
-      "event": "updated",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "1443110990",
-      "key": "PC/1443110990",
-      "name": "BLOCK ISLAND HEALTH SERVICES",
-      "score": "5",
-      "state": "RI",
-      "states": "RI",
-      "status": "Designated"
     }
   ],
   "recent_columns": [
@@ -600,92 +681,17 @@
   ],
   "sites_recent": [
     {
-      "added_to_scope_as_published": "10/14/2026",
-      "added_to_scope_iso": "2026-10-14",
-      "address": "695 Eddy St, Suite 23",
-      "city": "Providence",
-      "county": "Providence County",
-      "health_center_name": "THE PROVIDENCE COMMUNITY HEALTH CENTERS, INC.",
-      "health_center_number": "H80CS00057",
-      "key": "BPS-H80-042983",
-      "postal_code": "02903-4941",
+      "added_to_scope_as_published": "10/11/2026",
+      "added_to_scope_iso": "2026-10-11",
+      "address": "83 Tower St",
+      "city": "Westerly",
+      "county": "Washington County",
+      "health_center_name": "WOOD RIVER HEALTH SERVICES, INC",
+      "health_center_number": "H80CS00059",
+      "key": "BPS-H80-042950",
+      "postal_code": "02891-1930",
       "reason": "added to scope in the last 365 days",
-      "site_name": "The Providence Community Health Centers, Inc.",
-      "site_status": "Active",
-      "state": "RI"
-    },
-    {
-      "added_to_scope_as_published": "10/14/2026",
-      "added_to_scope_iso": "2026-10-14",
-      "address": "695 Eddy St, Suite 12",
-      "city": "Providence",
-      "county": "Providence County",
-      "health_center_name": "THE PROVIDENCE COMMUNITY HEALTH CENTERS, INC.",
-      "health_center_number": "H80CS00057",
-      "key": "BPS-H80-042986",
-      "postal_code": "02903-4941",
-      "reason": "added to scope in the last 365 days",
-      "site_name": "The Providence Community Health Centers, Inc.",
-      "site_status": "Active",
-      "state": "RI"
-    },
-    {
-      "added_to_scope_as_published": "10/14/2026",
-      "added_to_scope_iso": "2026-10-14",
-      "address": "695 Eddy St, Suite 15",
-      "city": "Providence",
-      "county": "Providence County",
-      "health_center_name": "THE PROVIDENCE COMMUNITY HEALTH CENTERS, INC.",
-      "health_center_number": "H80CS00057",
-      "key": "BPS-H80-042987",
-      "postal_code": "02903-4941",
-      "reason": "added to scope in the last 365 days",
-      "site_name": "The Providence Community Health Centers, Inc.",
-      "site_status": "Active",
-      "state": "RI"
-    },
-    {
-      "added_to_scope_as_published": "10/14/2026",
-      "added_to_scope_iso": "2026-10-14",
-      "address": "1 Coastway Blvd, Suite 103",
-      "city": "Warwick",
-      "county": "Kent County",
-      "health_center_name": "THE PROVIDENCE COMMUNITY HEALTH CENTERS, INC.",
-      "health_center_number": "H80CS00057",
-      "key": "BPS-H80-042988",
-      "postal_code": "02886-0007",
-      "reason": "added to scope in the last 365 days",
-      "site_name": "The Providence Community Health Centers, Inc.",
-      "site_status": "Active",
-      "state": "RI"
-    },
-    {
-      "added_to_scope_as_published": "10/14/2026",
-      "added_to_scope_iso": "2026-10-14",
-      "address": "1 Coastway Blvd",
-      "city": "Warwick",
-      "county": "Kent County",
-      "health_center_name": "THE PROVIDENCE COMMUNITY HEALTH CENTERS, INC.",
-      "health_center_number": "H80CS00057",
-      "key": "BPS-H80-042989",
-      "postal_code": "02886-0004",
-      "reason": "added to scope in the last 365 days",
-      "site_name": "The Providence Community Health Centers, Inc.",
-      "site_status": "Active",
-      "state": "RI"
-    },
-    {
-      "added_to_scope_as_published": "10/14/2026",
-      "added_to_scope_iso": "2026-10-14",
-      "address": "1 Coastway Blvd",
-      "city": "Warwick",
-      "county": "Kent County",
-      "health_center_name": "THE PROVIDENCE COMMUNITY HEALTH CENTERS, INC.",
-      "health_center_number": "H80CS00057",
-      "key": "BPS-H80-042990",
-      "postal_code": "02886-0004",
-      "reason": "added to scope in the last 365 days",
-      "site_name": "The Providence Community Health Centers, Inc.",
+      "site_name": "Wood River Health Tower Street without room numbers",
       "site_status": "Active",
       "state": "RI"
     },
@@ -735,8 +741,8 @@
     "postal_code",
     "county"
   ],
-  "snapshot_day": "2026-11-16",
+  "snapshot_day": "2026-12-17",
   "state": "RI",
-  "window_end": "2026-11-16",
-  "window_start": "2025-11-16"
+  "window_end": "2026-12-17",
+  "window_start": "2025-12-17"
 }

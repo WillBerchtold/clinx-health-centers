@@ -1,5 +1,18 @@
 {
-  "changes": [],
+  "changes": [
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-001525",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "RMI Ministry of Health",
+      "state": "MH",
+      "to_day": "2026-12-17"
+    }
+  ],
   "changes_columns": [
     "from_day",
     "to_day",
@@ -13,7 +26,7 @@
     "after"
   ],
   "counts": {
-    "change_rows": 0,
+    "change_rows": 1,
     "designations": {
       "hpsa-dh": {
         "Designated": {
@@ -97,14 +110,14 @@
       }
     },
     "sites": {
-      "Active": 6
+      "Active": 5
     },
     "sites_added_to_scope_in_window": 0,
     "sites_not_active": 0
   },
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. Where HRSA's file gives no state (XX) for a designation that an earlier copy gave a state under the same ID, the designation is placed in that last state; snapshot.json lists each one and the day of the copy its state comes from.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },
@@ -159,8 +172,8 @@
     "postal_code",
     "county"
   ],
-  "snapshot_day": "2026-11-16",
+  "snapshot_day": "2026-12-17",
   "state": "MH",
-  "window_end": "2026-11-16",
-  "window_start": "2025-11-16"
+  "window_end": "2026-12-17",
+  "window_start": "2025-12-17"
 }

@@ -1,5 +1,66 @@
 {
-  "changes": [],
+  "changes": [
+    {
+      "after": "169 San Isidro Dr",
+      "before": "169 San Isidro St",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6662019378",
+      "kind": "field changed",
+      "name": "Guam Youth Correctional Facility",
+      "state": "GU",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Chalan Pago-Ordot",
+      "before": "Mangilao",
+      "field": "city",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6669164203",
+      "kind": "field changed",
+      "name": "Guam Department of Corrections",
+      "state": "GU",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "463.0",
+      "before": "462.0",
+      "field": "designation_population",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7667194827",
+      "kind": "field changed",
+      "name": "Guam Youth Correctional Facilities",
+      "state": "GU",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "432.0",
+      "before": "431.0",
+      "field": "designation_population",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "PC/1661293930",
+      "kind": "field changed",
+      "name": "Guam Youth Correctional Facility",
+      "state": "GU",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "756.0",
+      "before": "755.0",
+      "field": "designation_population",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "PC/1665060877",
+      "kind": "field changed",
+      "name": "Guam Department of Correction",
+      "state": "GU",
+      "to_day": "2026-12-17"
+    }
+  ],
   "changes_columns": [
     "from_day",
     "to_day",
@@ -13,7 +74,7 @@
     "after"
   ],
   "counts": {
-    "change_rows": 0,
+    "change_rows": 5,
     "designations": {
       "hpsa-dh": {
         "Designated": {
@@ -104,7 +165,7 @@
   },
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. Where HRSA's file gives no state (XX) for a designation that an earlier copy gave a state under the same ID, the designation is placed in that last state; snapshot.json lists each one and the day of the copy its state comes from.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },
@@ -175,8 +236,8 @@
     "postal_code",
     "county"
   ],
-  "snapshot_day": "2026-11-16",
+  "snapshot_day": "2026-12-17",
   "state": "GU",
-  "window_end": "2026-11-16",
-  "window_start": "2025-11-16"
+  "window_end": "2026-12-17",
+  "window_start": "2025-12-17"
 }
