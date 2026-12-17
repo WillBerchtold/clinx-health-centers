@@ -133,90 +133,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "140 Newcomb Ave",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6213505294",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Mount Vernon",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6213505294",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Rockcastle County, KY",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6213505294",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "40456-2728",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6213505294",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "KY",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6213505294",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6213505294",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "KY",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6213505294",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "Designated",
       "before": "",
       "field": "status",
@@ -649,90 +565,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "101 Town And Country Ln STE 100",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6219992166",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Hazard",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6219992166",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Perry County, KY",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6219992166",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "41701-9524",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6219992166",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "KY",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6219992166",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6219992166",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "KY",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6219992166",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "57 Summit Dr",
       "before": "57 Summitt Dr",
       "field": "address",
@@ -1069,90 +901,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "140 Newcomb Ave",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7216413795",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Mount Vernon",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7216413795",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Rockcastle County, KY",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7216413795",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "40456-2728",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7216413795",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "KY",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7216413795",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7216413795",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "KY",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7216413795",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "Designated",
       "before": "",
       "field": "status",
@@ -1417,90 +1165,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "101 Town And Country Ln STE 100",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7219992173",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Hazard",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7219992173",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Perry County, KY",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7219992173",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "41701-9524",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7219992173",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "KY",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7219992173",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7219992173",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "KY",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7219992173",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "57 Summit Dr",
       "before": "57 Summitt Dr",
       "field": "address",
@@ -1545,90 +1209,6 @@
       "key": "PC/1211371714",
       "kind": "added",
       "name": "MED CENTER HEALTH PRIMARY CARE RUSSELLVILLE",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "140 Newcomb Ave",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1211530732",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Mount Vernon",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1211530732",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Rockcastle County, KY",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1211530732",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "40456-2728",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1211530732",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "KY",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1211530732",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1211530732",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "KY",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1211530732",
-      "kind": "field changed",
-      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
       "state": "KY",
       "to_day": "2026-12-17"
     },
@@ -2017,90 +1597,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "101 Town And Country Ln, #100",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/12199921G9",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Hazard",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/12199921G9",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Perry County, KY",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/12199921G9",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "41701-9524",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/12199921G9",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "KY",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/12199921G9",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/12199921G9",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "KY",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/12199921G9",
-      "kind": "field changed",
-      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "475 N Highway 25 W, Suite 100",
       "before": "475 N Highway 25 W",
       "field": "address",
@@ -2263,7 +1759,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-021719",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Carroll County Middle School",
       "state": "KY",
       "to_day": "2026-12-17"
@@ -2287,7 +1783,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-021743",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Carroll County Alternative Learning Center",
       "state": "KY",
       "to_day": "2026-12-17"
@@ -2371,7 +1867,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-030528",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "PrimaryPlus Annex",
       "state": "KY",
       "to_day": "2026-12-17"
@@ -2599,7 +2095,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037019",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "HomePlace Clinic - Grayson",
       "state": "KY",
       "to_day": "2026-12-17"
@@ -2870,48 +2366,48 @@
     "after"
   ],
   "counts": {
-    "change_rows": 238,
+    "change_rows": 196,
     "designations": {
       "hpsa-dh": {
         "Designated": {
-          "designations": 267,
-          "file_rows": 442
+          "designations": 266,
+          "file_rows": 441
         },
         "Proposed For Withdrawal": {
           "designations": 6,
           "file_rows": 6
         },
         "Withdrawn": {
-          "designations": 198,
-          "file_rows": 248
+          "designations": 197,
+          "file_rows": 247
         }
       },
       "hpsa-mh": {
         "Designated": {
-          "designations": 231,
-          "file_rows": 336
+          "designations": 230,
+          "file_rows": 335
         },
         "Proposed For Withdrawal": {
           "designations": 7,
           "file_rows": 15
         },
         "Withdrawn": {
-          "designations": 191,
-          "file_rows": 356
+          "designations": 190,
+          "file_rows": 355
         }
       },
       "hpsa-pc": {
         "Designated": {
-          "designations": 266,
-          "file_rows": 397
+          "designations": 265,
+          "file_rows": 396
         },
         "Proposed For Withdrawal": {
           "designations": 9,
           "file_rows": 11
         },
         "Withdrawn": {
-          "designations": 313,
-          "file_rows": 626
+          "designations": 312,
+          "file_rows": 625
         }
       },
       "mua": {
@@ -2959,9 +2455,95 @@
     "sites_added_to_scope_in_window": 37,
     "sites_not_active": 0
   },
+  "no_state_given": [
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "DH",
+      "file": "hpsa",
+      "id": "6213505294",
+      "key": "DH/6213505294",
+      "last_state_given": "KY",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
+      "score": "17",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "DH",
+      "file": "hpsa",
+      "id": "6219992166",
+      "key": "DH/6219992166",
+      "last_state_given": "KY",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
+      "score": "19",
+      "status": "Withdrawn"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "MH",
+      "file": "hpsa",
+      "id": "7216413795",
+      "key": "MH/7216413795",
+      "last_state_given": "KY",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
+      "score": "17",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "MH",
+      "file": "hpsa",
+      "id": "7219992173",
+      "key": "MH/7219992173",
+      "last_state_given": "KY",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
+      "score": "19",
+      "status": "Withdrawn"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "PC",
+      "file": "hpsa",
+      "id": "1211530732",
+      "key": "PC/1211530732",
+      "last_state_given": "KY",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "ROCKCASTLE PEDIATRICS & ADOLESCENTS",
+      "score": "18",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "PC",
+      "file": "hpsa",
+      "id": "12199921G9",
+      "key": "PC/12199921G9",
+      "last_state_given": "KY",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "PRIMARY CARE CENTERS OF EASTERN KY - HAZARD",
+      "score": "10",
+      "status": "Withdrawn"
+    }
+  ],
+  "no_state_given_columns": [
+    "file",
+    "discipline",
+    "key",
+    "id",
+    "name",
+    "designation_type",
+    "status",
+    "score",
+    "last_state_given",
+    "last_state_given_in_copy_of"
+  ],
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. Where HRSA's file gives no state (XX) for a designation that an earlier copy gave a state under the same ID, the designation is placed in that last state; snapshot.json lists each one and the day of the copy its state comes from.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. A designation HRSA's file gives no state is counted under XX, as the file has it. 'no_state_given' lists those designations; 'last_state_given' is the state an earlier copy gave one under the same ID, and 'last_state_given_in_copy_of' the day of that copy. A state file lists the designations whose last state given is that state; they are not in its counts.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },

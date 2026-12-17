@@ -70,6 +70,17 @@ def day_one() -> tuple[list[dict[str, str]], list[dict[str, str]], list[dict[str
         site_row(**{"BPHC Assigned Number": "BPS-H80-000008", "Site Name": "Eighth Site"}),
         site_row(
             **{
+                "BPHC Assigned Number": "BPS-H80-000009",
+                "Site Name": "Ninth Site",
+                "Site Address": "",
+                "Site City": "",
+                "Site State Abbreviation": "XX",
+                "Site Postal Code": "",
+            }
+        ),
+        site_row(**{"BPHC Assigned Number": "BPS-H80-000010", "Site Name": "Tenth Site"}),
+        site_row(
+            **{
                 "BPHC Assigned Number": "BPS-H80-000007",
                 "Site Name": "Office",
                 "Health Center Type Description": "Administrative",
@@ -139,6 +150,17 @@ def day_two() -> tuple[list[dict[str, str]], list[dict[str, str]], list[dict[str
                 "BPHC Assigned Number": "BPS-H80-000008",
                 "Site Name": "Eighth Site",
                 "Site Address": "1 Invented Road, Suite 4",
+            }
+        ),
+        site_row(**{"BPHC Assigned Number": "BPS-H80-000009", "Site Name": "Ninth Site"}),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000010",
+                "Site Name": "Tenth Site",
+                "Site Address": "",
+                "Site City": "",
+                "Site State Abbreviation": "XX",
+                "Site Postal Code": "",
             }
         ),
     ]
@@ -292,7 +314,7 @@ def test_a_snapshot_is_the_same_bytes_every_time_and_has_no_secrets(tmp_path: Pa
         assert secret not in joined
     info = json.loads(first["snapshot.json"])
     assert info["day"] == DAY1
-    assert info["rows_out"] == {"hpsa.csv": 9, "mua.csv": 2, "sites.csv": 7}
+    assert info["rows_out"] == {"hpsa.csv": 9, "mua.csv": 2, "sites.csv": 9}
     assert {s["file"] for s in info["sources"]} == {
         *fields.HPSA_SOURCES.values(),
         fields.MUA_SOURCE,
@@ -352,6 +374,8 @@ def test_the_first_snapshot_writes_no_changes_and_the_second_writes_every_kind(
         ("sites", "BPS-H80-000002", "site status changed"): ("site_status", "Active", "Inactive"),
         ("sites", "BPS-H80-000003", "address changed"): None,
         ("sites", "BPS-H80-000008", "address written differently"): None,
+        ("sites", "BPS-H80-000009", "address added"): None,
+        ("sites", "BPS-H80-000010", "address no longer given"): None,
         ("sites", "BPS-H80-000004", "site no longer listed"): ("site_status", "Active", ""),
         ("sites", "BPS-H80-000005", "field changed"): ("hours_per_week", "40.00", "32.00"),
         ("sites", "BPS-H80-000006", "site added"): ("site_status", "", "Active"),
@@ -605,6 +629,7 @@ def test_an_address_written_differently_is_told_from_one_that_changed() -> None:
         ("100 N 3rd St FL 2", "100 N 3rd St"),
         ("2065 NE Tucson Way, Apt 120", "2065 NE Tucson Way, Apartment 120"),
         ("2365 Springs Road Northeast", "2365 Springs Rd NE"),
+        ("1500 N Mt Olive St", "1500 N Mount Olive St"),
     ]
     for before, after in written:
         assert vocabulary.same_building(site(before), site(after, postal="95825-2232")), before
@@ -630,7 +655,7 @@ def _lost_state(ident: str, area: str) -> dict[str, str]:
     )
 
 
-def test_a_designation_that_lost_its_state_stays_in_its_last_state(tmp_path: Path) -> None:
+def test_a_designation_with_no_state_is_counted_as_hrsa_files_it(tmp_path: Path) -> None:
     pc1 = [
         comp("1000000001", "99001"),
         comp(
@@ -656,31 +681,42 @@ def test_a_designation_that_lost_its_state_stays_in_its_last_state(tmp_path: Pat
     write_day(tmp_path, DAY2, pc=pc2, mua=mua, sites=sites)
     assert run(tmp_path, "snapshot") == 0
     snap = snapshot.load(tmp_path / "snapshots" / "areas" / "latest")
-    # The snapshot keeps HRSA's XX; snapshot.json says where the designation is placed.
+    # The snapshot keeps HRSA's XX; snapshot.json keeps the state the earlier copy gave it.
     assert {r["key"]: r["primary_state"] for r in snap.hpsa}["PC/1000000001"] == "XX"
-    assert snapshot.carried_states(snap) == {
-        "PC/1000000001": {"state": "ZZ", "last_published": DAY1}
-    }
-    # A designation never published with a state stays under XX.
+    assert snapshot.last_states(snap) == {"PC/1000000001": {"state": "ZZ", "last_published": DAY1}}
     assert run(tmp_path, "build") == 0
     data = tmp_path / "data" / "areas"
     zz = json.loads((data / "states" / "ZZ.json").read_text())
     xx = json.loads((data / "states" / "XX.json").read_text())
     pc = "hpsa-pc"
-    assert zz["counts"]["designations"][pc]["Designated"]["designations"] == 1
-    assert xx["counts"]["designations"][pc]["Designated"]["designations"] == 1
-    assert zz["counts"]["designations_with_components_in_other_states"] == 0
-    # Its changes are filed under the state it is placed in, and say what HRSA published.
-    moved = [r for r in zz["changes"] if r["key"] == "PC/1000000001"]
+    # Both are counted under XX, as HRSA's file has them, and neither in ZZ.
+    assert zz["counts"]["designations"][pc]["Designated"]["designations"] == 0
+    assert xx["counts"]["designations"][pc]["Designated"]["designations"] == 2
+    index = json.loads((data / "index.json").read_text())
+    assert index["national_counts"]["designations"][pc]["Designated"]["designations"] == 3
+    # Neither is withdrawn or no longer listed; the change says what HRSA published, under XX.
+    assert not [r for r in zz["changes"] if r["key"] == "PC/1000000001"]
+    moved = [r for r in xx["changes"] if r["key"] == "PC/1000000001"]
     assert ("primary_state", "ZZ", "XX") in {(r["field"], r["before"], r["after"]) for r in moved}
-    assert [r["key"] for r in xx["changes"]] == ["PC/1000000003"]
+    assert {r["kind"] for r in moved} == {"field changed"}
+    # The last state given is a column of its own: ZZ's file lists the one it last held, and
+    # XX's file lists both, the one never given a state with an empty last state.
+    assert zz["no_state_given_columns"] == list(build.NO_STATE_COLUMNS)
+    assert [
+        (r["key"], r["last_state_given"], r["last_state_given_in_copy_of"])
+        for r in zz["no_state_given"]
+    ] == [("PC/1000000001", "ZZ", DAY1)]
+    assert {r["key"]: r["last_state_given"] for r in xx["no_state_given"]} == {
+        "PC/1000000001": "ZZ",
+        "PC/1000000003": "",
+    }
     assert run(tmp_path, "check") == 0
-    # A month later it is still without a state: the state and its day are carried on.
+    # A month later it is still without a state: the last state given and its day stay.
     day3 = "2026-01-03"
     write_day(tmp_path, day3, pc=pc2, mua=mua, sites=sites)
     assert run(tmp_path, "snapshot") == 0
     later = snapshot.load(tmp_path / "snapshots" / "areas" / "latest")
-    assert snapshot.carried_states(later)["PC/1000000001"] == {
+    assert snapshot.last_states(later)["PC/1000000001"] == {
         "state": "ZZ",
         "last_published": DAY1,
     }
@@ -699,7 +735,7 @@ def test_a_state_comes_back_when_hrsa_gives_it_again(tmp_path: Path) -> None:
     write_day(tmp_path, "2026-01-03", pc=[comp("1000000001", "99001")], mua=mua, sites=sites)
     assert run(tmp_path, "snapshot") == 0
     snap = snapshot.load(tmp_path / "snapshots" / "areas" / "latest")
-    assert snapshot.carried_states(snap) == {}
+    assert snapshot.last_states(snap) == {}
 
 
 # ---- the day-one tables ---------------------------------------------------------------------
@@ -842,15 +878,19 @@ def test_one_file_per_state_holds_everything_for_that_state(tmp_path: Path) -> N
     zz = json.loads((data / "states" / "ZZ.json").read_text())
     assert zz["state"] == "ZZ"
     assert zz["counts"]["designations"]["hpsa-pc"]["Withdrawn"]["designations"] == 1
-    assert {r["kind"] for r in zz["changes"]} == set(changes.KINDS)
-    assert len(zz["changes"]) == len(read_csv(data / "changes.csv"))
+    # A site whose address HRSA no longer gives has no state in its file (XX), and its change is
+    # filed there, as the file has it.
+    xx = json.loads((data / "states" / "XX.json").read_text())
+    assert {r["kind"] for r in xx["changes"]} == {"address no longer given"}
+    assert {r["kind"] for r in zz["changes"]} == set(changes.KINDS) - {"address no longer given"}
+    assert len(zz["changes"]) + len(xx["changes"]) == len(read_csv(data / "changes.csv"))
     assert zz["recent_columns"] == list(build.RECENT_COLUMNS)
     index = json.loads((data / "index.json").read_text())
     assert index["snapshot_day"] == DAY2
-    assert index["states"] == ["ZZ"]
+    assert index["states"] == ["XX", "ZZ"]
     assert index["file_bytes"]["changes.csv"] == (data / "changes.csv").stat().st_size
     assert index["file_bytes"]["states/ZZ.json"] == (data / "states" / "ZZ.json").stat().st_size
-    assert index["change_rows_so_far"] == len(zz["changes"])
+    assert index["change_rows_so_far"] == len(zz["changes"]) + len(xx["changes"])
 
 
 def test_the_tables_do_not_depend_on_the_clock(tmp_path: Path) -> None:

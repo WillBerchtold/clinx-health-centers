@@ -73,90 +73,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "Governor St & 3rd Ave",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6276388349",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Oklee",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6276388349",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Red Lake County, MN",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6276388349",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "56742-4247",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6276388349",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MN",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6276388349",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6276388349",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MN",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6276388349",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "23990 MN 1",
       "before": "MN-1",
       "field": "address",
@@ -357,90 +273,6 @@
       "key": "MH/7272318963",
       "kind": "field changed",
       "name": "LAKEWOOD CLINIC EAGLE BEND",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Governor St & 3rd Ave",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7272404594",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Oklee",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7272404594",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Red Lake County, MN",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7272404594",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "56742-4247",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7272404594",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MN",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7272404594",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7272404594",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MN",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7272404594",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
       "state": "MN",
       "to_day": "2026-12-17"
     },
@@ -661,90 +493,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "Governor St & 3rd Ave",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1277789855",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Oklee",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1277789855",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Red Lake County, MN",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1277789855",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "56742-4247",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1277789855",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MN",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1277789855",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1277789855",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MN",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1277789855",
-      "kind": "field changed",
-      "name": "ESSENTIA HEALTH OKLEE CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "232 MN Highway 78 N",
       "before": "PO BOX 129",
       "field": "address",
@@ -753,90 +501,6 @@
       "key": "PC/127999270K",
       "kind": "field changed",
       "name": "TRI COUNTY HEALTH CARE OTTERTAIL CLINIC",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "6th St & Pacific Ave",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/12799927G4",
-      "kind": "field changed",
-      "name": "Northwest Minnesota Health Clinic-Stephen",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Stephen",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/12799927G4",
-      "kind": "field changed",
-      "name": "Northwest Minnesota Health Clinic-Stephen",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Marshall County, MN",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/12799927G4",
-      "kind": "field changed",
-      "name": "Northwest Minnesota Health Clinic-Stephen",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "56757-4519",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/12799927G4",
-      "kind": "field changed",
-      "name": "Northwest Minnesota Health Clinic-Stephen",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MN",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/12799927G4",
-      "kind": "field changed",
-      "name": "Northwest Minnesota Health Clinic-Stephen",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/12799927G4",
-      "kind": "field changed",
-      "name": "Northwest Minnesota Health Clinic-Stephen",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MN",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/12799927G4",
-      "kind": "field changed",
-      "name": "Northwest Minnesota Health Clinic-Stephen",
       "state": "MN",
       "to_day": "2026-12-17"
     },
@@ -895,7 +559,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-009459",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Hennepin County Public Health Clinic",
       "state": "MN",
       "to_day": "2026-12-17"
@@ -998,12 +662,12 @@
     "after"
   ],
   "counts": {
-    "change_rows": 82,
+    "change_rows": 54,
     "designations": {
       "hpsa-dh": {
         "Designated": {
-          "designations": 193,
-          "file_rows": 516
+          "designations": 192,
+          "file_rows": 515
         },
         "Proposed For Withdrawal": {
           "designations": 37,
@@ -1016,8 +680,8 @@
       },
       "hpsa-mh": {
         "Designated": {
-          "designations": 144,
-          "file_rows": 414
+          "designations": 143,
+          "file_rows": 413
         },
         "Proposed For Withdrawal": {
           "designations": 9,
@@ -1030,16 +694,16 @@
       },
       "hpsa-pc": {
         "Designated": {
-          "designations": 199,
-          "file_rows": 1084
+          "designations": 198,
+          "file_rows": 1083
         },
         "Proposed For Withdrawal": {
           "designations": 40,
           "file_rows": 695
         },
         "Withdrawn": {
-          "designations": 155,
-          "file_rows": 1867
+          "designations": 154,
+          "file_rows": 1866
         }
       },
       "mua": {
@@ -1072,7 +736,7 @@
       },
       "hpsa-pc": {
         "designated": 33,
-        "updated": 86,
+        "updated": 85,
         "withdrawn": 16
       },
       "mua": {
@@ -1087,9 +751,71 @@
     "sites_added_to_scope_in_window": 7,
     "sites_not_active": 0
   },
+  "no_state_given": [
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "DH",
+      "file": "hpsa",
+      "id": "6276388349",
+      "key": "DH/6276388349",
+      "last_state_given": "MN",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "ESSENTIA HEALTH OKLEE CLINIC",
+      "score": "15",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "MH",
+      "file": "hpsa",
+      "id": "7272404594",
+      "key": "MH/7272404594",
+      "last_state_given": "MN",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "ESSENTIA HEALTH OKLEE CLINIC",
+      "score": "18",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "PC",
+      "file": "hpsa",
+      "id": "1277789855",
+      "key": "PC/1277789855",
+      "last_state_given": "MN",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "ESSENTIA HEALTH OKLEE CLINIC",
+      "score": "15",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "PC",
+      "file": "hpsa",
+      "id": "12799927G4",
+      "key": "PC/12799927G4",
+      "last_state_given": "MN",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "Northwest Minnesota Health Clinic-Stephen",
+      "score": "10",
+      "status": "Withdrawn"
+    }
+  ],
+  "no_state_given_columns": [
+    "file",
+    "discipline",
+    "key",
+    "id",
+    "name",
+    "designation_type",
+    "status",
+    "score",
+    "last_state_given",
+    "last_state_given_in_copy_of"
+  ],
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. Where HRSA's file gives no state (XX) for a designation that an earlier copy gave a state under the same ID, the designation is placed in that last state; snapshot.json lists each one and the day of the copy its state comes from.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. A designation HRSA's file gives no state is counted under XX, as the file has it. 'no_state_given' lists those designations; 'last_state_given' is the state an earlier copy gave one under the same ID, and 'last_state_given_in_copy_of' the day of that copy. A state file lists the designations whose last state given is that state; they are not in its counts.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },
@@ -2895,22 +2621,6 @@
       "key": "PC/12799927G2",
       "name": "Pine City Area Clinic",
       "score": "8",
-      "state": "MN",
-      "states": "MN",
-      "status": "Withdrawn"
-    },
-    {
-      "counties": "",
-      "designation_type": "Rural Health Clinic",
-      "discipline": "PC",
-      "event": "updated",
-      "event_date_as_published": "08/22/2026",
-      "event_date_iso": "2026-08-22",
-      "file": "hpsa",
-      "id": "12799927G4",
-      "key": "PC/12799927G4",
-      "name": "Northwest Minnesota Health Clinic-Stephen",
-      "score": "10",
       "state": "MN",
       "states": "MN",
       "status": "Withdrawn"

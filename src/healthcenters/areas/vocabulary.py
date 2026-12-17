@@ -55,7 +55,8 @@ RENAMED: dict[str, dict[str, frozenset[str]]] = {
 
 # Site roles HRSA's site file no longer carries at all. A site of such a role that is missing
 # from a file holding no site of that role left the file, not the program; the comparison says so
-# with a kind of its own. In December 2026 HRSA stopped listing administrative-only sites.
+# with a kind of its own. HRSA's file of 17 December 2026 no longer lists administrative-only
+# sites; its file of 16 November 2026 did.
 RETIRED_SITE_ROLES = frozenset({"Administrative"})
 
 # A county value that says only that no county was given.
@@ -95,6 +96,7 @@ _WORDS = {
     "EAST": "E",
     "WEST": "W",
     "SAINT": "ST",
+    "MOUNT": "MT",
     "FIRST": "1ST",
     "SECOND": "2ND",
     "THIRD": "3RD",

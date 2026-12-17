@@ -1,102 +1,6 @@
 {
   "changes": [
     {
-      "after": "",
-      "before": "33 1/2 Pembroke Rd",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6094222727",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Danbury",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6094222727",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Fairfield County, CT",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6094222727",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "07/01/2002",
-      "before": "05/21/2021",
-      "field": "designation_date_as_published",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6094222727",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "06811-2954",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6094222727",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "CT",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6094222727",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6094222727",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "CT",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6094222727",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "Lower Connecticut River Valley Planning Region, CT",
       "before": "Middlesex County, CT",
       "field": "counties",
@@ -129,90 +33,6 @@
       "key": "DH/6099990951",
       "kind": "field changed",
       "name": "United Community Services Inc.",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "2 Matts Path",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6099990954",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Mashantucket",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6099990954",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Southeastern Connecticut Planning Region, CT",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6099990954",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "06338-3804",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6099990954",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "CT",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6099990954",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6099990954",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "CT",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6099990954",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
       "state": "CT",
       "to_day": "2026-12-17"
     },
@@ -321,102 +141,6 @@
       "key": "MH/7094373238",
       "kind": "field changed",
       "name": "CF-Garner",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "33 1/2 Pembroke Rd",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7095846720",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Danbury",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7095846720",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Fairfield County, CT",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7095846720",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "02/27/2007",
-      "before": "05/21/2021",
-      "field": "designation_date_as_published",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7095846720",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "06811-2954",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7095846720",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "CT",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7095846720",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7095846720",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "CT",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7095846720",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
       "state": "CT",
       "to_day": "2026-12-17"
     },
@@ -673,90 +397,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "2 Matts Path",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/709999093E",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Mashantucket",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/709999093E",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Southeastern Connecticut Planning Region, CT",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/709999093E",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "06338-3804",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/709999093E",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "CT",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/709999093E",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/709999093E",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "CT",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/709999093E",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "Capitol Planning Region, CT",
       "before": "Hartford County, CT",
       "field": "counties",
@@ -769,181 +409,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "33 Pembroke Rd",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1095176890",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Danbury",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1095176890",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Western Connecticut Planning Region, CT",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1095176890",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "06811-2932",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1095176890",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "CT",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1095176890",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1095176890",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "CT",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1095176890",
-      "kind": "field changed",
-      "name": "FCI-Danbury",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "2 Matts Path",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1099990967",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Mashantucket",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1099990967",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Southeastern Connecticut Planning Region, CT",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1099990967",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "06338-3804",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1099990967",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "CT",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1099990967",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1099990967",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "CT",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1099990967",
-      "kind": "field changed",
-      "name": "Mashantucket Health Clinic",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "150 Lincoln St, Stratford, CT 06614-4093",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-000688",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "David Wooster Middle School - SBHC",
       "state": "CT",
       "to_day": "2026-12-17"
@@ -1015,7 +487,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-009428",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "COMMUNITY HEALTH CENTER OF GROTON",
       "state": "CT",
       "to_day": "2026-12-17"
@@ -1063,7 +535,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-019693",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Smith Elementary School SBHC",
       "state": "CT",
       "to_day": "2026-12-17"
@@ -1087,7 +559,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-021169",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Lincoln Elementary School SBHC",
       "state": "CT",
       "to_day": "2026-12-17"
@@ -1111,7 +583,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-021408",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Ellsworth Avenue Elementary School",
       "state": "CT",
       "to_day": "2026-12-17"
@@ -1135,7 +607,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-022208",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Wheeler Family Health and Wellness Center - 49",
       "state": "CT",
       "to_day": "2026-12-17"
@@ -1159,7 +631,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-027473",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Prudence Crandall School SBHC",
       "state": "CT",
       "to_day": "2026-12-17"
@@ -1183,7 +655,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-030328",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "East Haddam Elementary School SBHC",
       "state": "CT",
       "to_day": "2026-12-17"
@@ -1279,7 +751,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-LAL-035470",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Sunset Ridge Middle School Based Health Center",
       "state": "CT",
       "to_day": "2026-12-17"
@@ -1310,12 +782,12 @@
     "after"
   ],
   "counts": {
-    "change_rows": 108,
+    "change_rows": 64,
     "designations": {
       "hpsa-dh": {
         "Designated": {
-          "designations": 38,
-          "file_rows": 100
+          "designations": 36,
+          "file_rows": 98
         },
         "Proposed For Withdrawal": {
           "designations": 22,
@@ -1328,8 +800,8 @@
       },
       "hpsa-mh": {
         "Designated": {
-          "designations": 38,
-          "file_rows": 202
+          "designations": 36,
+          "file_rows": 200
         },
         "Proposed For Withdrawal": {
           "designations": 17,
@@ -1342,8 +814,8 @@
       },
       "hpsa-pc": {
         "Designated": {
-          "designations": 41,
-          "file_rows": 111
+          "designations": 39,
+          "file_rows": 109
         },
         "Proposed For Withdrawal": {
           "designations": 27,
@@ -1399,9 +871,95 @@
     "sites_added_to_scope_in_window": 8,
     "sites_not_active": 0
   },
+  "no_state_given": [
+    {
+      "designation_type": "Correctional Facility",
+      "discipline": "DH",
+      "file": "hpsa",
+      "id": "6094222727",
+      "key": "DH/6094222727",
+      "last_state_given": "CT",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "FCI-Danbury",
+      "score": "12",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
+      "discipline": "DH",
+      "file": "hpsa",
+      "id": "6099990954",
+      "key": "DH/6099990954",
+      "last_state_given": "CT",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "Mashantucket Health Clinic",
+      "score": "18",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Correctional Facility",
+      "discipline": "MH",
+      "file": "hpsa",
+      "id": "7095846720",
+      "key": "MH/7095846720",
+      "last_state_given": "CT",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "FCI-Danbury",
+      "score": "12",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
+      "discipline": "MH",
+      "file": "hpsa",
+      "id": "709999093E",
+      "key": "MH/709999093E",
+      "last_state_given": "CT",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "Mashantucket Health Clinic",
+      "score": "17",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Correctional Facility",
+      "discipline": "PC",
+      "file": "hpsa",
+      "id": "1095176890",
+      "key": "PC/1095176890",
+      "last_state_given": "CT",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "FCI-Danbury",
+      "score": "12",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
+      "discipline": "PC",
+      "file": "hpsa",
+      "id": "1099990967",
+      "key": "PC/1099990967",
+      "last_state_given": "CT",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "Mashantucket Health Clinic",
+      "score": "17",
+      "status": "Designated"
+    }
+  ],
+  "no_state_given_columns": [
+    "file",
+    "discipline",
+    "key",
+    "id",
+    "name",
+    "designation_type",
+    "status",
+    "score",
+    "last_state_given",
+    "last_state_given_in_copy_of"
+  ],
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. Where HRSA's file gives no state (XX) for a designation that an earlier copy gave a state under the same ID, the designation is placed in that last state; snapshot.json lists each one and the day of the copy its state comes from.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. A designation HRSA's file gives no state is counted under XX, as the file has it. 'no_state_given' lists those designations; 'last_state_given' is the state an earlier copy gave one under the same ID, and 'last_state_given_in_copy_of' the day of that copy. A state file lists the designations whose last state given is that state; they are not in its counts.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },

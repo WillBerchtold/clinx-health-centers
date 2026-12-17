@@ -17,7 +17,7 @@
   ],
   "notes": {
     "designated": "'designated' is the designation date HRSA publishes.",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. Where HRSA's file gives no state (XX) for a designation that an earlier copy gave a state under the same ID, the designation is placed in that last state; snapshot.json lists each one and the day of the copy its state comes from.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. A designation HRSA's file gives no state is counted under XX, as the file has it. 'no_state_given' lists those designations; 'last_state_given' is the state an earlier copy gave one under the same ID, and 'last_state_given_in_copy_of' the day of that copy. A state file lists the designations whose last state given is that state; they are not in its counts.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock.",
     "withdrawn": "'withdrawn' is the withdrawn date HRSA publishes."
@@ -867,8 +867,8 @@
       "key": "DH/6403966128",
       "name": "Claremore Indian Hospital",
       "score": "17",
-      "state": "OK",
-      "states": "OK",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -883,8 +883,8 @@
       "key": "DH/6403966128",
       "name": "Claremore Indian Hospital",
       "score": "17",
-      "state": "OK",
-      "states": "OK",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -963,8 +963,8 @@
       "key": "DH/6514697374",
       "name": "Mid-Atlantic Service Unit",
       "score": "15",
-      "state": "VA",
-      "states": "VA",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -979,8 +979,8 @@
       "key": "DH/6514697374",
       "name": "Mid-Atlantic Service Unit",
       "score": "15",
-      "state": "VA",
-      "states": "VA",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -1411,8 +1411,8 @@
       "key": "MH/7408602681",
       "name": "Claremore Indian Hospital",
       "score": "17",
-      "state": "OK",
-      "states": "OK",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -1427,8 +1427,8 @@
       "key": "MH/7408602681",
       "name": "Claremore Indian Hospital",
       "score": "17",
-      "state": "OK",
-      "states": "OK",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -1507,8 +1507,8 @@
       "key": "MH/7517171051",
       "name": "Mid-Atlantic Service Unit",
       "score": "16",
-      "state": "VA",
-      "states": "VA",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -1523,8 +1523,8 @@
       "key": "MH/7517171051",
       "name": "Mid-Atlantic Service Unit",
       "score": "16",
-      "state": "VA",
-      "states": "VA",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -1955,8 +1955,8 @@
       "key": "PC/1401903301",
       "name": "Claremore Indian Hospital",
       "score": "17",
-      "state": "OK",
-      "states": "OK",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -1971,8 +1971,8 @@
       "key": "PC/1401903301",
       "name": "Claremore Indian Hospital",
       "score": "17",
-      "state": "OK",
-      "states": "OK",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -2051,8 +2051,8 @@
       "key": "PC/1518421059",
       "name": "Mid-Atlantic Service Unit",
       "score": "16",
-      "state": "VA",
-      "states": "VA",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -2067,8 +2067,8 @@
       "key": "PC/1518421059",
       "name": "Mid-Atlantic Service Unit",
       "score": "16",
-      "state": "VA",
-      "states": "VA",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -29171,8 +29171,8 @@
       "key": "PC/10499904G4",
       "name": "Morenci Healthcare Center",
       "score": "0",
-      "state": "AZ",
-      "states": "AZ",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -29267,8 +29267,8 @@
       "key": "PC/10499904J9",
       "name": "Cocopah Tribe",
       "score": "16",
-      "state": "AZ",
-      "states": "AZ",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -31299,8 +31299,8 @@
       "key": "PC/10699906ZJ",
       "name": "Central Valley Family Health - Mobile",
       "score": "0",
-      "state": "CA",
-      "states": "CA",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -32099,8 +32099,8 @@
       "key": "PC/113999134K",
       "name": "Morgantown Family Practice",
       "score": "0",
-      "state": "GA",
-      "states": "GA",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -35603,8 +35603,8 @@
       "key": "PC/12799927G4",
       "name": "Northwest Minnesota Health Clinic-Stephen",
       "score": "10",
-      "state": "MN",
-      "states": "MN",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -40963,8 +40963,8 @@
       "key": "PC/14899948PY",
       "name": "East Texas Pediatrics",
       "score": "10",
-      "state": "TX",
-      "states": "TX",
+      "state": "XX",
+      "states": "XX",
       "status": "Withdrawn"
     },
     {
@@ -81811,8 +81811,8 @@
       "key": "PC/1081429973",
       "name": "CF-Fremont Correctional Facility",
       "score": "12",
-      "state": "CO",
-      "states": "CO",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -83267,8 +83267,8 @@
       "key": "DH/6124812658",
       "name": "CF-Sumter Correctional Institution/Work Camp",
       "score": "6",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -88499,8 +88499,8 @@
       "key": "DH/6125922751",
       "name": "CF - Gulf Correctional Institution/Annex",
       "score": "3",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90163,8 +90163,8 @@
       "key": "DH/6121225291",
       "name": "CF-Okaloosa Correctional Institution/Work Camp",
       "score": "6",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90179,8 +90179,8 @@
       "key": "DH/6123221899",
       "name": "CF-Taylor Correctional Institution/Annex",
       "score": "3",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90195,8 +90195,8 @@
       "key": "DH/6124806400",
       "name": "CF-Polk Correctional Institution/Work Camp",
       "score": "3",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90243,8 +90243,8 @@
       "key": "DH/6125975564",
       "name": "CF-Marion Correctional Institution/Work Camp",
       "score": "3",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90275,8 +90275,8 @@
       "key": "DH/6127498335",
       "name": "CF-Union Correctional Institution/Work Camp",
       "score": "3",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90291,8 +90291,8 @@
       "key": "DH/6128088996",
       "name": "CF - Avon Park Correctional Institution/Work Camp",
       "score": "6",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90323,8 +90323,8 @@
       "key": "DH/6129691030",
       "name": "CF-Lowell Correctional Institution/Annex/Work Camp",
       "score": "3",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90691,8 +90691,8 @@
       "key": "MH/7121762609",
       "name": "CF - Avon Park Correctional Institution/Work Camp",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90707,8 +90707,8 @@
       "key": "MH/7122273865",
       "name": "CF-Lowell Correctional Institution/Annex/Work Camp",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90755,8 +90755,8 @@
       "key": "MH/7123001588",
       "name": "CF-Taylor Correctional Institution/Annex",
       "score": "24",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90771,8 +90771,8 @@
       "key": "MH/7123194383",
       "name": "CF-Polk Correctional Institution/Work Camp",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90787,8 +90787,8 @@
       "key": "MH/7123942678",
       "name": "CF-Reception and Medical Center - Main/West/Work Camp",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90803,8 +90803,8 @@
       "key": "MH/7123996923",
       "name": "CF-Liberty Correctional Institution/Work Camp",
       "score": "21",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90819,8 +90819,8 @@
       "key": "MH/7124673869",
       "name": "CF-Union Correctional Institution/Work Camp",
       "score": "6",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90835,8 +90835,8 @@
       "key": "MH/7125426515",
       "name": "CF-Marion Correctional Institution/Work Camp",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90851,8 +90851,8 @@
       "key": "MH/7128102841",
       "name": "CF-Sumter Correctional Institution/Work Camp",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90867,8 +90867,8 @@
       "key": "MH/7128161779",
       "name": "CF-South Florida Reception Center/South Unit Annex",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90883,8 +90883,8 @@
       "key": "MH/7128827201",
       "name": "CF-Okaloosa Correctional Institution/Work Camp",
       "score": "21",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -90899,8 +90899,8 @@
       "key": "MH/7129029639",
       "name": "CF-Wakulla Correctional Institution/Annex",
       "score": "21",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -91107,8 +91107,8 @@
       "key": "PC/1121051390",
       "name": "CF-Sumter Correctional Institution/Work Camp",
       "score": "6",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -91139,8 +91139,8 @@
       "key": "PC/1123803122",
       "name": "CF-Liberty Correctional Institution/Work Camp",
       "score": "15",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -91155,8 +91155,8 @@
       "key": "PC/1123810246",
       "name": "CF-Wakulla Correctional Institution/Annex",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -91235,8 +91235,8 @@
       "key": "PC/1125307045",
       "name": "CF-Polk Correctional Institution/Work Camp",
       "score": "3",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -91251,8 +91251,8 @@
       "key": "PC/1125332486",
       "name": "CF-Lowell Correctional Institution/Annex/Work Camp",
       "score": "6",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -91267,8 +91267,8 @@
       "key": "PC/1127398306",
       "name": "CF-Okaloosa Correctional Institution/Work Camp",
       "score": "3",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -91283,8 +91283,8 @@
       "key": "PC/1127724596",
       "name": "CF-Marion Correctional Institution/Work Camp",
       "score": "6",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -91299,8 +91299,8 @@
       "key": "PC/1128181836",
       "name": "CF-Union Correctional Institution/Work Camp",
       "score": "6",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -91539,8 +91539,8 @@
       "key": "DH/6121515896",
       "name": "CF-Tomoka Correctional Institution/Work Camp",
       "score": "6",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -91571,8 +91571,8 @@
       "key": "DH/6122218303",
       "name": "CF-Cross City Correctional Institution/East Unit",
       "score": "15",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -91635,8 +91635,8 @@
       "key": "DH/6124712065",
       "name": "CF-Hamilton Correctional Institution/Annex",
       "score": "6",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -91651,8 +91651,8 @@
       "key": "DH/6124898242",
       "name": "CF-Jackson Correctional Institution/Work Camp",
       "score": "3",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -91699,8 +91699,8 @@
       "key": "DH/6128236912",
       "name": "CF-Franklin Correctional Institution/Work Camp",
       "score": "3",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -91715,8 +91715,8 @@
       "key": "DH/6129552143",
       "name": "CF- Northwest Florida Reception Center/Annex",
       "score": "3",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -92019,8 +92019,8 @@
       "key": "MH/7122649710",
       "name": "CF-Franklin Correctional Institution/Work Camp",
       "score": "21",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -92115,8 +92115,8 @@
       "key": "MH/7127071588",
       "name": "CF-Cross City Correctional Institution/East Unit",
       "score": "21",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -92131,8 +92131,8 @@
       "key": "MH/7127360951",
       "name": "CF-Gulf Correctional Institution/Annex/Work Camp",
       "score": "21",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -92147,8 +92147,8 @@
       "key": "MH/7127630473",
       "name": "CF-Hamilton Correctional Institution/Annex",
       "score": "21",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -92179,8 +92179,8 @@
       "key": "MH/7128328967",
       "name": "CF-Jackson Correctional Institution/Work Camp",
       "score": "21",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -92211,8 +92211,8 @@
       "key": "MH/7129110303",
       "name": "CF-Northwest Florida Reception Center/Annex",
       "score": "21",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -92227,8 +92227,8 @@
       "key": "MH/7129622740",
       "name": "CF-Tomoka Correctional Institution/Work Camp",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -92531,8 +92531,8 @@
       "key": "PC/1121227868",
       "name": "CF-Franklin Correctional Institution/Work Camp",
       "score": "6",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -92563,8 +92563,8 @@
       "key": "PC/1122662237",
       "name": "CF-Hamilton Correctional Institution/Annex",
       "score": "18",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -92611,8 +92611,8 @@
       "key": "PC/1123226074",
       "name": "CF-Jackson Correctional Institution/Work Camp",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -92675,8 +92675,8 @@
       "key": "PC/1126799536",
       "name": "CF-Northwest Florida Reception Center/Annex",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -92691,8 +92691,8 @@
       "key": "PC/1129003724",
       "name": "CF-Cross City Correctional Institution/East Unit",
       "score": "15",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -92723,8 +92723,8 @@
       "key": "PC/1129409381",
       "name": "CF-Tomoka Correctional Institution/Work Camp",
       "score": "6",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -93091,8 +93091,8 @@
       "key": "DH/6124974309",
       "name": "CF-Century Correctional Institution/Work Camp",
       "score": "3",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -93123,8 +93123,8 @@
       "key": "DH/6128319797",
       "name": "CF-Walton Correctional Institution/Work Camp",
       "score": "3",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -94755,8 +94755,8 @@
       "key": "MH/7122959861",
       "name": "CF-Century Correctional Institution/Work Camp",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -94787,8 +94787,8 @@
       "key": "MH/7124430678",
       "name": "CF-Walton Correctional Institution/Work Camp",
       "score": "21",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -96275,8 +96275,8 @@
       "key": "PC/1121275699",
       "name": "CF-Walton Correctional Institution/Work Camp",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -96291,8 +96291,8 @@
       "key": "PC/1121831639",
       "name": "CF-Century Correctional Institution/Work Camp",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -102435,8 +102435,8 @@
       "key": "DH/6127425668",
       "name": "CF-Desoto Correctional Institution Annex/Work Camp",
       "score": "6",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -105299,8 +105299,8 @@
       "key": "DH/6729997288",
       "name": "Sanos Corp",
       "score": "23",
-      "state": "PR",
-      "states": "PR",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -106163,8 +106163,8 @@
       "key": "MH/772999724A",
       "name": "Sanos Corp",
       "score": "18",
-      "state": "PR",
-      "states": "PR",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -107027,8 +107027,8 @@
       "key": "PC/17299972A4",
       "name": "Sanos Corp",
       "score": "13",
-      "state": "PR",
-      "states": "PR",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -107283,8 +107283,8 @@
       "key": "MH/7121830723",
       "name": "CF-Desoto Correctional Institution Annex/Work Camp",
       "score": "18",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -107315,8 +107315,8 @@
       "key": "MH/7126880479",
       "name": "CF-Lancaster Correctional Institution/Work Camp",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -111779,8 +111779,8 @@
       "key": "PC/1126918035",
       "name": "CF-DeSoto Correctional Institution Annex/Work Camp",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -112803,8 +112803,8 @@
       "key": "PC/1127855430",
       "name": "CF-Lancaster Correctional Institution &amp; Work Camp",
       "score": "18",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -113011,8 +113011,8 @@
       "key": "DH/6123777870",
       "name": "CF-Suwannee Correctional Institution/Annex",
       "score": "3",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -113043,8 +113043,8 @@
       "key": "DH/6126123802",
       "name": "CF-Columbia Correctional Institution/Annex",
       "score": "3",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -113267,8 +113267,8 @@
       "key": "MH/7125524521",
       "name": "CF-Suwannee Correctional Institution/Annex",
       "score": "15",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -113347,8 +113347,8 @@
       "key": "MH/7129215028",
       "name": "CF-Columbia Correctional Institution/Annex",
       "score": "21",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -113683,8 +113683,8 @@
       "key": "PC/1125960164",
       "name": "CF-Columbia Correctional Institution/Annex",
       "score": "3",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -114707,8 +114707,8 @@
       "key": "DH/6129987238",
       "name": "CF-Everglades Correctional Institution/Reentry Center",
       "score": "3",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -114787,8 +114787,8 @@
       "key": "MH/7122330856",
       "name": "CF-Everglades Correctional Institution/Reentry Center",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -114835,8 +114835,8 @@
       "key": "PC/1124414968",
       "name": "CF-Everglades Correctional Institution/Reentry Center",
       "score": "6",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -120675,8 +120675,8 @@
       "key": "DH/6129884501",
       "name": "CF-Lancaster Correctional Institution/Work Camp",
       "score": "6",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -121651,8 +121651,8 @@
       "key": "PC/1122622639",
       "name": "CF-Gulf Correctional Institution/Annex/Work Camp",
       "score": "6",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -131827,8 +131827,8 @@
       "key": "DH/6187730942",
       "name": "CF-Edinburgh Correctional Facility",
       "score": "3",
-      "state": "IN",
-      "states": "IN",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -132387,8 +132387,8 @@
       "key": "MH/7181725198",
       "name": "Edinburgh Correctional Facility",
       "score": "6",
-      "state": "IN",
-      "states": "IN",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -132771,8 +132771,8 @@
       "key": "PC/1185158526",
       "name": "CF-Edinburgh Correctional Facility",
       "score": "6",
-      "state": "IN",
-      "states": "IN",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {
@@ -136787,8 +136787,8 @@
       "key": "PC/1128029187",
       "name": "Taylor Correctional Institution/Annex",
       "score": "12",
-      "state": "FL",
-      "states": "FL",
+      "state": "XX",
+      "states": "XX",
       "status": "Designated"
     },
     {

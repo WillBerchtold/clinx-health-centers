@@ -601,90 +601,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "FM-2185 & Eisenhower Rd",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6489994808",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Van Horn",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6489994808",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Culberson County, TX",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6489994808",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "79855",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6489994808",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6489994808",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6489994808",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6489994808",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "300 Wilson St",
       "before": "300 Wilson St # 2E",
       "field": "address",
@@ -825,174 +741,6 @@
       "key": "DH/64899948NT",
       "kind": "field changed",
       "name": "CLARENDON FAMILY MEDICAL CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "618 S Grove St STE 100",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/64899948NV",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Marshall",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/64899948NV",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Harrison County, TX",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/64899948NV",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "75670-5294",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/64899948NV",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/64899948NV",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/64899948NV",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/64899948NV",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "300 S Colorado St STE A",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/64899948OD",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Lockhart",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/64899948OD",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Caldwell County, TX",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/64899948OD",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "78644-2707",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/64899948OD",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/64899948OD",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/64899948OD",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/64899948OD",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
       "state": "TX",
       "to_day": "2026-12-17"
     },
@@ -1681,90 +1429,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "FM-2185 & Eisenhower Rd",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/748999480D",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Van Horn",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/748999480D",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Culberson County, TX",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/748999480D",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "79855",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/748999480D",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/748999480D",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/748999480D",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/748999480D",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "300 Wilson St",
       "before": "300 Wilson St # 2E",
       "field": "address",
@@ -1965,174 +1629,6 @@
       "key": "MH/74899948NW",
       "kind": "field changed",
       "name": "CLARENDON FAMILY MEDICAL CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "618 S Grove St STE 100",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/74899948O1",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Marshall",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/74899948O1",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Harrison County, TX",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/74899948O1",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "75670-5294",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/74899948O1",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/74899948O1",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/74899948O1",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/74899948O1",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "300 S Colorado St STE A",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/74899948O9",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Lockhart",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/74899948O9",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Caldwell County, TX",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/74899948O9",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "78644-2707",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/74899948O9",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/74899948O9",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/74899948O9",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/74899948O9",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
       "state": "TX",
       "to_day": "2026-12-17"
     },
@@ -2353,90 +1849,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "FM 2185 & Eisenhower Rd",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1489994810",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Van Horn",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1489994810",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Culberson County, TX",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1489994810",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "79855",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1489994810",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1489994810",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1489994810",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1489994810",
-      "kind": "field changed",
-      "name": "VAN HORN RHC",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "300 Wilson St",
       "before": "300 Wilson St # 2E",
       "field": "address",
@@ -2534,174 +1946,6 @@
     },
     {
       "after": "",
-      "before": "618 S Grove St",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/14899948PY",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Marshall",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/14899948PY",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Harrison County, TX",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/14899948PY",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "75670-5219",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/14899948PY",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/14899948PY",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/14899948PY",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/14899948PY",
-      "kind": "field changed",
-      "name": "East Texas Pediatrics",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "300 S Colorado St, Suite A",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/14899948Q6",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Lockhart",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/14899948Q6",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Caldwell County, TX",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/14899948Q6",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "78644-2707",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/14899948Q6",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/14899948Q6",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/14899948Q6",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "TX",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/14899948Q6",
-      "kind": "field changed",
-      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
       "before": "Administrative",
       "field": "site_role",
       "file": "sites",
@@ -2791,7 +2035,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-002728",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Denver Harbor Family Health Center",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3019,7 +2263,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-014855",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Manor Mustang Health Center",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3043,7 +2287,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-014913",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Brookshire Center",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3175,7 +2419,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-024983",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Family Planning Primary Care Mobile",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3283,7 +2527,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-030231",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Andress High School",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3319,7 +2563,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-030520",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "chc Pediatrics at Sikes Lake",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -4154,7 +3398,7 @@
     "after"
   ],
   "counts": {
-    "change_rows": 345,
+    "change_rows": 282,
     "designations": {
       "hpsa-dh": {
         "Designated": {
@@ -4166,8 +3410,8 @@
           "file_rows": 232
         },
         "Withdrawn": {
-          "designations": 362,
-          "file_rows": 926
+          "designations": 359,
+          "file_rows": 923
         }
       },
       "hpsa-mh": {
@@ -4180,8 +3424,8 @@
           "file_rows": 167
         },
         "Withdrawn": {
-          "designations": 380,
-          "file_rows": 1351
+          "designations": 377,
+          "file_rows": 1348
         }
       },
       "hpsa-pc": {
@@ -4194,8 +3438,8 @@
           "file_rows": 351
         },
         "Withdrawn": {
-          "designations": 586,
-          "file_rows": 1965
+          "designations": 583,
+          "file_rows": 1962
         }
       },
       "mua": {
@@ -4228,7 +3472,7 @@
       },
       "hpsa-pc": {
         "designated": 62,
-        "updated": 149,
+        "updated": 148,
         "withdrawn": 22
       },
       "mua": {
@@ -4243,9 +3487,131 @@
     "sites_added_to_scope_in_window": 65,
     "sites_not_active": 0
   },
+  "no_state_given": [
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "DH",
+      "file": "hpsa",
+      "id": "6489994808",
+      "key": "DH/6489994808",
+      "last_state_given": "TX",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "VAN HORN RHC",
+      "score": "19",
+      "status": "Withdrawn"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "DH",
+      "file": "hpsa",
+      "id": "64899948NV",
+      "key": "DH/64899948NV",
+      "last_state_given": "TX",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "East Texas Pediatrics",
+      "score": "2",
+      "status": "Withdrawn"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "DH",
+      "file": "hpsa",
+      "id": "64899948OD",
+      "key": "DH/64899948OD",
+      "last_state_given": "TX",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
+      "score": "17",
+      "status": "Withdrawn"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "MH",
+      "file": "hpsa",
+      "id": "748999480D",
+      "key": "MH/748999480D",
+      "last_state_given": "TX",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "VAN HORN RHC",
+      "score": "14",
+      "status": "Withdrawn"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "MH",
+      "file": "hpsa",
+      "id": "74899948O1",
+      "key": "MH/74899948O1",
+      "last_state_given": "TX",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "East Texas Pediatrics",
+      "score": "15",
+      "status": "Withdrawn"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "MH",
+      "file": "hpsa",
+      "id": "74899948O9",
+      "key": "MH/74899948O9",
+      "last_state_given": "TX",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
+      "score": "15",
+      "status": "Withdrawn"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "PC",
+      "file": "hpsa",
+      "id": "1489994810",
+      "key": "PC/1489994810",
+      "last_state_given": "TX",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "VAN HORN RHC",
+      "score": "19",
+      "status": "Withdrawn"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "PC",
+      "file": "hpsa",
+      "id": "14899948PY",
+      "key": "PC/14899948PY",
+      "last_state_given": "TX",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "East Texas Pediatrics",
+      "score": "10",
+      "status": "Withdrawn"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "PC",
+      "file": "hpsa",
+      "id": "14899948Q6",
+      "key": "PC/14899948Q6",
+      "last_state_given": "TX",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "SETON LOCKHART FAMILY HEALTH CENTER",
+      "score": "17",
+      "status": "Withdrawn"
+    }
+  ],
+  "no_state_given_columns": [
+    "file",
+    "discipline",
+    "key",
+    "id",
+    "name",
+    "designation_type",
+    "status",
+    "score",
+    "last_state_given",
+    "last_state_given_in_copy_of"
+  ],
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. Where HRSA's file gives no state (XX) for a designation that an earlier copy gave a state under the same ID, the designation is placed in that last state; snapshot.json lists each one and the day of the copy its state comes from.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. A designation HRSA's file gives no state is counted under XX, as the file has it. 'no_state_given' lists those designations; 'last_state_given' is the state an earlier copy gave one under the same ID, and 'last_state_given_in_copy_of' the day of that copy. A state file lists the designations whose last state given is that state; they are not in its counts.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },
@@ -9264,22 +8630,6 @@
       "id": "14899948PX",
       "key": "PC/14899948PX",
       "name": "Marshall Pediatric Clinic",
-      "score": "10",
-      "state": "TX",
-      "states": "TX",
-      "status": "Withdrawn"
-    },
-    {
-      "counties": "",
-      "designation_type": "Rural Health Clinic",
-      "discipline": "PC",
-      "event": "updated",
-      "event_date_as_published": "08/22/2026",
-      "event_date_iso": "2026-08-22",
-      "file": "hpsa",
-      "id": "14899948PY",
-      "key": "PC/14899948PY",
-      "name": "East Texas Pediatrics",
       "score": "10",
       "state": "TX",
       "states": "TX",

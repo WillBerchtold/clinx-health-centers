@@ -51,14 +51,14 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-12-08,withdrawn,hpsa,DH,DH/635999350F,635999350F,PUEBLO OF JEMEZ,Federally Qualified Health Center,NM,NM,"Sandoval County, NM",17,Withdrawn,12/08/2026
 2026-12-08,updated,hpsa,DH,DH/6388797367,6388797367,SANFORD HEALTH LAMOURE CLINIC,Rural Health Clinic,ND,ND,"LaMoure County, ND",15,Withdrawn,12/08/2026
 2026-12-08,withdrawn,hpsa,DH,DH/6388797367,6388797367,SANFORD HEALTH LAMOURE CLINIC,Rural Health Clinic,ND,ND,"LaMoure County, ND",15,Withdrawn,12/08/2026
-2026-12-08,updated,hpsa,DH,DH/6403966128,6403966128,Claremore Indian Hospital,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",OK,OK,Not Determined,17,Withdrawn,12/08/2026
-2026-12-08,withdrawn,hpsa,DH,DH/6403966128,6403966128,Claremore Indian Hospital,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",OK,OK,Not Determined,17,Withdrawn,12/08/2026
+2026-12-08,updated,hpsa,DH,DH/6403966128,6403966128,Claremore Indian Hospital,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",XX,XX,Not Determined,17,Withdrawn,12/08/2026
+2026-12-08,withdrawn,hpsa,DH,DH/6403966128,6403966128,Claremore Indian Hospital,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",XX,XX,Not Determined,17,Withdrawn,12/08/2026
 2026-12-08,updated,hpsa,DH,DH/6454070418,6454070418,UNITY HEALTH ON MAIN,Federally Qualified Health Center Look A Like,SC,SC,"Greenville County, SC",13,Withdrawn,12/08/2026
 2026-12-08,withdrawn,hpsa,DH,DH/6454070418,6454070418,UNITY HEALTH ON MAIN,Federally Qualified Health Center Look A Like,SC,SC,"Greenville County, SC",13,Withdrawn,12/08/2026
 2026-12-08,updated,hpsa,DH,DH/6483485302,6483485302,KENEDY FAMILY PRACTICE,Rural Health Clinic,TX,TX,"Karnes County, TX",15,Withdrawn,12/08/2026
 2026-12-08,withdrawn,hpsa,DH,DH/6483485302,6483485302,KENEDY FAMILY PRACTICE,Rural Health Clinic,TX,TX,"Karnes County, TX",15,Withdrawn,12/08/2026
-2026-12-08,updated,hpsa,DH,DH/6514697374,6514697374,Mid-Atlantic Service Unit,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",VA,VA,Not Determined,15,Withdrawn,12/08/2026
-2026-12-08,withdrawn,hpsa,DH,DH/6514697374,6514697374,Mid-Atlantic Service Unit,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",VA,VA,Not Determined,15,Withdrawn,12/08/2026
+2026-12-08,updated,hpsa,DH,DH/6514697374,6514697374,Mid-Atlantic Service Unit,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",XX,XX,Not Determined,15,Withdrawn,12/08/2026
+2026-12-08,withdrawn,hpsa,DH,DH/6514697374,6514697374,Mid-Atlantic Service Unit,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",XX,XX,Not Determined,15,Withdrawn,12/08/2026
 2026-12-08,updated,hpsa,MH,MH/7059990542,7059990542,"LAKE VILLAGE CLINIC, PA",Rural Health Clinic,AR,AR,"Chicot County, AR",19,Withdrawn,12/08/2026
 2026-12-08,withdrawn,hpsa,MH,MH/7059990542,7059990542,"LAKE VILLAGE CLINIC, PA",Rural Health Clinic,AR,AR,"Chicot County, AR",19,Withdrawn,12/08/2026
 2026-12-08,updated,hpsa,MH,MH/7126378103,7126378103,GRACE PEDIATRICS PL,Rural Health Clinic,FL,FL,"Columbia County, FL",14,Withdrawn,12/08/2026
@@ -85,14 +85,14 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-12-08,withdrawn,hpsa,MH,MH/735999350E,735999350E,PUEBLO OF JEMEZ,Federally Qualified Health Center,NM,NM,"Sandoval County, NM",14,Withdrawn,12/08/2026
 2026-12-08,updated,hpsa,MH,MH/7383972287,7383972287,SANFORD HEALTH LAMOURE CLINIC,Rural Health Clinic,ND,ND,"LaMoure County, ND",14,Withdrawn,12/08/2026
 2026-12-08,withdrawn,hpsa,MH,MH/7383972287,7383972287,SANFORD HEALTH LAMOURE CLINIC,Rural Health Clinic,ND,ND,"LaMoure County, ND",14,Withdrawn,12/08/2026
-2026-12-08,updated,hpsa,MH,MH/7408602681,7408602681,Claremore Indian Hospital,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",OK,OK,Not Determined,17,Withdrawn,12/08/2026
-2026-12-08,withdrawn,hpsa,MH,MH/7408602681,7408602681,Claremore Indian Hospital,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",OK,OK,Not Determined,17,Withdrawn,12/08/2026
+2026-12-08,updated,hpsa,MH,MH/7408602681,7408602681,Claremore Indian Hospital,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",XX,XX,Not Determined,17,Withdrawn,12/08/2026
+2026-12-08,withdrawn,hpsa,MH,MH/7408602681,7408602681,Claremore Indian Hospital,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",XX,XX,Not Determined,17,Withdrawn,12/08/2026
 2026-12-08,updated,hpsa,MH,MH/7451248084,7451248084,UNITY HEALTH ON MAIN,Federally Qualified Health Center Look A Like,SC,SC,"Greenville County, SC",18,Withdrawn,12/08/2026
 2026-12-08,withdrawn,hpsa,MH,MH/7451248084,7451248084,UNITY HEALTH ON MAIN,Federally Qualified Health Center Look A Like,SC,SC,"Greenville County, SC",18,Withdrawn,12/08/2026
 2026-12-08,updated,hpsa,MH,MH/7486381246,7486381246,KENEDY FAMILY PRACTICE,Rural Health Clinic,TX,TX,"Karnes County, TX",17,Withdrawn,12/08/2026
 2026-12-08,withdrawn,hpsa,MH,MH/7486381246,7486381246,KENEDY FAMILY PRACTICE,Rural Health Clinic,TX,TX,"Karnes County, TX",17,Withdrawn,12/08/2026
-2026-12-08,updated,hpsa,MH,MH/7517171051,7517171051,Mid-Atlantic Service Unit,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",VA,VA,Not Determined,16,Withdrawn,12/08/2026
-2026-12-08,withdrawn,hpsa,MH,MH/7517171051,7517171051,Mid-Atlantic Service Unit,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",VA,VA,Not Determined,16,Withdrawn,12/08/2026
+2026-12-08,updated,hpsa,MH,MH/7517171051,7517171051,Mid-Atlantic Service Unit,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",XX,XX,Not Determined,16,Withdrawn,12/08/2026
+2026-12-08,withdrawn,hpsa,MH,MH/7517171051,7517171051,Mid-Atlantic Service Unit,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",XX,XX,Not Determined,16,Withdrawn,12/08/2026
 2026-12-08,updated,hpsa,PC,PC/10599905B1,10599905B1,"LAKE VILLAGE CLINIC, PA",Rural Health Clinic,AR,AR,"Chicot County, AR",20,Withdrawn,12/08/2026
 2026-12-08,withdrawn,hpsa,PC,PC/10599905B1,10599905B1,"LAKE VILLAGE CLINIC, PA",Rural Health Clinic,AR,AR,"Chicot County, AR",20,Withdrawn,12/08/2026
 2026-12-08,updated,hpsa,PC,PC/1127222853,1127222853,GRACE PEDIATRICS PL,Rural Health Clinic,FL,FL,"Columbia County, FL",17,Withdrawn,12/08/2026
@@ -119,14 +119,14 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-12-08,withdrawn,hpsa,PC,PC/135999350F,135999350F,PUEBLO OF JEMEZ,Federally Qualified Health Center,NM,NM,"Sandoval County, NM",16,Withdrawn,12/08/2026
 2026-12-08,updated,hpsa,PC,PC/1387788794,1387788794,SANFORD HEALTH LAMOURE CLINIC,Rural Health Clinic,ND,ND,"LaMoure County, ND",15,Withdrawn,12/08/2026
 2026-12-08,withdrawn,hpsa,PC,PC/1387788794,1387788794,SANFORD HEALTH LAMOURE CLINIC,Rural Health Clinic,ND,ND,"LaMoure County, ND",15,Withdrawn,12/08/2026
-2026-12-08,updated,hpsa,PC,PC/1401903301,1401903301,Claremore Indian Hospital,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",OK,OK,Not Determined,17,Withdrawn,12/08/2026
-2026-12-08,withdrawn,hpsa,PC,PC/1401903301,1401903301,Claremore Indian Hospital,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",OK,OK,Not Determined,17,Withdrawn,12/08/2026
+2026-12-08,updated,hpsa,PC,PC/1401903301,1401903301,Claremore Indian Hospital,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",XX,XX,Not Determined,17,Withdrawn,12/08/2026
+2026-12-08,withdrawn,hpsa,PC,PC/1401903301,1401903301,Claremore Indian Hospital,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",XX,XX,Not Determined,17,Withdrawn,12/08/2026
 2026-12-08,updated,hpsa,PC,PC/1451075866,1451075866,UNITY HEALTH ON MAIN,Federally Qualified Health Center Look A Like,SC,SC,"Greenville County, SC",8,Withdrawn,12/08/2026
 2026-12-08,withdrawn,hpsa,PC,PC/1451075866,1451075866,UNITY HEALTH ON MAIN,Federally Qualified Health Center Look A Like,SC,SC,"Greenville County, SC",8,Withdrawn,12/08/2026
 2026-12-08,updated,hpsa,PC,PC/1487123372,1487123372,KENEDY FAMILY PRACTICE,Rural Health Clinic,TX,TX,"Karnes County, TX",15,Withdrawn,12/08/2026
 2026-12-08,withdrawn,hpsa,PC,PC/1487123372,1487123372,KENEDY FAMILY PRACTICE,Rural Health Clinic,TX,TX,"Karnes County, TX",15,Withdrawn,12/08/2026
-2026-12-08,updated,hpsa,PC,PC/1518421059,1518421059,Mid-Atlantic Service Unit,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",VA,VA,Not Determined,16,Withdrawn,12/08/2026
-2026-12-08,withdrawn,hpsa,PC,PC/1518421059,1518421059,Mid-Atlantic Service Unit,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",VA,VA,Not Determined,16,Withdrawn,12/08/2026
+2026-12-08,updated,hpsa,PC,PC/1518421059,1518421059,Mid-Atlantic Service Unit,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",XX,XX,Not Determined,16,Withdrawn,12/08/2026
+2026-12-08,withdrawn,hpsa,PC,PC/1518421059,1518421059,Mid-Atlantic Service Unit,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",XX,XX,Not Determined,16,Withdrawn,12/08/2026
 2026-12-05,updated,hpsa,DH,DH/6045157333,6045157333,BLACK CANYON COMMUNITY HEALTH CENTER,Federally Qualified Health Center,AZ,AZ,"Yavapai County, AZ",9,Designated,12/05/2026
 2026-12-05,designated,hpsa,DH,DH/6047909666,6047909666,Echo Cliffs Health Center,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",AZ,AZ,"Coconino County, AZ",19,Designated,12/05/2026
 2026-12-05,updated,hpsa,DH,DH/6047909666,6047909666,Echo Cliffs Health Center,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",AZ,AZ,"Coconino County, AZ",19,Designated,12/05/2026
@@ -1820,13 +1820,13 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-08-22,updated,hpsa,PC,PC/10499904D1,10499904D1,Naca Family Health Center,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",AZ,AZ,"Coconino County, AZ",15,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/10499904F1,10499904F1,San Carlos PHS Indian Hospital,Indian Health Service Facility,AZ,AZ,"Graham County, AZ",18,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/10499904F5,10499904F5,Fort Yuma PHS Indian Hospital,Indian Health Service Facility,AZ,AZ,"Yuma County, AZ",0,Withdrawn,08/22/2026
-2026-08-22,updated,hpsa,PC,PC/10499904G4,10499904G4,Morenci Healthcare Center,Federally Qualified Health Center Look A Like,AZ,AZ,,0,Withdrawn,08/22/2026
+2026-08-22,updated,hpsa,PC,PC/10499904G4,10499904G4,Morenci Healthcare Center,Federally Qualified Health Center Look A Like,XX,XX,,0,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/10499904H5,10499904H5,Tonto Apache Tribe,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",AZ,AZ,"Gila County, AZ",9,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/10499904H6,10499904H6,Hualapai Tribe,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",AZ,AZ,"Mohave County, AZ",9,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/10499904J2,10499904J2,Yavapai-Prescott Tribe,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",AZ,AZ,"Yavapai County, AZ",18,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/10499904J3,10499904J3,Gila River Health Care Corporation,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",AZ,AZ,"Pinal County, AZ",16,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/10499904J7,10499904J7,Tohono O'Odham Nation,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",AZ,AZ,"Maricopa County, AZ",18,Withdrawn,08/22/2026
-2026-08-22,updated,hpsa,PC,PC/10499904J9,10499904J9,Cocopah Tribe,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",AZ,AZ,,16,Withdrawn,08/22/2026
+2026-08-22,updated,hpsa,PC,PC/10499904J9,10499904J9,Cocopah Tribe,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",XX,XX,,16,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/10499904K3,10499904K3,San Juan Southern Paiute Tribe,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",AZ,AZ,"Coconino County, AZ",19,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/10499904K7,10499904K7,White Mountain Apache Tribe,Indian Health Service Facility,AZ,AZ,"Navajo County, AZ",9,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/10499904K9,10499904K9,Navajo Division of Social Services,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",AZ,AZ,"Apache County, AZ",17,Withdrawn,08/22/2026
@@ -1953,7 +1953,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-08-22,updated,hpsa,PC,PC/10699906Z1,10699906Z1,Tri-City Health Center,Federally Qualified Health Center Look A Like,CA,CA,"Alameda County, CA",0,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/10699906ZD,10699906ZD,CRMC/Williams Urgent Care Center,Rural Health Clinic,CA,CA,"Colusa County, CA",0,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/10699906ZG,10699906ZG,Hanford Health Clinic,Rural Health Clinic,CA,CA,"Kings County, CA",2,Withdrawn,08/22/2026
-2026-08-22,updated,hpsa,PC,PC/10699906ZJ,10699906ZJ,Central Valley Family Health - Mobile,Rural Health Clinic,CA,CA,,0,Withdrawn,08/22/2026
+2026-08-22,updated,hpsa,PC,PC/10699906ZJ,10699906ZJ,Central Valley Family Health - Mobile,Rural Health Clinic,XX,XX,,0,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/10699906ZT,10699906ZT,Asian Health Center,Federally Qualified Health Center Look A Like,CA,CA,"Orange County, CA",6,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/1089990888,1089990888,Plains Medical Center,Federally Qualified Health Center,CO,CO,"Lincoln County, CO",14,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/10899908A2,10899908A2,People's Clinic,Federally Qualified Health Center,CO,CO,"Boulder County, CO",0,Withdrawn,08/22/2026
@@ -2003,7 +2003,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-08-22,updated,hpsa,PC,PC/113999134A,113999134A,"Unadilla Health Care Center, Inc.",Federally Qualified Health Center,GA,GA,"Dooly County, GA",0,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/113999134G,113999134G,Center for Community Healthcare Services,Rural Health Clinic,GA,GA,"Dodge County, GA",0,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/113999134J,113999134J,Keysville Family Health Center,Rural Health Clinic,GA,GA,"Burke County, GA",15,Withdrawn,08/22/2026
-2026-08-22,updated,hpsa,PC,PC/113999134K,113999134K,Morgantown Family Practice,Rural Health Clinic,GA,GA,,0,Withdrawn,08/22/2026
+2026-08-22,updated,hpsa,PC,PC/113999134K,113999134K,Morgantown Family Practice,Rural Health Clinic,XX,XX,,0,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/113999134M,113999134M,Phoebe Worth Pediatrics,Rural Health Clinic,GA,GA,"Bryan County, GA",0,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/113999134N,113999134N,Twin City Family Heatlh Center,Rural Health Clinic,GA,GA,"Emanuel County, GA",0,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/113999134T,113999134T,Irwin County Family Practice,Rural Health Clinic,GA,GA,"Irwin County, GA",4,Withdrawn,08/22/2026
@@ -2222,7 +2222,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-08-22,updated,hpsa,PC,PC/12799927F4,12799927F4,Albany Area Hospital and Medical center  - Avon,Rural Health Clinic,MN,MN,"Stearns County, MN",8,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/12799927G1,12799927G1,Mille Lacs Family Clinic-Onamia,Rural Health Clinic,MN,MN,"Mille Lacs County, MN",0,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/12799927G2,12799927G2,Pine City Area Clinic,Rural Health Clinic,MN,MN,"Pine County, MN",8,Withdrawn,08/22/2026
-2026-08-22,updated,hpsa,PC,PC/12799927G4,12799927G4,Northwest Minnesota Health Clinic-Stephen,Rural Health Clinic,MN,MN,,10,Withdrawn,08/22/2026
+2026-08-22,updated,hpsa,PC,PC/12799927G4,12799927G4,Northwest Minnesota Health Clinic-Stephen,Rural Health Clinic,XX,XX,,10,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/12799927G9,12799927G9,Grand Portage Band Tribal Office,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",MN,MN,"Cook County, MN",0,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/12799927H6,12799927H6,Red Lake Comprensive Health Service,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",MN,MN,"Beltrami County, MN",8,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/12799927H9,12799927H9,Healthy Start,Federally Qualified Health Center,MN,MN,"Ramsey County, MN",0,Withdrawn,08/22/2026
@@ -2557,7 +2557,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-08-22,updated,hpsa,PC,PC/14899948PD,14899948PD,Collin County Adult Clinic,Federally Qualified Health Center Look A Like,TX,TX,"Collin County, TX",15,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/14899948PO,14899948PO,Marathon Rural Health Center,Rural Health Clinic,TX,TX,"Brewster County, TX",19,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/14899948PX,14899948PX,Marshall Pediatric Clinic,Rural Health Clinic,TX,TX,"Harrison County, TX",10,Withdrawn,08/22/2026
-2026-08-22,updated,hpsa,PC,PC/14899948PY,14899948PY,East Texas Pediatrics,Rural Health Clinic,TX,TX,,10,Withdrawn,08/22/2026
+2026-08-22,updated,hpsa,PC,PC/14899948PY,14899948PY,East Texas Pediatrics,Rural Health Clinic,XX,XX,,10,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/14899948PZ,14899948PZ,Marshall Health Clinic,Rural Health Clinic,TX,TX,"Harrison County, TX",10,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/1499994971,1499994971,Southwest Utah Public Health Department,Federally Qualified Health Center,UT,UT,"Washington County, UT",5,Withdrawn,08/22/2026
 2026-08-22,updated,hpsa,PC,PC/1499994981,1499994981,Ute Indian Tribe-Alch/Service Area,"Indian Health Service, Tribal Health, and Urban Indian Health Organizations",UT,UT,"Uintah County, UT",18,Withdrawn,08/22/2026
@@ -5110,7 +5110,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-04-21,updated,hpsa,PC,PC/1063121523,1063121523,Chuckawalla Valley State Prison,Correctional Facility,CA,CA,"Riverside County, CA",12,Proposed For Withdrawal,04/21/2026
 2026-04-21,updated,hpsa,PC,PC/1065073463,1065073463,Calipatria State Prison,Correctional Facility,CA,CA,"Imperial County, CA",9,Proposed For Withdrawal,04/21/2026
 2026-04-21,updated,hpsa,PC,PC/1067086490,1067086490,California Correctional Institution,Correctional Facility,CA,CA,"Kern County, CA",9,Proposed For Withdrawal,04/21/2026
-2026-04-21,updated,hpsa,PC,PC/1081429973,1081429973,CF-Fremont Correctional Facility,Correctional Facility,CO,CO,,12,Designated,04/21/2026
+2026-04-21,updated,hpsa,PC,PC/1081429973,1081429973,CF-Fremont Correctional Facility,Correctional Facility,XX,XX,,12,Designated,04/21/2026
 2026-04-21,designated,hpsa,PC,PC/1081921313,1081921313,Cripple Creek,HPSA Geographic,CO,CO,"Teller County, CO",20,Proposed For Withdrawal,04/21/2026
 2026-04-21,updated,hpsa,PC,PC/1083193944,1083193944,CF-Sterling Correctional Facility,Correctional Facility,CO,CO,"Logan County, CO",12,Designated,04/21/2026
 2026-04-21,updated,hpsa,PC,PC/1085755331,1085755331,CF-La Vista Correctional Facility,Correctional Facility,CO,CO,"Pueblo County, CO",12,Designated,04/21/2026
@@ -5201,7 +5201,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-04-17,designated,hpsa,DH,DH/6059071570,6059071570,LI - Pulaski County,HPSA Population,AR,AR,"Pulaski County, AR",17,Designated,04/17/2026
 2026-04-17,updated,hpsa,DH,DH/6059071570,6059071570,LI - Pulaski County,HPSA Population,AR,AR,"Pulaski County, AR",17,Designated,04/17/2026
 2026-04-17,updated,hpsa,DH,DH/6081759605,6081759605,CF-Colorado State Penitentiary,Correctional Facility,CO,CO,"Fremont County, CO",12,Designated,04/17/2026
-2026-04-17,updated,hpsa,DH,DH/6124812658,6124812658,CF-Sumter Correctional Institution/Work Camp,Correctional Facility,FL,FL,,6,Designated,04/17/2026
+2026-04-17,updated,hpsa,DH,DH/6124812658,6124812658,CF-Sumter Correctional Institution/Work Camp,Correctional Facility,XX,XX,,6,Designated,04/17/2026
 2026-04-17,updated,hpsa,DH,DH/6264553421,6264553421,ME-Cass County,HPSA Population,MI,MI,"Cass County, MI",15,Designated,04/17/2026
 2026-04-17,designated,hpsa,DH,DH/6265340172,6265340172,LI - Northwest Detroit SA,HPSA Population,MI,MI,"Wayne County, MI",19,Designated,04/17/2026
 2026-04-17,updated,hpsa,DH,DH/6265340172,6265340172,LI - Northwest Detroit SA,HPSA Population,MI,MI,"Wayne County, MI",19,Designated,04/17/2026
@@ -5528,7 +5528,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-04-10,updated,hpsa,DH,DH/6059851431,6059851431,LI - White County,HPSA Population,AR,AR,"White County, AR",17,Designated,04/10/2026
 2026-04-10,designated,hpsa,DH,DH/6121441350,6121441350,CF - Bay Correctional Facility,Correctional Facility,FL,FL,"Bay County, FL",12,Designated,04/10/2026
 2026-04-10,updated,hpsa,DH,DH/6121441350,6121441350,CF - Bay Correctional Facility,Correctional Facility,FL,FL,"Bay County, FL",12,Designated,04/10/2026
-2026-04-10,updated,hpsa,DH,DH/6125922751,6125922751,CF - Gulf Correctional Institution/Annex,Correctional Facility,FL,FL,,3,Designated,04/10/2026
+2026-04-10,updated,hpsa,DH,DH/6125922751,6125922751,CF - Gulf Correctional Institution/Annex,Correctional Facility,XX,XX,,3,Designated,04/10/2026
 2026-04-10,designated,hpsa,DH,DH/6172279891,6172279891,ME - Clark,HPSA Population,IL,IL,"Clark County, IL",12,Designated,04/10/2026
 2026-04-10,updated,hpsa,DH,DH/6172279891,6172279891,ME - Clark,HPSA Population,IL,IL,"Clark County, IL",12,Designated,04/10/2026
 2026-04-10,designated,hpsa,DH,DH/6176550094,6176550094,ME-Whiteside County,HPSA Population,IL,IL,"Whiteside County, IL",13,Designated,04/10/2026
@@ -5632,17 +5632,17 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-04-10,updated,hpsa,PC,PC/1517282830,1517282830,Stafford County-MIP,HPSA Population,VA,VA,"Stafford County, VA",16,Proposed For Withdrawal,04/10/2026
 2026-04-10,designated,hpsa,PC,PC/1517957508,1517957508,Stafford County,HPSA Geographic,VA,VA,"Stafford County, VA",12,Designated,04/10/2026
 2026-04-10,updated,hpsa,PC,PC/1517957508,1517957508,Stafford County,HPSA Geographic,VA,VA,"Stafford County, VA",12,Designated,04/10/2026
-2026-04-09,updated,hpsa,DH,DH/6121225291,6121225291,CF-Okaloosa Correctional Institution/Work Camp,Correctional Facility,FL,FL,,6,Designated,04/09/2026
-2026-04-09,updated,hpsa,DH,DH/6123221899,6123221899,CF-Taylor Correctional Institution/Annex,Correctional Facility,FL,FL,,3,Designated,04/09/2026
-2026-04-09,updated,hpsa,DH,DH/6124806400,6124806400,CF-Polk Correctional Institution/Work Camp,Correctional Facility,FL,FL,,3,Designated,04/09/2026
+2026-04-09,updated,hpsa,DH,DH/6121225291,6121225291,CF-Okaloosa Correctional Institution/Work Camp,Correctional Facility,XX,XX,,6,Designated,04/09/2026
+2026-04-09,updated,hpsa,DH,DH/6123221899,6123221899,CF-Taylor Correctional Institution/Annex,Correctional Facility,XX,XX,,3,Designated,04/09/2026
+2026-04-09,updated,hpsa,DH,DH/6124806400,6124806400,CF-Polk Correctional Institution/Work Camp,Correctional Facility,XX,XX,,3,Designated,04/09/2026
 2026-04-09,designated,hpsa,DH,DH/6124841009,6124841009,CF-Quincy Annex,Correctional Facility,FL,FL,"Gadsden County, FL",6,Designated,04/09/2026
 2026-04-09,updated,hpsa,DH,DH/6124841009,6124841009,CF-Quincy Annex,Correctional Facility,FL,FL,"Gadsden County, FL",6,Designated,04/09/2026
-2026-04-09,updated,hpsa,DH,DH/6125975564,6125975564,CF-Marion Correctional Institution/Work Camp,Correctional Facility,FL,FL,,3,Designated,04/09/2026
+2026-04-09,updated,hpsa,DH,DH/6125975564,6125975564,CF-Marion Correctional Institution/Work Camp,Correctional Facility,XX,XX,,3,Designated,04/09/2026
 2026-04-09,updated,hpsa,DH,DH/6127266410,6127266410,CF-Martin Correctional Institution,Correctional Facility,FL,FL,"Martin County, FL",3,Designated,04/09/2026
-2026-04-09,updated,hpsa,DH,DH/6127498335,6127498335,CF-Union Correctional Institution/Work Camp,Correctional Facility,FL,FL,,3,Designated,04/09/2026
-2026-04-09,updated,hpsa,DH,DH/6128088996,6128088996,CF - Avon Park Correctional Institution/Work Camp,Correctional Facility,FL,FL,,6,Designated,04/09/2026
+2026-04-09,updated,hpsa,DH,DH/6127498335,6127498335,CF-Union Correctional Institution/Work Camp,Correctional Facility,XX,XX,,3,Designated,04/09/2026
+2026-04-09,updated,hpsa,DH,DH/6128088996,6128088996,CF - Avon Park Correctional Institution/Work Camp,Correctional Facility,XX,XX,,6,Designated,04/09/2026
 2026-04-09,updated,hpsa,DH,DH/6128524982,6128524982,CF-Liberty Correctional Institution/Work Camp,Correctional Facility,FL,FL,"Liberty County, FL",6,Designated,04/09/2026
-2026-04-09,updated,hpsa,DH,DH/6129691030,6129691030,CF-Lowell Correctional Institution/Annex/Work Camp,Correctional Facility,FL,FL,,3,Designated,04/09/2026
+2026-04-09,updated,hpsa,DH,DH/6129691030,6129691030,CF-Lowell Correctional Institution/Annex/Work Camp,Correctional Facility,XX,XX,,3,Designated,04/09/2026
 2026-04-09,updated,hpsa,DH,DH/6139822544,6139822544,CF-Johnson State Prison,Correctional Facility,GA,GA,"Johnson County, GA",3,Designated,04/09/2026
 2026-04-09,updated,hpsa,DH,DH/6207248724,6207248724,LI - Montgomery County,HPSA Population,KS,KS,"Montgomery County, KS",13,Designated,04/09/2026
 2026-04-09,designated,hpsa,DH,DH/6213038750,6213038750,LI - Kenton County 1 North,HPSA Population,KY,KY,"Kenton County, KY",19,Designated,04/09/2026
@@ -5665,20 +5665,20 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-04-09,updated,hpsa,MH,MH/7066114539,7066114539,Chuckawalla Valley State Prison,Correctional Facility,CA,CA,"Riverside County, CA",12,Proposed For Withdrawal,04/09/2026
 2026-04-09,designated,hpsa,MH,MH/7068070418,7068070418,MSSA 29-Kerman,HPSA Geographic,CA,CA,"Fresno County, CA",17,Designated,04/09/2026
 2026-04-09,updated,hpsa,MH,MH/7068070418,7068070418,MSSA 29-Kerman,HPSA Geographic,CA,CA,"Fresno County, CA",17,Designated,04/09/2026
-2026-04-09,updated,hpsa,MH,MH/7121762609,7121762609,CF - Avon Park Correctional Institution/Work Camp,Correctional Facility,FL,FL,,12,Designated,04/09/2026
-2026-04-09,updated,hpsa,MH,MH/7122273865,7122273865,CF-Lowell Correctional Institution/Annex/Work Camp,Correctional Facility,FL,FL,,12,Designated,04/09/2026
+2026-04-09,updated,hpsa,MH,MH/7121762609,7121762609,CF - Avon Park Correctional Institution/Work Camp,Correctional Facility,XX,XX,,12,Designated,04/09/2026
+2026-04-09,updated,hpsa,MH,MH/7122273865,7122273865,CF-Lowell Correctional Institution/Annex/Work Camp,Correctional Facility,XX,XX,,12,Designated,04/09/2026
 2026-04-09,designated,hpsa,MH,MH/7122996705,7122996705,CF-Quincy Annex,Correctional Facility,FL,FL,"Gadsden County, FL",18,Designated,04/09/2026
 2026-04-09,updated,hpsa,MH,MH/7122996705,7122996705,CF-Quincy Annex,Correctional Facility,FL,FL,"Gadsden County, FL",18,Designated,04/09/2026
-2026-04-09,updated,hpsa,MH,MH/7123001588,7123001588,CF-Taylor Correctional Institution/Annex,Correctional Facility,FL,FL,,24,Designated,04/09/2026
-2026-04-09,updated,hpsa,MH,MH/7123194383,7123194383,CF-Polk Correctional Institution/Work Camp,Correctional Facility,FL,FL,,12,Designated,04/09/2026
-2026-04-09,updated,hpsa,MH,MH/7123942678,7123942678,CF-Reception and Medical Center - Main/West/Work Camp,Correctional Facility,FL,FL,,12,Designated,04/09/2026
-2026-04-09,updated,hpsa,MH,MH/7123996923,7123996923,CF-Liberty Correctional Institution/Work Camp,Correctional Facility,FL,FL,,21,Designated,04/09/2026
-2026-04-09,updated,hpsa,MH,MH/7124673869,7124673869,CF-Union Correctional Institution/Work Camp,Correctional Facility,FL,FL,,6,Designated,04/09/2026
-2026-04-09,updated,hpsa,MH,MH/7125426515,7125426515,CF-Marion Correctional Institution/Work Camp,Correctional Facility,FL,FL,,12,Designated,04/09/2026
-2026-04-09,updated,hpsa,MH,MH/7128102841,7128102841,CF-Sumter Correctional Institution/Work Camp,Correctional Facility,FL,FL,,12,Designated,04/09/2026
-2026-04-09,updated,hpsa,MH,MH/7128161779,7128161779,CF-South Florida Reception Center/South Unit Annex,Correctional Facility,FL,FL,,12,Designated,04/09/2026
-2026-04-09,updated,hpsa,MH,MH/7128827201,7128827201,CF-Okaloosa Correctional Institution/Work Camp,Correctional Facility,FL,FL,,21,Designated,04/09/2026
-2026-04-09,updated,hpsa,MH,MH/7129029639,7129029639,CF-Wakulla Correctional Institution/Annex,Correctional Facility,FL,FL,,21,Designated,04/09/2026
+2026-04-09,updated,hpsa,MH,MH/7123001588,7123001588,CF-Taylor Correctional Institution/Annex,Correctional Facility,XX,XX,,24,Designated,04/09/2026
+2026-04-09,updated,hpsa,MH,MH/7123194383,7123194383,CF-Polk Correctional Institution/Work Camp,Correctional Facility,XX,XX,,12,Designated,04/09/2026
+2026-04-09,updated,hpsa,MH,MH/7123942678,7123942678,CF-Reception and Medical Center - Main/West/Work Camp,Correctional Facility,XX,XX,,12,Designated,04/09/2026
+2026-04-09,updated,hpsa,MH,MH/7123996923,7123996923,CF-Liberty Correctional Institution/Work Camp,Correctional Facility,XX,XX,,21,Designated,04/09/2026
+2026-04-09,updated,hpsa,MH,MH/7124673869,7124673869,CF-Union Correctional Institution/Work Camp,Correctional Facility,XX,XX,,6,Designated,04/09/2026
+2026-04-09,updated,hpsa,MH,MH/7125426515,7125426515,CF-Marion Correctional Institution/Work Camp,Correctional Facility,XX,XX,,12,Designated,04/09/2026
+2026-04-09,updated,hpsa,MH,MH/7128102841,7128102841,CF-Sumter Correctional Institution/Work Camp,Correctional Facility,XX,XX,,12,Designated,04/09/2026
+2026-04-09,updated,hpsa,MH,MH/7128161779,7128161779,CF-South Florida Reception Center/South Unit Annex,Correctional Facility,XX,XX,,12,Designated,04/09/2026
+2026-04-09,updated,hpsa,MH,MH/7128827201,7128827201,CF-Okaloosa Correctional Institution/Work Camp,Correctional Facility,XX,XX,,21,Designated,04/09/2026
+2026-04-09,updated,hpsa,MH,MH/7129029639,7129029639,CF-Wakulla Correctional Institution/Annex,Correctional Facility,XX,XX,,21,Designated,04/09/2026
 2026-04-09,updated,hpsa,MH,MH/7129505333,7129505333,CF-Mayo Correctional Institution Annex,Correctional Facility,FL,FL,"Lafayette County, FL",21,Designated,04/09/2026
 2026-04-09,updated,hpsa,MH,MH/7129918924,7129918924,CF-Martin Correctional Institution,Correctional Facility,FL,FL,"Martin County, FL",21,Designated,04/09/2026
 2026-04-09,updated,hpsa,MH,MH/7136557584,7136557584,CF-Johnson State Prison,Correctional Facility,GA,GA,"Johnson County, GA",6,Designated,04/09/2026
@@ -5691,19 +5691,19 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-04-09,updated,hpsa,PC,PC/1088051460,1088051460,Meeker RSA,HPSA Geographic,CO,CO,"Rio Blanco County, CO",16,Designated,04/09/2026
 2026-04-09,designated,hpsa,PC,PC/1088688073,1088688073,Gunnison County,HPSA Geographic,CO,CO,"Gunnison County, CO",12,Designated,04/09/2026
 2026-04-09,updated,hpsa,PC,PC/1088688073,1088688073,Gunnison County,HPSA Geographic,CO,CO,"Gunnison County, CO",12,Designated,04/09/2026
-2026-04-09,updated,hpsa,PC,PC/1121051390,1121051390,CF-Sumter Correctional Institution/Work Camp,Correctional Facility,FL,FL,,6,Designated,04/09/2026
+2026-04-09,updated,hpsa,PC,PC/1121051390,1121051390,CF-Sumter Correctional Institution/Work Camp,Correctional Facility,XX,XX,,6,Designated,04/09/2026
 2026-04-09,updated,hpsa,PC,PC/1121936574,1121936574,CF-Suwannee Correctional Institution/Annex,Correctional Facility,FL,FL,"Suwannee County, FL",21,Designated,04/09/2026
-2026-04-09,updated,hpsa,PC,PC/1123803122,1123803122,CF-Liberty Correctional Institution/Work Camp,Correctional Facility,FL,FL,,15,Designated,04/09/2026
-2026-04-09,updated,hpsa,PC,PC/1123810246,1123810246,CF-Wakulla Correctional Institution/Annex,Correctional Facility,FL,FL,,12,Designated,04/09/2026
+2026-04-09,updated,hpsa,PC,PC/1123803122,1123803122,CF-Liberty Correctional Institution/Work Camp,Correctional Facility,XX,XX,,15,Designated,04/09/2026
+2026-04-09,updated,hpsa,PC,PC/1123810246,1123810246,CF-Wakulla Correctional Institution/Annex,Correctional Facility,XX,XX,,12,Designated,04/09/2026
 2026-04-09,updated,hpsa,PC,PC/1123866885,1123866885,CF-Martin Correctional Institution,Correctional Facility,FL,FL,"Martin County, FL",12,Designated,04/09/2026
 2026-04-09,designated,hpsa,PC,PC/1124438415,1124438415,CF-Quincy Annex,Correctional Facility,FL,FL,"Gadsden County, FL",15,Designated,04/09/2026
 2026-04-09,updated,hpsa,PC,PC/1124438415,1124438415,CF-Quincy Annex,Correctional Facility,FL,FL,"Gadsden County, FL",15,Designated,04/09/2026
 2026-04-09,updated,hpsa,PC,PC/1125226910,1125226910,CF-Mayo Correctional Institution Annex,Correctional Facility,FL,FL,"Lafayette County, FL",15,Designated,04/09/2026
-2026-04-09,updated,hpsa,PC,PC/1125307045,1125307045,CF-Polk Correctional Institution/Work Camp,Correctional Facility,FL,FL,,3,Designated,04/09/2026
-2026-04-09,updated,hpsa,PC,PC/1125332486,1125332486,CF-Lowell Correctional Institution/Annex/Work Camp,Correctional Facility,FL,FL,,6,Designated,04/09/2026
-2026-04-09,updated,hpsa,PC,PC/1127398306,1127398306,CF-Okaloosa Correctional Institution/Work Camp,Correctional Facility,FL,FL,,3,Designated,04/09/2026
-2026-04-09,updated,hpsa,PC,PC/1127724596,1127724596,CF-Marion Correctional Institution/Work Camp,Correctional Facility,FL,FL,,6,Designated,04/09/2026
-2026-04-09,updated,hpsa,PC,PC/1128181836,1128181836,CF-Union Correctional Institution/Work Camp,Correctional Facility,FL,FL,,6,Designated,04/09/2026
+2026-04-09,updated,hpsa,PC,PC/1125307045,1125307045,CF-Polk Correctional Institution/Work Camp,Correctional Facility,XX,XX,,3,Designated,04/09/2026
+2026-04-09,updated,hpsa,PC,PC/1125332486,1125332486,CF-Lowell Correctional Institution/Annex/Work Camp,Correctional Facility,XX,XX,,6,Designated,04/09/2026
+2026-04-09,updated,hpsa,PC,PC/1127398306,1127398306,CF-Okaloosa Correctional Institution/Work Camp,Correctional Facility,XX,XX,,3,Designated,04/09/2026
+2026-04-09,updated,hpsa,PC,PC/1127724596,1127724596,CF-Marion Correctional Institution/Work Camp,Correctional Facility,XX,XX,,6,Designated,04/09/2026
+2026-04-09,updated,hpsa,PC,PC/1128181836,1128181836,CF-Union Correctional Institution/Work Camp,Correctional Facility,XX,XX,,6,Designated,04/09/2026
 2026-04-09,updated,hpsa,PC,PC/1137090528,1137090528,CF-Emanuel Women's Facility,Correctional Facility,GA,GA,"Emanuel County, GA",12,Designated,04/09/2026
 2026-04-09,designated,hpsa,PC,PC/1272990485,1272990485,LI - Central St. Paul/Falcon Heights,HPSA Population,MN,MN,"Ramsey County, MN",14,Designated,04/09/2026
 2026-04-09,updated,hpsa,PC,PC/1272990485,1272990485,LI - Central St. Paul/Falcon Heights,HPSA Population,MN,MN,"Ramsey County, MN",14,Designated,04/09/2026
@@ -5718,18 +5718,18 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-04-08,designated,hpsa,DH,DH/6025783872,6025783872,Southeast Fairbanks Census Area,HPSA Geographic High Needs,AK,AK,"Southeast Fairbanks Census Area, AK",16,Designated,04/08/2026
 2026-04-08,updated,hpsa,DH,DH/6025783872,6025783872,Southeast Fairbanks Census Area,HPSA Geographic High Needs,AK,AK,"Southeast Fairbanks Census Area, AK",16,Designated,04/08/2026
 2026-04-08,updated,hpsa,DH,DH/6121399450,6121399450,CF-Baker Re-Entry Center,Correctional Facility,FL,FL,"Baker County, FL",12,Designated,04/08/2026
-2026-04-08,updated,hpsa,DH,DH/6121515896,6121515896,CF-Tomoka Correctional Institution/Work Camp,Correctional Facility,FL,FL,,6,Designated,04/08/2026
+2026-04-08,updated,hpsa,DH,DH/6121515896,6121515896,CF-Tomoka Correctional Institution/Work Camp,Correctional Facility,XX,XX,,6,Designated,04/08/2026
 2026-04-08,updated,hpsa,DH,DH/6121808296,6121808296,CF-Jefferson Correctional Institution,Correctional Facility,FL,FL,"Jefferson County, FL",3,Designated,04/08/2026
-2026-04-08,updated,hpsa,DH,DH/6122218303,6122218303,CF-Cross City Correctional Institution/East Unit,Correctional Facility,FL,FL,,15,Designated,04/08/2026
+2026-04-08,updated,hpsa,DH,DH/6122218303,6122218303,CF-Cross City Correctional Institution/East Unit,Correctional Facility,XX,XX,,15,Designated,04/08/2026
 2026-04-08,updated,hpsa,DH,DH/6122500736,6122500736,CF-Graceville Correctional Facility,Correctional Facility,FL,FL,"Jackson County, FL",3,Designated,04/08/2026
 2026-04-08,updated,hpsa,DH,DH/6123187636,6123187636,CF-Gadsden Re-Entry Center,Correctional Facility,FL,FL,"Gadsden County, FL",12,Designated,04/08/2026
 2026-04-08,updated,hpsa,DH,DH/6123349518,6123349518,CF-Lawtey Correctional Institution,Correctional Facility,FL,FL,"Bradford County, FL",3,Designated,04/08/2026
-2026-04-08,updated,hpsa,DH,DH/6124712065,6124712065,CF-Hamilton Correctional Institution/Annex,Correctional Facility,FL,FL,,6,Designated,04/08/2026
-2026-04-08,updated,hpsa,DH,DH/6124898242,6124898242,CF-Jackson Correctional Institution/Work Camp,Correctional Facility,FL,FL,,3,Designated,04/08/2026
+2026-04-08,updated,hpsa,DH,DH/6124712065,6124712065,CF-Hamilton Correctional Institution/Annex,Correctional Facility,XX,XX,,6,Designated,04/08/2026
+2026-04-08,updated,hpsa,DH,DH/6124898242,6124898242,CF-Jackson Correctional Institution/Work Camp,Correctional Facility,XX,XX,,3,Designated,04/08/2026
 2026-04-08,designated,hpsa,DH,DH/6126848080,6126848080,CF-Baker Work Camp,Correctional Facility,FL,FL,"Baker County, FL",12,Designated,04/08/2026
 2026-04-08,updated,hpsa,DH,DH/6126848080,6126848080,CF-Baker Work Camp,Correctional Facility,FL,FL,"Baker County, FL",12,Designated,04/08/2026
-2026-04-08,updated,hpsa,DH,DH/6128236912,6128236912,CF-Franklin Correctional Institution/Work Camp,Correctional Facility,FL,FL,,3,Designated,04/08/2026
-2026-04-08,updated,hpsa,DH,DH/6129552143,6129552143,CF- Northwest Florida Reception Center/Annex,Correctional Facility,FL,FL,,3,Designated,04/08/2026
+2026-04-08,updated,hpsa,DH,DH/6128236912,6128236912,CF-Franklin Correctional Institution/Work Camp,Correctional Facility,XX,XX,,3,Designated,04/08/2026
+2026-04-08,updated,hpsa,DH,DH/6129552143,6129552143,CF- Northwest Florida Reception Center/Annex,Correctional Facility,XX,XX,,3,Designated,04/08/2026
 2026-04-08,updated,hpsa,DH,DH/6151924028,6151924028,LI-Hawaii County,HPSA Population,HI,HI,"Hawaii County, HI",16,Designated,04/08/2026
 2026-04-08,updated,hpsa,DH,DH/6154988207,6154988207,ME - Hawaii County,HPSA Population,HI,HI,"Hawaii County, HI",14,Proposed For Withdrawal,04/08/2026
 2026-04-08,updated,hpsa,DH,DH/6174241054,6174241054,CF-Big Muddy River Correctional Center,Correctional Facility,IL,IL,"Jefferson County, IL",12,Designated,04/08/2026
@@ -5748,20 +5748,20 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-04-08,updated,hpsa,MH,MH/7122562619,7122562619,CF-Baker Re-Entry Center,Correctional Facility,FL,FL,"Baker County, FL",21,Designated,04/08/2026
 2026-04-08,designated,hpsa,MH,MH/7122641575,7122641575,CF-Baker Work Camp,Correctional Facility,FL,FL,"Baker County, FL",21,Designated,04/08/2026
 2026-04-08,updated,hpsa,MH,MH/7122641575,7122641575,CF-Baker Work Camp,Correctional Facility,FL,FL,"Baker County, FL",21,Designated,04/08/2026
-2026-04-08,updated,hpsa,MH,MH/7122649710,7122649710,CF-Franklin Correctional Institution/Work Camp,Correctional Facility,FL,FL,,21,Designated,04/08/2026
+2026-04-08,updated,hpsa,MH,MH/7122649710,7122649710,CF-Franklin Correctional Institution/Work Camp,Correctional Facility,XX,XX,,21,Designated,04/08/2026
 2026-04-08,updated,hpsa,MH,MH/7124013635,7124013635,CF-Gadsden Re-Entry Center,Correctional Facility,FL,FL,"Gadsden County, FL",18,Designated,04/08/2026
 2026-04-08,designated,hpsa,MH,MH/7124517197,7124517197,CF-Lake City Correctional Facility,Correctional Facility,FL,FL,"Columbia County, FL",21,Designated,04/08/2026
 2026-04-08,updated,hpsa,MH,MH/7124517197,7124517197,CF-Lake City Correctional Facility,Correctional Facility,FL,FL,"Columbia County, FL",21,Designated,04/08/2026
 2026-04-08,updated,hpsa,MH,MH/7124942709,7124942709,South Florida Reception Center,Correctional Facility,FL,FL,"Miami-Dade County, FL",6,Proposed For Withdrawal,04/08/2026
 2026-04-08,updated,hpsa,MH,MH/7126569297,7126569297,CF-Florida State Prison,Correctional Facility,FL,FL,"Bradford County, FL",3,Designated,04/08/2026
-2026-04-08,updated,hpsa,MH,MH/7127071588,7127071588,CF-Cross City Correctional Institution/East Unit,Correctional Facility,FL,FL,,21,Designated,04/08/2026
-2026-04-08,updated,hpsa,MH,MH/7127360951,7127360951,CF-Gulf Correctional Institution/Annex/Work Camp,Correctional Facility,FL,FL,,21,Designated,04/08/2026
-2026-04-08,updated,hpsa,MH,MH/7127630473,7127630473,CF-Hamilton Correctional Institution/Annex,Correctional Facility,FL,FL,,21,Designated,04/08/2026
+2026-04-08,updated,hpsa,MH,MH/7127071588,7127071588,CF-Cross City Correctional Institution/East Unit,Correctional Facility,XX,XX,,21,Designated,04/08/2026
+2026-04-08,updated,hpsa,MH,MH/7127360951,7127360951,CF-Gulf Correctional Institution/Annex/Work Camp,Correctional Facility,XX,XX,,21,Designated,04/08/2026
+2026-04-08,updated,hpsa,MH,MH/7127630473,7127630473,CF-Hamilton Correctional Institution/Annex,Correctional Facility,XX,XX,,21,Designated,04/08/2026
 2026-04-08,updated,hpsa,MH,MH/7127866109,7127866109,CF- Hernando Correctional Institution,Correctional Facility,FL,FL,"Hernando County, FL",12,Designated,04/08/2026
-2026-04-08,updated,hpsa,MH,MH/7128328967,7128328967,CF-Jackson Correctional Institution/Work Camp,Correctional Facility,FL,FL,,21,Designated,04/08/2026
+2026-04-08,updated,hpsa,MH,MH/7128328967,7128328967,CF-Jackson Correctional Institution/Work Camp,Correctional Facility,XX,XX,,21,Designated,04/08/2026
 2026-04-08,updated,hpsa,MH,MH/7128550004,7128550004,CF-Lawtey Correctional Institution,Correctional Facility,FL,FL,"Bradford County, FL",12,Designated,04/08/2026
-2026-04-08,updated,hpsa,MH,MH/7129110303,7129110303,CF-Northwest Florida Reception Center/Annex,Correctional Facility,FL,FL,,21,Designated,04/08/2026
-2026-04-08,updated,hpsa,MH,MH/7129622740,7129622740,CF-Tomoka Correctional Institution/Work Camp,Correctional Facility,FL,FL,,12,Designated,04/08/2026
+2026-04-08,updated,hpsa,MH,MH/7129110303,7129110303,CF-Northwest Florida Reception Center/Annex,Correctional Facility,XX,XX,,21,Designated,04/08/2026
+2026-04-08,updated,hpsa,MH,MH/7129622740,7129622740,CF-Tomoka Correctional Institution/Work Camp,Correctional Facility,XX,XX,,12,Designated,04/08/2026
 2026-04-08,updated,hpsa,MH,MH/7176704200,7176704200,Big Muddy River Correctional Center,Correctional Facility,IL,IL,"Jefferson County, IL",21,Designated,04/08/2026
 2026-04-08,designated,hpsa,MH,MH/7282186569,7282186569,LI-MHCA 8,HPSA Population,MS,MS,"Copiah County, MS;Lincoln County, MS;Madison County, MS;Rankin County, MS;Simpson County, MS",17,Designated,04/08/2026
 2026-04-08,updated,hpsa,MH,MH/7282186569,7282186569,LI-MHCA 8,HPSA Population,MS,MS,"Copiah County, MS;Lincoln County, MS;Madison County, MS;Rankin County, MS;Simpson County, MS",17,Designated,04/08/2026
@@ -5780,19 +5780,19 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-04-08,updated,hpsa,MH,MH/7558499148,7558499148,CF-Prairie Du Chien Correctional Institution,Correctional Facility,WI,WI,"Crawford County, WI",21,Designated,04/08/2026
 2026-04-08,designated,hpsa,PC,PC/1024303590,1024303590,ME-Chugach Census Area,HPSA Population,AK,AK,"Chugach Census Area, AK;Copper River Census Area, AK",13,Designated,04/08/2026
 2026-04-08,updated,hpsa,PC,PC/1024303590,1024303590,ME-Chugach Census Area,HPSA Population,AK,AK,"Chugach Census Area, AK;Copper River Census Area, AK",13,Designated,04/08/2026
-2026-04-08,updated,hpsa,PC,PC/1121227868,1121227868,CF-Franklin Correctional Institution/Work Camp,Correctional Facility,FL,FL,,6,Designated,04/08/2026
+2026-04-08,updated,hpsa,PC,PC/1121227868,1121227868,CF-Franklin Correctional Institution/Work Camp,Correctional Facility,XX,XX,,6,Designated,04/08/2026
 2026-04-08,updated,hpsa,PC,PC/1121385499,1121385499,CF-Baker Re-Entry Center,Correctional Facility,FL,FL,"Baker County, FL",21,Designated,04/08/2026
-2026-04-08,updated,hpsa,PC,PC/1122662237,1122662237,CF-Hamilton Correctional Institution/Annex,Correctional Facility,FL,FL,,18,Designated,04/08/2026
+2026-04-08,updated,hpsa,PC,PC/1122662237,1122662237,CF-Hamilton Correctional Institution/Annex,Correctional Facility,XX,XX,,18,Designated,04/08/2026
 2026-04-08,designated,hpsa,PC,PC/1123096125,1123096125,CF-Baker Work Camp,Correctional Facility,FL,FL,"Baker County, FL",21,Designated,04/08/2026
 2026-04-08,updated,hpsa,PC,PC/1123096125,1123096125,CF-Baker Work Camp,Correctional Facility,FL,FL,"Baker County, FL",21,Designated,04/08/2026
-2026-04-08,updated,hpsa,PC,PC/1123226074,1123226074,CF-Jackson Correctional Institution/Work Camp,Correctional Facility,FL,FL,,12,Designated,04/08/2026
+2026-04-08,updated,hpsa,PC,PC/1123226074,1123226074,CF-Jackson Correctional Institution/Work Camp,Correctional Facility,XX,XX,,12,Designated,04/08/2026
 2026-04-08,updated,hpsa,PC,PC/1124195747,1124195747,CF-Hernando Correctional Institution,Correctional Facility,FL,FL,"Hernando County, FL",12,Designated,04/08/2026
 2026-04-08,updated,hpsa,PC,PC/1125113408,1125113408,CF-Graceville Correctional Facility,Correctional Facility,FL,FL,"Jackson County, FL",6,Designated,04/08/2026
 2026-04-08,updated,hpsa,PC,PC/1125232812,1125232812,CF-Gadsden Re-Entry Center,Correctional Facility,FL,FL,"Gadsden County, FL",21,Designated,04/08/2026
-2026-04-08,updated,hpsa,PC,PC/1126799536,1126799536,CF-Northwest Florida Reception Center/Annex,Correctional Facility,FL,FL,,12,Designated,04/08/2026
-2026-04-08,updated,hpsa,PC,PC/1129003724,1129003724,CF-Cross City Correctional Institution/East Unit,Correctional Facility,FL,FL,,15,Designated,04/08/2026
+2026-04-08,updated,hpsa,PC,PC/1126799536,1126799536,CF-Northwest Florida Reception Center/Annex,Correctional Facility,XX,XX,,12,Designated,04/08/2026
+2026-04-08,updated,hpsa,PC,PC/1129003724,1129003724,CF-Cross City Correctional Institution/East Unit,Correctional Facility,XX,XX,,15,Designated,04/08/2026
 2026-04-08,updated,hpsa,PC,PC/1129328117,1129328117,CF-Jefferson Correctional Institution,Correctional Facility,FL,FL,"Jefferson County, FL",12,Designated,04/08/2026
-2026-04-08,updated,hpsa,PC,PC/1129409381,1129409381,CF-Tomoka Correctional Institution/Work Camp,Correctional Facility,FL,FL,,6,Designated,04/08/2026
+2026-04-08,updated,hpsa,PC,PC/1129409381,1129409381,CF-Tomoka Correctional Institution/Work Camp,Correctional Facility,XX,XX,,6,Designated,04/08/2026
 2026-04-08,updated,hpsa,PC,PC/1129708498,1129708498,CF-Florida State Prison,Correctional Facility,FL,FL,"Bradford County, FL",9,Designated,04/08/2026
 2026-04-08,updated,hpsa,PC,PC/1129911430,1129911430,CF-Lawtey Correctional Institution,Correctional Facility,FL,FL,"Bradford County, FL",18,Designated,04/08/2026
 2026-04-08,updated,hpsa,PC,PC/1179372761,1179372761,Big Muddy River Correctional Center,Correctional Facility,IL,IL,"Jefferson County, IL",3,Designated,04/08/2026
@@ -5815,9 +5815,9 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-04-07,withdrawn,hpsa,DH,DH/6065269676,6065269676,"JAMES OOI, MD",Rural Health Clinic,CA,CA,"Tehama County, CA",13,Withdrawn,04/07/2026
 2026-04-07,updated,hpsa,DH,DH/6067133836,6067133836,ADVENTIST HEALTH CLEARLAKE,Rural Health Clinic,CA,CA,"Lake County, CA",17,Withdrawn,04/07/2026
 2026-04-07,withdrawn,hpsa,DH,DH/6067133836,6067133836,ADVENTIST HEALTH CLEARLAKE,Rural Health Clinic,CA,CA,"Lake County, CA",17,Withdrawn,04/07/2026
-2026-04-07,updated,hpsa,DH,DH/6124974309,6124974309,CF-Century Correctional Institution/Work Camp,Correctional Facility,FL,FL,,3,Designated,04/07/2026
+2026-04-07,updated,hpsa,DH,DH/6124974309,6124974309,CF-Century Correctional Institution/Work Camp,Correctional Facility,XX,XX,,3,Designated,04/07/2026
 2026-04-07,updated,hpsa,DH,DH/6125076253,6125076253,CF-Dade Correctional Institution,Correctional Facility,FL,FL,"Miami-Dade County, FL",3,Designated,04/07/2026
-2026-04-07,updated,hpsa,DH,DH/6128319797,6128319797,CF-Walton Correctional Institution/Work Camp,Correctional Facility,FL,FL,,3,Designated,04/07/2026
+2026-04-07,updated,hpsa,DH,DH/6128319797,6128319797,CF-Walton Correctional Institution/Work Camp,Correctional Facility,XX,XX,,3,Designated,04/07/2026
 2026-04-07,updated,hpsa,DH,DH/6135020614,6135020614,CF-Lee Arrendale State Prison,Correctional Facility,GA,GA,"Habersham County, GA",12,Designated,04/07/2026
 2026-04-07,updated,hpsa,DH,DH/6183307236,6183307236,GOOD SAMARITAN HOSPITAL PHYSICIAN SERVICES INC,Rural Health Clinic,IN,IN,"Pike County, IN",15,Withdrawn,04/07/2026
 2026-04-07,withdrawn,hpsa,DH,DH/6183307236,6183307236,GOOD SAMARITAN HOSPITAL PHYSICIAN SERVICES INC,Rural Health Clinic,IN,IN,"Pike County, IN",15,Withdrawn,04/07/2026
@@ -5919,9 +5919,9 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-04-07,withdrawn,hpsa,MH,MH/7064718183,7064718183,ADVENTIST HEALTH CLEARLAKE,Rural Health Clinic,CA,CA,"Lake County, CA",17,Withdrawn,04/07/2026
 2026-04-07,updated,hpsa,MH,MH/7069813653,7069813653,"JAMES OOI, MD",Rural Health Clinic,CA,CA,"Tehama County, CA",17,Withdrawn,04/07/2026
 2026-04-07,withdrawn,hpsa,MH,MH/7069813653,7069813653,"JAMES OOI, MD",Rural Health Clinic,CA,CA,"Tehama County, CA",17,Withdrawn,04/07/2026
-2026-04-07,updated,hpsa,MH,MH/7122959861,7122959861,CF-Century Correctional Institution/Work Camp,Correctional Facility,FL,FL,,12,Designated,04/07/2026
+2026-04-07,updated,hpsa,MH,MH/7122959861,7122959861,CF-Century Correctional Institution/Work Camp,Correctional Facility,XX,XX,,12,Designated,04/07/2026
 2026-04-07,updated,hpsa,MH,MH/7124341844,7124341844,CF-Dade Correctional Institution,Correctional Facility,FL,FL,"Miami-Dade County, FL",6,Designated,04/07/2026
-2026-04-07,updated,hpsa,MH,MH/7124430678,7124430678,CF-Walton Correctional Institution/Work Camp,Correctional Facility,FL,FL,,21,Designated,04/07/2026
+2026-04-07,updated,hpsa,MH,MH/7124430678,7124430678,CF-Walton Correctional Institution/Work Camp,Correctional Facility,XX,XX,,21,Designated,04/07/2026
 2026-04-07,updated,hpsa,MH,MH/7138642355,7138642355,CF-Lee Arrendale State Prison,Correctional Facility,GA,GA,"Habersham County, GA",3,Designated,04/07/2026
 2026-04-07,updated,hpsa,MH,MH/7186746628,7186746628,GOOD SAMARITAN HOSPITAL PHYSICIAN SERVICES INC,Rural Health Clinic,IN,IN,"Pike County, IN",16,Withdrawn,04/07/2026
 2026-04-07,withdrawn,hpsa,MH,MH/7186746628,7186746628,GOOD SAMARITAN HOSPITAL PHYSICIAN SERVICES INC,Rural Health Clinic,IN,IN,"Pike County, IN",16,Withdrawn,04/07/2026
@@ -6014,8 +6014,8 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-04-07,withdrawn,hpsa,PC,PC/1064724162,1064724162,ADVENTIST HEALTH CLEARLAKE,Rural Health Clinic,CA,CA,"Lake County, CA",17,Withdrawn,04/07/2026
 2026-04-07,designated,hpsa,PC,PC/1065328003,1065328003,LI-MSSA 105-King City/San Lucas,HPSA Population,CA,CA,"Monterey County, CA",12,Designated,04/07/2026
 2026-04-07,updated,hpsa,PC,PC/1065328003,1065328003,LI-MSSA 105-King City/San Lucas,HPSA Population,CA,CA,"Monterey County, CA",12,Designated,04/07/2026
-2026-04-07,updated,hpsa,PC,PC/1121275699,1121275699,CF-Walton Correctional Institution/Work Camp,Correctional Facility,FL,FL,,12,Designated,04/07/2026
-2026-04-07,updated,hpsa,PC,PC/1121831639,1121831639,CF-Century Correctional Institution/Work Camp,Correctional Facility,FL,FL,,12,Designated,04/07/2026
+2026-04-07,updated,hpsa,PC,PC/1121275699,1121275699,CF-Walton Correctional Institution/Work Camp,Correctional Facility,XX,XX,,12,Designated,04/07/2026
+2026-04-07,updated,hpsa,PC,PC/1121831639,1121831639,CF-Century Correctional Institution/Work Camp,Correctional Facility,XX,XX,,12,Designated,04/07/2026
 2026-04-07,designated,hpsa,PC,PC/1132013858,1132013858,LI-Lincoln County,HPSA Population,GA,GA,"Lincoln County, GA",17,Designated,04/07/2026
 2026-04-07,updated,hpsa,PC,PC/1132013858,1132013858,LI-Lincoln County,HPSA Population,GA,GA,"Lincoln County, GA",17,Designated,04/07/2026
 2026-04-07,updated,hpsa,PC,PC/1132314624,1132314624,CF-Lee Arrendale State Prison,Correctional Facility,GA,GA,"Habersham County, GA",3,Designated,04/07/2026
@@ -6399,7 +6399,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-03-31,updated,hpsa,DH,DH/6125115268,6125115268,CF-Apalachee Correctional Institution,Correctional Facility,FL,FL,"Jackson County, FL",3,Designated,03/31/2026
 2026-03-31,designated,hpsa,DH,DH/6125205694,6125205694,Wakulla County,HPSA Geographic,FL,FL,"Wakulla County, FL",10,Designated,03/31/2026
 2026-03-31,updated,hpsa,DH,DH/6125205694,6125205694,Wakulla County,HPSA Geographic,FL,FL,"Wakulla County, FL",10,Designated,03/31/2026
-2026-03-31,updated,hpsa,DH,DH/6127425668,6127425668,CF-Desoto Correctional Institution Annex/Work Camp,Correctional Facility,FL,FL,,6,Designated,03/31/2026
+2026-03-31,updated,hpsa,DH,DH/6127425668,6127425668,CF-Desoto Correctional Institution Annex/Work Camp,Correctional Facility,XX,XX,,6,Designated,03/31/2026
 2026-03-31,updated,hpsa,DH,DH/6128705247,6128705247,LI-Columbia County,HPSA Population,FL,FL,"Columbia County, FL",18,Designated,03/31/2026
 2026-03-31,updated,hpsa,DH,DH/6129480283,6129480283,LI/MFW-Hardee County,HPSA Population,FL,FL,"Hardee County, FL",14,Designated,03/31/2026
 2026-03-31,designated,hpsa,DH,DH/6155238010,6155238010,CF-Womens Community Correctional Center,Correctional Facility,HI,HI,"Honolulu County, HI",6,Designated,03/31/2026
@@ -6578,7 +6578,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-03-30,updated,hpsa,DH,DH/6729997281,6729997281,"Centro De Salud De Lares, Inc",Federally Qualified Health Center,PR,PR,"Lares Municipio, PR",23,Designated,03/30/2026
 2026-03-30,updated,hpsa,DH,DH/6729997283,6729997283,Migrant Health Center Western Region Inc,Federally Qualified Health Center,PR,PR,"Mayaguez Municipio, PR",25,Designated,03/30/2026
 2026-03-30,updated,hpsa,DH,DH/6729997286,6729997286,"Hpm Foundation, Inc",Federally Qualified Health Center,PR,PR,"San Juan Municipio, PR",23,Designated,03/30/2026
-2026-03-30,updated,hpsa,DH,DH/6729997288,6729997288,Sanos Corp,Federally Qualified Health Center,PR,PR,,23,Designated,03/30/2026
+2026-03-30,updated,hpsa,DH,DH/6729997288,6729997288,Sanos Corp,Federally Qualified Health Center,XX,XX,,23,Designated,03/30/2026
 2026-03-30,updated,hpsa,MH,MH/701999010A,701999010A,"Christ Health Center, Inc.",Federally Qualified Health Center,AL,AL,"Jefferson County, AL",20,Designated,03/30/2026
 2026-03-30,updated,hpsa,MH,MH/7019990134,7019990134,Whatley Health Services Inc,Federally Qualified Health Center,AL,AL,"Tuscaloosa County, AL",21,Designated,03/30/2026
 2026-03-30,updated,hpsa,MH,MH/7029990230,7029990230,Dena Nena Henash,Federally Qualified Health Center,AK,AK,"Fairbanks North Star Borough, AK",17,Designated,03/30/2026
@@ -6632,7 +6632,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-03-30,updated,hpsa,MH,MH/7729997237,7729997237,Migrant Health Center Western Region Inc,Federally Qualified Health Center,PR,PR,"Mayaguez Municipio, PR",21,Designated,03/30/2026
 2026-03-30,updated,hpsa,MH,MH/7729997242,7729997242,"Centro De Salud De Lares, Inc",Federally Qualified Health Center,PR,PR,"Lares Municipio, PR",21,Designated,03/30/2026
 2026-03-30,updated,hpsa,MH,MH/7729997247,7729997247,"Hpm Foundation, Inc",Federally Qualified Health Center,PR,PR,"San Juan Municipio, PR",15,Designated,03/30/2026
-2026-03-30,updated,hpsa,MH,MH/772999724A,772999724A,Sanos Corp,Federally Qualified Health Center,PR,PR,,18,Designated,03/30/2026
+2026-03-30,updated,hpsa,MH,MH/772999724A,772999724A,Sanos Corp,Federally Qualified Health Center,XX,XX,,18,Designated,03/30/2026
 2026-03-30,updated,hpsa,PC,PC/101999010B,101999010B,"Christ Health Center, Inc.",Federally Qualified Health Center,AL,AL,"Jefferson County, AL",19,Designated,03/30/2026
 2026-03-30,updated,hpsa,PC,PC/101999011H,101999011H,Whatley Health Services Inc,Federally Qualified Health Center,AL,AL,"Tuscaloosa County, AL",22,Designated,03/30/2026
 2026-03-30,updated,hpsa,PC,PC/1029990227,1029990227,Southeast Alaska Regional Health Consortium,Federally Qualified Health Center,AK,AK,"Juneau Borough, AK",9,Designated,03/30/2026
@@ -6686,7 +6686,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-03-30,updated,hpsa,PC,PC/1729997297,1729997297,Migrant Health Center Western Region Inc,Federally Qualified Health Center,PR,PR,"Mayaguez Municipio, PR",13,Designated,03/30/2026
 2026-03-30,updated,hpsa,PC,PC/1729997299,1729997299,"Hpm Foundation, Inc",Federally Qualified Health Center,PR,PR,"San Juan Municipio, PR",12,Designated,03/30/2026
 2026-03-30,updated,hpsa,PC,PC/17299972A1,17299972A1,Corporacion De Servicios De Salud Y Medicina Avanzada,Federally Qualified Health Center,PR,PR,"Cidra Municipio, PR",13,Designated,03/30/2026
-2026-03-30,updated,hpsa,PC,PC/17299972A4,17299972A4,Sanos Corp,Federally Qualified Health Center,PR,PR,,13,Designated,03/30/2026
+2026-03-30,updated,hpsa,PC,PC/17299972A4,17299972A4,Sanos Corp,Federally Qualified Health Center,XX,XX,,13,Designated,03/30/2026
 2026-03-27,designated,hpsa,DH,DH/6042851694,6042851694,Corona de Tucson,HPSA Geographic,AZ,AZ,"Pima County, AZ",15,Designated,03/27/2026
 2026-03-27,updated,hpsa,DH,DH/6042851694,6042851694,Corona de Tucson,HPSA Geographic,AZ,AZ,"Pima County, AZ",15,Designated,03/27/2026
 2026-03-27,designated,hpsa,DH,DH/6049704708,6049704708,Saddlebrooke/Oracle,HPSA Geographic,AZ,AZ,"Pinal County, AZ",12,Designated,03/27/2026
@@ -6702,9 +6702,9 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-03-27,updated,hpsa,DH,DH/6275875045,6275875045,LI-Wadena County,HPSA Population,MN,MN,"Wadena County, MN",8,Designated,03/27/2026
 2026-03-27,designated,hpsa,MH,MH/7121811214,7121811214,CF-Gadsden Correctional Facility,Correctional Facility,FL,FL,"Gadsden County, FL",15,Designated,03/27/2026
 2026-03-27,updated,hpsa,MH,MH/7121811214,7121811214,CF-Gadsden Correctional Facility,Correctional Facility,FL,FL,"Gadsden County, FL",15,Designated,03/27/2026
-2026-03-27,updated,hpsa,MH,MH/7121830723,7121830723,CF-Desoto Correctional Institution Annex/Work Camp,Correctional Facility,FL,FL,,18,Designated,03/27/2026
+2026-03-27,updated,hpsa,MH,MH/7121830723,7121830723,CF-Desoto Correctional Institution Annex/Work Camp,Correctional Facility,XX,XX,,18,Designated,03/27/2026
 2026-03-27,updated,hpsa,MH,MH/7126330254,7126330254,CF-Apalachee Correctional Institution,Correctional Facility,FL,FL,"Jackson County, FL",21,Designated,03/27/2026
-2026-03-27,updated,hpsa,MH,MH/7126880479,7126880479,CF-Lancaster Correctional Institution/Work Camp,Correctional Facility,FL,FL,,12,Designated,03/27/2026
+2026-03-27,updated,hpsa,MH,MH/7126880479,7126880479,CF-Lancaster Correctional Institution/Work Camp,Correctional Facility,XX,XX,,12,Designated,03/27/2026
 2026-03-27,designated,hpsa,MH,MH/7201666285,7201666285,Ottawa County,HPSA Geographic,KS,KS,"Ottawa County, KS",12,Designated,03/27/2026
 2026-03-27,updated,hpsa,MH,MH/7201666285,7201666285,Ottawa County,HPSA Geographic,KS,KS,"Ottawa County, KS",12,Designated,03/27/2026
 2026-03-27,designated,hpsa,MH,MH/7206304539,7206304539,Dickinson County,HPSA Geographic,KS,KS,"Dickinson County, KS",17,Designated,03/27/2026
@@ -6983,7 +6983,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-03-25,designated,hpsa,PC,PC/1011062915,1011062915,LI-Covington County,HPSA Population,AL,AL,"Covington County, AL",15,Designated,03/25/2026
 2026-03-25,updated,hpsa,PC,PC/1011062915,1011062915,LI-Covington County,HPSA Population,AL,AL,"Covington County, AL",15,Designated,03/25/2026
 2026-03-25,updated,hpsa,PC,PC/1013532643,1013532643,LI- Covington County,HPSA Population,AL,AL,"Covington County, AL",15,Proposed For Withdrawal,03/25/2026
-2026-03-25,updated,hpsa,PC,PC/1126918035,1126918035,CF-DeSoto Correctional Institution Annex/Work Camp,Correctional Facility,FL,FL,,12,Designated,03/25/2026
+2026-03-25,updated,hpsa,PC,PC/1126918035,1126918035,CF-DeSoto Correctional Institution Annex/Work Camp,Correctional Facility,XX,XX,,12,Designated,03/25/2026
 2026-03-25,designated,hpsa,PC,PC/1129687995,1129687995,LI-Hernando County,HPSA Population,FL,FL,"Hernando County, FL",12,Designated,03/25/2026
 2026-03-25,updated,hpsa,PC,PC/1129687995,1129687995,LI-Hernando County,HPSA Population,FL,FL,"Hernando County, FL",12,Designated,03/25/2026
 2026-03-25,designated,hpsa,PC,PC/1137387604,1137387604,LI-Johnson County,HPSA Population,GA,GA,"Johnson County, GA",18,Designated,03/25/2026
@@ -7047,7 +7047,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-03-24,designated,hpsa,PC,PC/1126263213,1126263213,CF-Gadsden Correctional Facility,Correctional Facility,FL,FL,"Gadsden County, FL",12,Designated,03/24/2026
 2026-03-24,updated,hpsa,PC,PC/1126263213,1126263213,CF-Gadsden Correctional Facility,Correctional Facility,FL,FL,"Gadsden County, FL",12,Designated,03/24/2026
 2026-03-24,updated,hpsa,PC,PC/1127039611,1127039611,CF-Hardee Correctional Institution &amp; Work Camp,Correctional Facility,FL,FL,"Hardee County, FL",12,Designated,03/24/2026
-2026-03-24,updated,hpsa,PC,PC/1127855430,1127855430,CF-Lancaster Correctional Institution &amp; Work Camp,Correctional Facility,FL,FL,,18,Designated,03/24/2026
+2026-03-24,updated,hpsa,PC,PC/1127855430,1127855430,CF-Lancaster Correctional Institution &amp; Work Camp,Correctional Facility,XX,XX,,18,Designated,03/24/2026
 2026-03-24,designated,hpsa,PC,PC/1238123481,1238123481,LI-Milbridge,HPSA Population,ME,ME,"Hancock County, ME;Washington County, ME",14,Designated,03/24/2026
 2026-03-24,updated,hpsa,PC,PC/1238123481,1238123481,LI-Milbridge,HPSA Population,ME,ME,"Hancock County, ME;Washington County, ME",14,Designated,03/24/2026
 2026-03-24,designated,hpsa,PC,PC/1364361890,1364361890,LI-Yates County,HPSA Population,NY,NY,"Yates County, NY",15,Proposed For Withdrawal,03/24/2026
@@ -7060,9 +7060,9 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-03-19,designated,hpsa,DH,DH/6067227240,6067227240,LI-MSSA 159 - Campo,HPSA Population,CA,CA,"San Diego County, CA",17,Designated,03/19/2026
 2026-03-19,updated,hpsa,DH,DH/6067227240,6067227240,LI-MSSA 159 - Campo,HPSA Population,CA,CA,"San Diego County, CA",17,Designated,03/19/2026
 2026-03-19,updated,hpsa,DH,DH/6123371410,6123371410,CF-Putnam Correctional Institution,Correctional Facility,FL,FL,"Putnam County, FL",6,Designated,03/19/2026
-2026-03-19,updated,hpsa,DH,DH/6123777870,6123777870,CF-Suwannee Correctional Institution/Annex,Correctional Facility,FL,FL,,3,Designated,03/19/2026
+2026-03-19,updated,hpsa,DH,DH/6123777870,6123777870,CF-Suwannee Correctional Institution/Annex,Correctional Facility,XX,XX,,3,Designated,03/19/2026
 2026-03-19,updated,hpsa,DH,DH/6124991972,6124991972,CF-Holmes Correctional Institution,Correctional Facility,FL,FL,"Holmes County, FL",6,Designated,03/19/2026
-2026-03-19,updated,hpsa,DH,DH/6126123802,6126123802,CF-Columbia Correctional Institution/Annex,Correctional Facility,FL,FL,,3,Designated,03/19/2026
+2026-03-19,updated,hpsa,DH,DH/6126123802,6126123802,CF-Columbia Correctional Institution/Annex,Correctional Facility,XX,XX,,3,Designated,03/19/2026
 2026-03-19,updated,hpsa,DH,DH/6126962315,6126962315,CF-Charlotte Correctional Institution,Correctional Facility,FL,FL,"Charlotte County, FL",3,Designated,03/19/2026
 2026-03-19,updated,hpsa,DH,DH/6129860972,6129860972,CF-Mayo Correctional Institution Annex,Correctional Facility,FL,FL,"Lafayette County, FL",3,Designated,03/19/2026
 2026-03-19,updated,hpsa,DH,DH/6139790630,6139790630,CF-Rogers State Prison,Correctional Facility,GA,GA,"Toombs County, GA",3,Designated,03/19/2026
@@ -7076,12 +7076,12 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-03-19,updated,hpsa,DH,DH/6358741407,6358741407,LI-Valencia County,HPSA Population,NM,NM,"Valencia County, NM",17,Designated,03/19/2026
 2026-03-19,designated,hpsa,DH,DH/6359587218,6359587218,LI-McKinley County,HPSA Population,NM,NM,"McKinley County, NM",21,Designated,03/19/2026
 2026-03-19,updated,hpsa,DH,DH/6359587218,6359587218,LI-McKinley County,HPSA Population,NM,NM,"McKinley County, NM",21,Designated,03/19/2026
-2026-03-19,updated,hpsa,MH,MH/7125524521,7125524521,CF-Suwannee Correctional Institution/Annex,Correctional Facility,FL,FL,,15,Designated,03/19/2026
+2026-03-19,updated,hpsa,MH,MH/7125524521,7125524521,CF-Suwannee Correctional Institution/Annex,Correctional Facility,XX,XX,,15,Designated,03/19/2026
 2026-03-19,designated,hpsa,MH,MH/7125592046,7125592046,CF-Charlotte Correctional Institution,Correctional Facility,FL,FL,"Charlotte County, FL",3,Designated,03/19/2026
 2026-03-19,updated,hpsa,MH,MH/7125592046,7125592046,CF-Charlotte Correctional Institution,Correctional Facility,FL,FL,"Charlotte County, FL",3,Designated,03/19/2026
 2026-03-19,updated,hpsa,MH,MH/7127514071,7127514071,CF-Holmes Correctional Institution,Correctional Facility,FL,FL,"Holmes County, FL",21,Designated,03/19/2026
 2026-03-19,updated,hpsa,MH,MH/7128360308,7128360308,CF-Jefferson Correctional Institution,Correctional Facility,FL,FL,"Jefferson County, FL",24,Designated,03/19/2026
-2026-03-19,updated,hpsa,MH,MH/7129215028,7129215028,CF-Columbia Correctional Institution/Annex,Correctional Facility,FL,FL,,21,Designated,03/19/2026
+2026-03-19,updated,hpsa,MH,MH/7129215028,7129215028,CF-Columbia Correctional Institution/Annex,Correctional Facility,XX,XX,,21,Designated,03/19/2026
 2026-03-19,updated,hpsa,MH,MH/7129291814,7129291814,CF-Putnam Correctional Institution,Correctional Facility,FL,FL,"Putnam County, FL",12,Designated,03/19/2026
 2026-03-19,updated,hpsa,MH,MH/7129308076,7129308076,CF-Hardee Correctional Institution,Correctional Facility,FL,FL,"Hardee County, FL",21,Designated,03/19/2026
 2026-03-19,updated,hpsa,MH,MH/7135198556,7135198556,CF-Rogers State Prison,Correctional Facility,GA,GA,"Toombs County, GA",15,Designated,03/19/2026
@@ -7102,7 +7102,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-03-19,updated,hpsa,PC,PC/1067987323,1067987323,"MSSA 222 - Corning, Los Molinos, Tehama County",HPSA Geographic,CA,CA,"Tehama County, CA",12,Designated,03/19/2026
 2026-03-19,updated,hpsa,PC,PC/1121544318,1121544318,CF-Holmes Correctional Institution,Correctional Facility,FL,FL,"Holmes County, FL",12,Designated,03/19/2026
 2026-03-19,updated,hpsa,PC,PC/1123012099,1123012099,CF-Putnam Correctional Institution,Correctional Facility,FL,FL,"Putnam County, FL",6,Designated,03/19/2026
-2026-03-19,updated,hpsa,PC,PC/1125960164,1125960164,CF-Columbia Correctional Institution/Annex,Correctional Facility,FL,FL,,3,Designated,03/19/2026
+2026-03-19,updated,hpsa,PC,PC/1125960164,1125960164,CF-Columbia Correctional Institution/Annex,Correctional Facility,XX,XX,,3,Designated,03/19/2026
 2026-03-19,updated,hpsa,PC,PC/1127235204,1127235204,CF-Homestead Correctional Institution,Correctional Facility,FL,FL,"Miami-Dade County, FL",6,Designated,03/19/2026
 2026-03-19,updated,hpsa,PC,PC/1272546680,1272546680,NE Clay County,HPSA Geographic,MN,MN,"Clay County, MN",14,Designated,03/19/2026
 2026-03-19,updated,hpsa,PC,PC/1353809306,1353809306,Rio Arriba County,HPSA Geographic,NM,NM,"Rio Arriba County, NM",18,Designated,03/19/2026
@@ -7166,15 +7166,15 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-03-16,updated,mua,,1179913996,1179913996,Macon County MUA,Medically Underserved Area,IL,IL,"Macon County, IL",61.00,Designated,2026-03-16
 2026-03-13,updated,hpsa,DH,DH/6121248381,6121248381,CF-Central Florida Reception Center,Correctional Facility,FL,FL,"Orange County, FL",6,Designated,03/13/2026
 2026-03-13,updated,hpsa,DH,DH/6123422925,6123422925,CF-Calhoun Correctional Institution,Correctional Facility,FL,FL,"Calhoun County, FL",12,Designated,03/13/2026
-2026-03-13,updated,hpsa,DH,DH/6129987238,6129987238,CF-Everglades Correctional Institution/Reentry Center,Correctional Facility,FL,FL,,3,Designated,03/13/2026
+2026-03-13,updated,hpsa,DH,DH/6129987238,6129987238,CF-Everglades Correctional Institution/Reentry Center,Correctional Facility,XX,XX,,3,Designated,03/13/2026
 2026-03-13,updated,hpsa,DH,DH/6476619630,6476619630,LI-Davidson County,HPSA Population,TN,TN,"Davidson County, TN",11,Proposed For Withdrawal,03/13/2026
 2026-03-13,designated,hpsa,DH,DH/6478883600,6478883600,LI-Nashville,HPSA Population,TN,TN,"Davidson County, TN",13,Designated,03/13/2026
 2026-03-13,updated,hpsa,DH,DH/6478883600,6478883600,LI-Nashville,HPSA Population,TN,TN,"Davidson County, TN",13,Designated,03/13/2026
 2026-03-13,updated,hpsa,MH,MH/7121589405,7121589405,CF-Central Florida Reception Center,Correctional Facility,FL,FL,"Orange County, FL",12,Designated,03/13/2026
-2026-03-13,updated,hpsa,MH,MH/7122330856,7122330856,CF-Everglades Correctional Institution/Reentry Center,Correctional Facility,FL,FL,,12,Designated,03/13/2026
+2026-03-13,updated,hpsa,MH,MH/7122330856,7122330856,CF-Everglades Correctional Institution/Reentry Center,Correctional Facility,XX,XX,,12,Designated,03/13/2026
 2026-03-13,updated,hpsa,MH,MH/7124379821,7124379821,CF-Calhoun Correctional Institution,Correctional Facility,FL,FL,"Calhoun County, FL",21,Designated,03/13/2026
 2026-03-13,updated,hpsa,PC,PC/1122836924,1122836924,CF-Central Florida Reception Center,Correctional Facility,FL,FL,"Orange County, FL",6,Designated,03/13/2026
-2026-03-13,updated,hpsa,PC,PC/1124414968,1124414968,CF-Everglades Correctional Institution/Reentry Center,Correctional Facility,FL,FL,,6,Designated,03/13/2026
+2026-03-13,updated,hpsa,PC,PC/1124414968,1124414968,CF-Everglades Correctional Institution/Reentry Center,Correctional Facility,XX,XX,,6,Designated,03/13/2026
 2026-03-13,updated,hpsa,PC,PC/1126388099,1126388099,CF-Charlotte Correctional Institution,Correctional Facility,FL,FL,"Charlotte County, FL",3,Designated,03/13/2026
 2026-03-13,updated,hpsa,PC,PC/1128926656,1128926656,CF-Calhoun Correctional Institution,Correctional Facility,FL,FL,"Calhoun County, FL",3,Designated,03/13/2026
 2026-03-13,updated,hpsa,PC,PC/1132132601,1132132601,Terrell County,HPSA Geographic High Needs,GA,GA,"Terrell County, GA",13,Designated,03/13/2026
@@ -7539,7 +7539,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-03-05,designated,hpsa,DH,DH/6104940691,6104940691,ME - Kent County,HPSA Population,DE,DE,"Kent County, DE",13,Designated,03/05/2026
 2026-03-05,updated,hpsa,DH,DH/6104940691,6104940691,ME - Kent County,HPSA Population,DE,DE,"Kent County, DE",13,Designated,03/05/2026
 2026-03-05,updated,hpsa,DH,DH/6108044669,6108044669,LI - Kent County,HPSA Population,DE,DE,"Kent County, DE",15,Proposed For Withdrawal,03/05/2026
-2026-03-05,updated,hpsa,DH,DH/6129884501,6129884501,CF-Lancaster Correctional Institution/Work Camp,Correctional Facility,FL,FL,,6,Designated,03/05/2026
+2026-03-05,updated,hpsa,DH,DH/6129884501,6129884501,CF-Lancaster Correctional Institution/Work Camp,Correctional Facility,XX,XX,,6,Designated,03/05/2026
 2026-03-05,updated,hpsa,DH,DH/6171392988,6171392988,CF-Hill Correctional Center,Correctional Facility,IL,IL,"Knox County, IL",12,Designated,03/05/2026
 2026-03-05,updated,hpsa,DH,DH/6173384397,6173384397,CF-Graham Correctional Center,Correctional Facility,IL,IL,"Montgomery County, IL",12,Designated,03/05/2026
 2026-03-05,updated,hpsa,DH,DH/6174288825,6174288825,CF-Shawnee Correctional Center,Correctional Facility,IL,IL,"Johnson County, IL",6,Designated,03/05/2026
@@ -7600,7 +7600,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-03-05,updated,hpsa,PC,PC/1063988877,1063988877,CF-Ironwood State Prison,Correctional Facility,CA,CA,"Riverside County, CA",6,Designated,03/05/2026
 2026-03-05,updated,hpsa,PC,PC/1067415654,1067415654,CF-High Desert State Prison,Correctional Facility,CA,CA,"Lassen County, CA",12,Designated,03/05/2026
 2026-03-05,updated,hpsa,PC,PC/1122488760,1122488760,CF-Avon Park Correctional Institution/Work Camp,Correctional Facility,FL,FL,"Polk County, FL",6,Designated,03/05/2026
-2026-03-05,updated,hpsa,PC,PC/1122622639,1122622639,CF-Gulf Correctional Institution/Annex/Work Camp,Correctional Facility,FL,FL,,6,Designated,03/05/2026
+2026-03-05,updated,hpsa,PC,PC/1122622639,1122622639,CF-Gulf Correctional Institution/Annex/Work Camp,Correctional Facility,XX,XX,,6,Designated,03/05/2026
 2026-03-05,designated,hpsa,PC,PC/1134220494,1134220494,LI-Peach County,HPSA Population,GA,GA,"Peach County, GA",20,Designated,03/05/2026
 2026-03-05,updated,hpsa,PC,PC/1134220494,1134220494,LI-Peach County,HPSA Population,GA,GA,"Peach County, GA",20,Designated,03/05/2026
 2026-03-05,updated,hpsa,PC,PC/1172975627,1172975627,CF-Shawnee Correctional Center,Correctional Facility,IL,IL,"Johnson County, IL",3,Designated,03/05/2026
@@ -8236,7 +8236,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-02-20,designated,hpsa,DH,DH/6086898961,6086898961,LI-Phillips County,HPSA Population,CO,CO,"Phillips County, CO",10,Designated,02/20/2026
 2026-02-20,updated,hpsa,DH,DH/6086898961,6086898961,LI-Phillips County,HPSA Population,CO,CO,"Phillips County, CO",10,Designated,02/20/2026
 2026-02-20,updated,hpsa,DH,DH/6181385429,6181385429,CF-Indiana State Prison,Correctional Facility,IN,IN,"La Porte County, IN",3,Designated,02/20/2026
-2026-02-20,updated,hpsa,DH,DH/6187730942,6187730942,CF-Edinburgh Correctional Facility,Correctional Facility,IN,IN,,3,Designated,02/20/2026
+2026-02-20,updated,hpsa,DH,DH/6187730942,6187730942,CF-Edinburgh Correctional Facility,Correctional Facility,XX,XX,,3,Designated,02/20/2026
 2026-02-20,designated,hpsa,DH,DH/6193250433,6193250433,Pocahontas County,HPSA Geographic,IA,IA,"Pocahontas County, IA",10,Designated,02/20/2026
 2026-02-20,updated,hpsa,DH,DH/6193250433,6193250433,Pocahontas County,HPSA Geographic,IA,IA,"Pocahontas County, IA",10,Designated,02/20/2026
 2026-02-20,designated,hpsa,DH,DH/6195579237,6195579237,LI - Page County,HPSA Population,IA,IA,"Page County, IA",15,Designated,02/20/2026
@@ -8271,7 +8271,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-02-20,updated,hpsa,DH,DH/6539936091,6539936091,Mason County,HPSA Geographic,WA,WA,"Mason County, WA",11,Designated,02/20/2026
 2026-02-20,designated,hpsa,MH,MH/7069841393,7069841393,LI - Stanislaus County,HPSA Population,CA,CA,"Stanislaus County, CA",16,Designated,02/20/2026
 2026-02-20,updated,hpsa,MH,MH/7069841393,7069841393,LI - Stanislaus County,HPSA Population,CA,CA,"Stanislaus County, CA",16,Designated,02/20/2026
-2026-02-20,updated,hpsa,MH,MH/7181725198,7181725198,Edinburgh Correctional Facility,Correctional Facility,IN,IN,,6,Designated,02/20/2026
+2026-02-20,updated,hpsa,MH,MH/7181725198,7181725198,Edinburgh Correctional Facility,Correctional Facility,XX,XX,,6,Designated,02/20/2026
 2026-02-20,updated,hpsa,MH,MH/7184450606,7184450606,CF-Branchville Correctional Facility,Correctional Facility,IN,IN,"Perry County, IN",21,Designated,02/20/2026
 2026-02-20,updated,hpsa,MH,MH/7188672043,7188672043,CF-Indiana State Prison,Correctional Facility,IN,IN,"La Porte County, IN",15,Designated,02/20/2026
 2026-02-20,updated,hpsa,MH,MH/7211630093,7211630093,LI-Mercer County,HPSA Population,KY,KY,"Mercer County, KY",15,Proposed For Withdrawal,02/20/2026
@@ -8295,7 +8295,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-02-20,updated,hpsa,PC,PC/1166673507,1166673507,CF-Idaho Correctional Institution - Orofino (ICIO),Correctional Facility,ID,ID,"Clearwater County, ID",6,Designated,02/20/2026
 2026-02-20,updated,hpsa,PC,PC/1167774146,1167774146,LI - Shoshone County,HPSA Population,ID,ID,"Shoshone County, ID",15,Designated,02/20/2026
 2026-02-20,updated,hpsa,PC,PC/1181750453,1181750453,CF-Indiana State Prison,Correctional Facility,IN,IN,"La Porte County, IN",3,Designated,02/20/2026
-2026-02-20,updated,hpsa,PC,PC/1185158526,1185158526,CF-Edinburgh Correctional Facility,Correctional Facility,IN,IN,,6,Designated,02/20/2026
+2026-02-20,updated,hpsa,PC,PC/1185158526,1185158526,CF-Edinburgh Correctional Facility,Correctional Facility,XX,XX,,6,Designated,02/20/2026
 2026-02-20,updated,hpsa,PC,PC/1186597825,1186597825,CF-Madison Correctional Facility,Correctional Facility,IN,IN,"Jefferson County, IN",6,Designated,02/20/2026
 2026-02-20,updated,hpsa,PC,PC/1188239546,1188239546,Branchville Correctional Facility,Correctional Facility,IN,IN,"Perry County, IN",18,Designated,02/20/2026
 2026-02-20,updated,hpsa,PC,PC/1188438069,1188438069,CF-New Castle Correctional Facility,Correctional Facility,IN,IN,"Henry County, IN",6,Designated,02/20/2026
@@ -8546,7 +8546,7 @@ event_date_iso,event,file,discipline,key,id,name,designation_type,state,states,c
 2026-02-18,updated,hpsa,PC,PC/1087598296,1087598296,LI - Commerce City,HPSA Population,CO,CO,"Adams County, CO",16,Designated,02/18/2026
 2026-02-18,updated,hpsa,PC,PC/1091575042,1091575042,LI - Hartford,HPSA Population,CT,CT,"Capitol Planning Region, CT",14,Proposed For Withdrawal,02/18/2026
 2026-02-18,designated,hpsa,PC,PC/1092159337,1092159337,LI - Hartford,HPSA Population,CT,CT,"Capitol Planning Region, CT",18,Proposed For Withdrawal,02/18/2026
-2026-02-18,updated,hpsa,PC,PC/1128029187,1128029187,Taylor Correctional Institution/Annex,Correctional Facility,FL,FL,,12,Designated,02/18/2026
+2026-02-18,updated,hpsa,PC,PC/1128029187,1128029187,Taylor Correctional Institution/Annex,Correctional Facility,XX,XX,,12,Designated,02/18/2026
 2026-02-18,updated,hpsa,PC,PC/1183200134,1183200134,Correctional Industrial Facility,Correctional Facility,IN,IN,"Madison County, IN",3,Designated,02/18/2026
 2026-02-18,updated,hpsa,PC,PC/1201397254,1201397254,LI - Gove County,HPSA Population,KS,KS,"Gove County, KS",14,Designated,02/18/2026
 2026-02-18,updated,hpsa,PC,PC/1225484650,1225484650,LI - Red River Parish,HPSA Population,LA,LA,"Red River Parish, LA",15,Designated,02/18/2026

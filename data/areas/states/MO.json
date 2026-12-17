@@ -1,90 +1,6 @@
 {
   "changes": [
     {
-      "after": "",
-      "before": "Canyon Rd & MO-34",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6291036840",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Piedmont",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6291036840",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Wayne County, MO",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6291036840",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "63957",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6291036840",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6291036840",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6291036840",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6291036840",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "Rural=1",
       "before": "Non-Rural=1",
       "field": "rural_status_components",
@@ -565,90 +481,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "Highway 24",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6299556727",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Monroe City",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6299556727",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Monroe County, MO",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6299556727",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "63456",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6299556727",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6299556727",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6299556727",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6299556727",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "105 E Quincy St",
       "before": "105 Quincy St",
       "field": "address",
@@ -669,90 +501,6 @@
       "key": "DH/629999290O",
       "kind": "field changed",
       "name": "John C Murphy Health Center",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "401 West Blvd N Ste (A-B)",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/629999290W",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Columbia",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/629999290W",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Boone County, MO",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/629999290W",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "65203-2600",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/629999290W",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/629999290W",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/629999290W",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/629999290W",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
       "state": "MO",
       "to_day": "2026-12-17"
     },
@@ -961,90 +709,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "Canyon Rd & MO-34",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7291838163",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Piedmont",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7291838163",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Wayne County, MO",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7291838163",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "63957",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7291838163",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7291838163",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7291838163",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7291838163",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "817 S Mount Auburn Rd",
       "before": "817 S Mount Auburn Rd, #100",
       "field": "address",
@@ -1101,90 +765,6 @@
       "key": "MH/7293407769",
       "kind": "field changed",
       "name": "DEXTER COMMUNITY CARE CENTER",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Highway 24",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7293834678",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Monroe City",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7293834678",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Monroe County, MO",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7293834678",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "63456",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7293834678",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7293834678",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7293834678",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7293834678",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
       "state": "MO",
       "to_day": "2026-12-17"
     },
@@ -1633,90 +1213,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "401 West Blvd N Ste (A-B)",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7299992946",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Columbia",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7299992946",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Boone County, MO",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7299992946",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "65203-2600",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7299992946",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7299992946",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7299992946",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7299992946",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "855 Arduser St",
       "before": "855 Arduser Dr",
       "field": "address",
@@ -2029,90 +1525,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "Highway 24",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1295314127",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Monroe City",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1295314127",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Monroe County, MO",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1295314127",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "63456",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1295314127",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1295314127",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1295314127",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1295314127",
-      "kind": "field changed",
-      "name": "MONROE CITY FAMILY PRACTICE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "1013 N Main St",
       "before": "1013 N Main St STE 101",
       "field": "address",
@@ -2193,90 +1605,6 @@
       "key": "PC/1296535709",
       "kind": "field changed",
       "name": "SSM HEALTH MEDICAL GROUP FAMILY MEDICINE",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Canyon Rd & MO-34",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1296588886",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Piedmont",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1296588886",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Wayne County, MO",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1296588886",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "63957",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1296588886",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1296588886",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1296588886",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1296588886",
-      "kind": "field changed",
-      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
       "state": "MO",
       "to_day": "2026-12-17"
     },
@@ -2485,90 +1813,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "401 West Blvd N STE A-B",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/129999293K",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Columbia",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/129999293K",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Boone County, MO",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/129999293K",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "65203-2600",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/129999293K",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/129999293K",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/129999293K",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "MO",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/129999293K",
-      "kind": "field changed",
-      "name": "Family Health Center of Boone County",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "709 E Pine St",
       "before": "PO BOX 48",
       "field": "address",
@@ -2755,7 +1999,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-027389",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Kirksville Veteran's Clinic",
       "state": "MO",
       "to_day": "2026-12-17"
@@ -3062,48 +2306,48 @@
     "after"
   ],
   "counts": {
-    "change_rows": 254,
+    "change_rows": 191,
     "designations": {
       "hpsa-dh": {
         "Designated": {
-          "designations": 325,
-          "file_rows": 519
+          "designations": 323,
+          "file_rows": 517
         },
         "Proposed For Withdrawal": {
           "designations": 22,
           "file_rows": 237
         },
         "Withdrawn": {
-          "designations": 209,
-          "file_rows": 507
+          "designations": 208,
+          "file_rows": 506
         }
       },
       "hpsa-mh": {
         "Designated": {
-          "designations": 258,
-          "file_rows": 460
+          "designations": 256,
+          "file_rows": 458
         },
         "Proposed For Withdrawal": {
           "designations": 7,
           "file_rows": 174
         },
         "Withdrawn": {
-          "designations": 148,
-          "file_rows": 320
+          "designations": 147,
+          "file_rows": 319
         }
       },
       "hpsa-pc": {
         "Designated": {
-          "designations": 339,
-          "file_rows": 676
+          "designations": 337,
+          "file_rows": 674
         },
         "Proposed For Withdrawal": {
           "designations": 18,
           "file_rows": 325
         },
         "Withdrawn": {
-          "designations": 270,
-          "file_rows": 917
+          "designations": 269,
+          "file_rows": 916
         }
       },
       "mua": {
@@ -3151,9 +2395,131 @@
     "sites_added_to_scope_in_window": 43,
     "sites_not_active": 0
   },
+  "no_state_given": [
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "DH",
+      "file": "hpsa",
+      "id": "6291036840",
+      "key": "DH/6291036840",
+      "last_state_given": "MO",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
+      "score": "17",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "DH",
+      "file": "hpsa",
+      "id": "6299556727",
+      "key": "DH/6299556727",
+      "last_state_given": "MO",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "MONROE CITY FAMILY PRACTICE",
+      "score": "15",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Federally Qualified Health Center",
+      "discipline": "DH",
+      "file": "hpsa",
+      "id": "629999290W",
+      "key": "DH/629999290W",
+      "last_state_given": "MO",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "Family Health Center of Boone County",
+      "score": "25",
+      "status": "Withdrawn"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "MH",
+      "file": "hpsa",
+      "id": "7291838163",
+      "key": "MH/7291838163",
+      "last_state_given": "MO",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
+      "score": "17",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "MH",
+      "file": "hpsa",
+      "id": "7293834678",
+      "key": "MH/7293834678",
+      "last_state_given": "MO",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "MONROE CITY FAMILY PRACTICE",
+      "score": "17",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Federally Qualified Health Center",
+      "discipline": "MH",
+      "file": "hpsa",
+      "id": "7299992946",
+      "key": "MH/7299992946",
+      "last_state_given": "MO",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "Family Health Center of Boone County",
+      "score": "21",
+      "status": "Withdrawn"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "PC",
+      "file": "hpsa",
+      "id": "1295314127",
+      "key": "PC/1295314127",
+      "last_state_given": "MO",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "MONROE CITY FAMILY PRACTICE",
+      "score": "17",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Rural Health Clinic",
+      "discipline": "PC",
+      "file": "hpsa",
+      "id": "1296588886",
+      "key": "PC/1296588886",
+      "last_state_given": "MO",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "PIEDMONT PHYSICIAN ASSOCIATES",
+      "score": "18",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Federally Qualified Health Center",
+      "discipline": "PC",
+      "file": "hpsa",
+      "id": "129999293K",
+      "key": "PC/129999293K",
+      "last_state_given": "MO",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "Family Health Center of Boone County",
+      "score": "21",
+      "status": "Withdrawn"
+    }
+  ],
+  "no_state_given_columns": [
+    "file",
+    "discipline",
+    "key",
+    "id",
+    "name",
+    "designation_type",
+    "status",
+    "score",
+    "last_state_given",
+    "last_state_given_in_copy_of"
+  ],
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. Where HRSA's file gives no state (XX) for a designation that an earlier copy gave a state under the same ID, the designation is placed in that last state; snapshot.json lists each one and the day of the copy its state comes from.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. A designation HRSA's file gives no state is counted under XX, as the file has it. 'no_state_given' lists those designations; 'last_state_given' is the state an earlier copy gave one under the same ID, and 'last_state_given_in_copy_of' the day of that copy. A state file lists the designations whose last state given is that state; they are not in its counts.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },

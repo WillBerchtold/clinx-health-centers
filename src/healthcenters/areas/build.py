@@ -20,7 +20,7 @@ from typing import Any
 
 from healthcenters.areas import changes as changes_mod
 from healthcenters.areas import fields
-from healthcenters.areas.snapshot import Snapshot, carried_states
+from healthcenters.areas.snapshot import Snapshot, last_states
 from healthcenters.common import csv_bytes, json_bytes
 
 WINDOW_DAYS = 365
@@ -80,6 +80,18 @@ SITE_RECENT_COLUMNS = (
     "postal_code",
     "county",
 )
+NO_STATE_COLUMNS = (
+    "file",
+    "discipline",
+    "key",
+    "id",
+    "name",
+    "designation_type",
+    "status",
+    "score",
+    "last_state_given",
+    "last_state_given_in_copy_of",
+)
 REASON_ADDED = "added to scope in the last 365 days"
 REASON_STATUS = "status is not Active"
 
@@ -91,10 +103,11 @@ NOTES = {
     ),
     "state": (
         "A designation is placed in the state HRSA gives as its primary state. Components in "
-        "other states are shown in the 'states' column of a row. Where HRSA's file gives no "
-        "state (XX) for a designation that an earlier copy gave a state under the same ID, the "
-        "designation is placed in that last state; snapshot.json lists each one and the day of "
-        "the copy its state comes from."
+        "other states are shown in the 'states' column of a row. A designation HRSA's file "
+        "gives no state is counted under XX, as the file has it. 'no_state_given' lists those "
+        "designations; 'last_state_given' is the state an earlier copy gave one under the same "
+        "ID, and 'last_state_given_in_copy_of' the day of that copy. A state file lists the "
+        "designations whose last state given is that state; they are not in its counts."
     ),
     "updated": (
         "'updated' means only that HRSA's 'last update date' for the designation falls in the "
@@ -124,18 +137,28 @@ def _score(file: str, row: dict[str, str]) -> str:
 
 
 def _designations(snap: Snapshot) -> list[tuple[str, dict[str, str]]]:
-    """Every designation, placed in its carried state where HRSA's file gives none."""
-    carried = carried_states(snap)
+    """Every designation, in the state HRSA's file gives it (``XX`` where it gives none)."""
+    return [("hpsa", r) for r in snap.hpsa] + [("mua", r) for r in snap.mua]
 
-    def placed(row: dict[str, str]) -> dict[str, str]:
-        item = carried.get(row["key"])
-        if item is None or row["primary_state"] != fields.NO_STATE:
-            return row
-        state = item["state"]
-        parts = {state if s == fields.NO_STATE else s for s in row["states"].split(";") if s}
-        return {**row, "primary_state": state, "states": ";".join(sorted(parts))}
 
-    return [("hpsa", placed(r)) for r in snap.hpsa] + [("mua", placed(r)) for r in snap.mua]
+def no_state_rows(snap: Snapshot) -> list[dict[str, str]]:
+    """Every designation HRSA's file gives no state, with the last state an earlier copy gave it."""
+    known = last_states(snap)
+    out: list[dict[str, str]] = []
+    for file, row in _designations(snap):
+        if row["primary_state"] != fields.NO_STATE:
+            continue
+        item = {c: row.get(c, "") for c in NO_STATE_COLUMNS}
+        last = known.get(row["key"], {})
+        item.update(
+            file=file,
+            score=_score(file, row),
+            last_state_given=last.get("state", ""),
+            last_state_given_in_copy_of=last.get("last_published", ""),
+        )
+        out.append(item)
+    out.sort(key=lambda r: (r["last_state_given"], r["file"], r["discipline"], r["key"]))
+    return out
 
 
 def recent_rows(snap: Snapshot) -> list[dict[str, str]]:
@@ -308,6 +331,7 @@ def build_tables(snap: Snapshot, changes_csv: bytes) -> dict[str, bytes]:
     sites_recent = site_recent_rows(snap)
     changes = _parse_changes(changes_csv)
     counts = _state_counts(snap, recent)
+    no_state = no_state_rows(snap)
     for row in changes:
         if row["state"] in counts:
             counts[row["state"]]["change_rows"] = counts[row["state"]].get("change_rows", 0) + 1
@@ -350,6 +374,10 @@ def build_tables(snap: Snapshot, changes_csv: bytes) -> dict[str, bytes]:
                 "sites_recent_columns": list(SITE_RECENT_COLUMNS),
                 "changes": [r for r in changes if r["state"] == code],
                 "changes_columns": list(changes_mod.COLUMNS),
+                "no_state_given": [
+                    r for r in no_state if code == fields.NO_STATE or r["last_state_given"] == code
+                ],
+                "no_state_given_columns": list(NO_STATE_COLUMNS),
             }
         )
     out["index.json"] = json_bytes(_index(snap, counts, out, changes_csv, len(changes)))

@@ -20,7 +20,7 @@ from collections.abc import Iterable
 from pathlib import Path
 
 from healthcenters.areas import fields, vocabulary
-from healthcenters.areas.snapshot import Snapshot, carried_states
+from healthcenters.areas.snapshot import Snapshot
 from healthcenters.common import csv_bytes, read_csv, write_if_changed
 
 CHANGES_FILE = "changes.csv"
@@ -41,6 +41,8 @@ SITE_KINDS = (
     "site no longer listed",
     "site kind no longer listed by HRSA",
     "site status changed",
+    "address added",
+    "address no longer given",
     "address written differently",
     "address changed",
     "field changed",
@@ -95,21 +97,14 @@ def _pair_moved_keys(old: dict[str, Row], new: dict[str, Row]) -> dict[str, str]
     return pairs
 
 
-def designation_changes(  # noqa: PLR0913
-    file: str,
-    old_rows: list[Row],
-    new_rows: list[Row],
-    frm: str,
-    to: str,
-    *,
-    carried: dict[str, str] | None = None,
+def designation_changes(
+    file: str, old_rows: list[Row], new_rows: list[Row], frm: str, to: str
 ) -> list[list[str]]:
     """Compare two lists of designations (``hpsa`` or ``mua``).
 
-    ``carried`` gives, by key, the state a designation with no state in HRSA's file is placed in
-    (see ``snapshot.carry_states``); its change rows are filed under that state.
+    A change row is filed under the state HRSA's newer file gives the designation (``XX`` where it
+    gives none), or under the older file's state for a designation no longer listed.
     """
-    carried = carried or {}
     old = {r["key"]: r for r in old_rows}
     new = {r["key"]: r for r in new_rows}
     moved = _pair_moved_keys(old, new)
@@ -117,10 +112,7 @@ def designation_changes(  # noqa: PLR0913
     out: list[list[str]] = []
 
     def emit(row: Row, kind: str, field: str, before: str, after: str) -> None:
-        state = row["primary_state"]
-        if state == fields.NO_STATE:
-            state = carried.get(row["key"], state)
-        cells = [frm, to, file, row["key"], state, row["name"]]
+        cells = [frm, to, file, row["key"], row["primary_state"], row["name"]]
         out.append([*cells, kind, field, before, after])
 
     for key in sorted(new.keys() - old.keys() - renamed):
@@ -182,13 +174,7 @@ def site_changes(old_rows: list[Row], new_rows: list[Row], frm: str, to: str) ->
     for key in sorted(old.keys() & new.keys()):
         before, after = old[key], new[key]
         if not all(vocabulary.same(c, before[c], after[c]) for c in ADDRESS_FIELDS):
-            # The file does not say why an address changed, so neither kind says a site moved.
-            kind = (
-                "address written differently"
-                if vocabulary.same_building(before, after)
-                else "address changed"
-            )
-            emit(after, kind, "address", _address(before), _address(after))
+            emit(after, _address_kind(before, after), "address", _address(before), _address(after))
         for column in after:
             if _skip(column) or vocabulary.same(column, before[column], after[column]):
                 continue
@@ -199,6 +185,25 @@ def site_changes(old_rows: list[Row], new_rows: list[Row], frm: str, to: str) ->
     return out
 
 
+def _address_kind(before: Row, after: Row) -> str:
+    """Name the change of a site's address. The file does not say why, so no kind says a site moved.
+
+    An address that HRSA's file gives where it gave none (no street, city or postal code) is
+    ``address added``; one it no longer gives is ``address no longer given``.
+    """
+    if _no_address(before):
+        return "address added"
+    if _no_address(after):
+        return "address no longer given"
+    if vocabulary.same_building(before, after):
+        return "address written differently"
+    return "address changed"
+
+
+def _no_address(row: Row) -> bool:
+    return not any(row[c].strip() for c in ("address", "city", "postal_code"))
+
+
 def _address(row: Row) -> str:
     return f"{row['address']}, {row['city']}, {row['state']} {row['postal_code']}"
 
@@ -206,11 +211,8 @@ def _address(row: Row) -> str:
 def compare(old: Snapshot, new: Snapshot) -> list[list[str]]:
     """Return every change from ``old`` to ``new``, sorted by file, key, kind and field."""
     frm, to = old.day, new.day
-    carried = {
-        key: item["state"] for snap in (old, new) for key, item in carried_states(snap).items()
-    }
-    rows = designation_changes("hpsa", old.hpsa, new.hpsa, frm, to, carried=carried)
-    rows += designation_changes("mua", old.mua, new.mua, frm, to, carried=carried)
+    rows = designation_changes("hpsa", old.hpsa, new.hpsa, frm, to)
+    rows += designation_changes("mua", old.mua, new.mua, frm, to)
     rows += site_changes(old.sites, new.sites, frm, to)
     rows.sort(key=lambda r: (r[2], r[3], r[6], r[7]))
     return rows

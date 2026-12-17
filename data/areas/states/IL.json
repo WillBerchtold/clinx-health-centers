@@ -1627,7 +1627,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-003986",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "ACCESS Grand Boulevard Health and Specialty Center",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -1723,7 +1723,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-010960",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Mobile Medical and Dental Unit",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -1783,7 +1783,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-015423",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "LCHC at Breakthrough Men's Shelter",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -1819,7 +1819,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-019679",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Gillespie Community Unit School District #7",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -1843,7 +1843,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-019680",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Bunker Hill Community Unit School District #8",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -1867,7 +1867,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-020774",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "LCHC at Neopolitan Lighthouse",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -1915,7 +1915,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-021110",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Alivio's Walk In Wellness Center at Berwyn",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -1939,7 +1939,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-024427",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Cairo Diagnostic Center Site",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -2155,7 +2155,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-041239",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "LCHC at Rosenthal Family Lodge - Family Rescue",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -2371,9 +2371,22 @@
     "sites_added_to_scope_in_window": 38,
     "sites_not_active": 0
   },
+  "no_state_given": [],
+  "no_state_given_columns": [
+    "file",
+    "discipline",
+    "key",
+    "id",
+    "name",
+    "designation_type",
+    "status",
+    "score",
+    "last_state_given",
+    "last_state_given_in_copy_of"
+  ],
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. Where HRSA's file gives no state (XX) for a designation that an earlier copy gave a state under the same ID, the designation is placed in that last state; snapshot.json lists each one and the day of the copy its state comes from.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. A designation HRSA's file gives no state is counted under XX, as the file has it. 'no_state_given' lists those designations; 'last_state_given' is the state an earlier copy gave one under the same ID, and 'last_state_given_in_copy_of' the day of that copy. A state file lists the designations whose last state given is that state; they are not in its counts.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },

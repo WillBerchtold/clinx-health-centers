@@ -97,90 +97,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "Calle Morse & Calle Valentina",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6729997269",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Arroyo",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6729997269",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Arroyo Municipio, PR",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6729997269",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "00714-2607",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6729997269",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "PR",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6729997269",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6729997269",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "PR",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6729997269",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "Rural=1",
       "before": "Non-Rural=1",
       "field": "rural_status_components",
@@ -201,90 +117,6 @@
       "key": "DH/6729997285",
       "kind": "field changed",
       "name": "Toa Alta Comprehensive Urban/Rural Advanced Health",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Calle Rafael Cordero & Calle Troche",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6729997288",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Caguas",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6729997288",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Caguas Municipio, PR",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6729997288",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "00725",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6729997288",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "PR",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6729997288",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6729997288",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "PR",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6729997288",
-      "kind": "field changed",
-      "name": "Sanos Corp",
       "state": "PR",
       "to_day": "2026-12-17"
     },
@@ -505,90 +337,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "Calle Morse & Calle Valentina",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7729997229",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Arroyo",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7729997229",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Arroyo Municipio, PR",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7729997229",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "00714-2607",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7729997229",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "PR",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7729997229",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7729997229",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "PR",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7729997229",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "Rural=1",
       "before": "Non-Rural=1",
       "field": "rural_status_components",
@@ -613,90 +361,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "Calle Rafael Cordero & Calle Troche",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/772999724A",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Caguas",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/772999724A",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Caguas Municipio, PR",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/772999724A",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "00725",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/772999724A",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "PR",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/772999724A",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/772999724A",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "PR",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/772999724A",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "17 Calle Santa Cruz",
       "before": "Marginal Santa Cruz C-17 URB Santa Cruz",
       "field": "address",
@@ -717,174 +381,6 @@
       "key": "MH/772999724B",
       "kind": "field changed",
       "name": "Community Health Foundation Of Puerto Rico Inc.",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Calle Morse & Calle Valentina",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/172999721A",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Arroyo",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/172999721A",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Arroyo Municipio, PR",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/172999721A",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "00714-2607",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/172999721A",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "PR",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/172999721A",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/172999721A",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "PR",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/172999721A",
-      "kind": "field changed",
-      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Calle Rafael Cordero & Calle Troche",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/17299972A4",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Caguas",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/17299972A4",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Caguas Municipio, PR",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/17299972A4",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "00725",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/17299972A4",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "PR",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/17299972A4",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/17299972A4",
-      "kind": "field changed",
-      "name": "Sanos Corp",
-      "state": "PR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "PR",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/17299972A4",
-      "kind": "field changed",
-      "name": "Sanos Corp",
       "state": "PR",
       "to_day": "2026-12-17"
     },
@@ -1058,12 +554,12 @@
     "after"
   ],
   "counts": {
-    "change_rows": 87,
+    "change_rows": 45,
     "designations": {
       "hpsa-dh": {
         "Designated": {
-          "designations": 100,
-          "file_rows": 100
+          "designations": 98,
+          "file_rows": 98
         },
         "Proposed For Withdrawal": {
           "designations": 0,
@@ -1076,8 +572,8 @@
       },
       "hpsa-mh": {
         "Designated": {
-          "designations": 75,
-          "file_rows": 75
+          "designations": 73,
+          "file_rows": 73
         },
         "Proposed For Withdrawal": {
           "designations": 0,
@@ -1090,8 +586,8 @@
       },
       "hpsa-pc": {
         "Designated": {
-          "designations": 43,
-          "file_rows": 43
+          "designations": 41,
+          "file_rows": 41
         },
         "Proposed For Withdrawal": {
           "designations": 0,
@@ -1122,17 +618,17 @@
     "recent_events": {
       "hpsa-dh": {
         "designated": 1,
-        "updated": 7,
+        "updated": 6,
         "withdrawn": 0
       },
       "hpsa-mh": {
         "designated": 1,
-        "updated": 7,
+        "updated": 6,
         "withdrawn": 0
       },
       "hpsa-pc": {
         "designated": 1,
-        "updated": 8,
+        "updated": 7,
         "withdrawn": 0
       },
       "mua": {
@@ -1147,9 +643,95 @@
     "sites_added_to_scope_in_window": 13,
     "sites_not_active": 0
   },
+  "no_state_given": [
+    {
+      "designation_type": "Federally Qualified Health Center",
+      "discipline": "DH",
+      "file": "hpsa",
+      "id": "6729997269",
+      "key": "DH/6729997269",
+      "last_state_given": "PR",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
+      "score": "17",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Federally Qualified Health Center",
+      "discipline": "DH",
+      "file": "hpsa",
+      "id": "6729997288",
+      "key": "DH/6729997288",
+      "last_state_given": "PR",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "Sanos Corp",
+      "score": "23",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Federally Qualified Health Center",
+      "discipline": "MH",
+      "file": "hpsa",
+      "id": "7729997229",
+      "key": "MH/7729997229",
+      "last_state_given": "PR",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
+      "score": "21",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Federally Qualified Health Center",
+      "discipline": "MH",
+      "file": "hpsa",
+      "id": "772999724A",
+      "key": "MH/772999724A",
+      "last_state_given": "PR",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "Sanos Corp",
+      "score": "18",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Federally Qualified Health Center",
+      "discipline": "PC",
+      "file": "hpsa",
+      "id": "172999721A",
+      "key": "PC/172999721A",
+      "last_state_given": "PR",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
+      "score": "12",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Federally Qualified Health Center",
+      "discipline": "PC",
+      "file": "hpsa",
+      "id": "17299972A4",
+      "key": "PC/17299972A4",
+      "last_state_given": "PR",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "Sanos Corp",
+      "score": "13",
+      "status": "Designated"
+    }
+  ],
+  "no_state_given_columns": [
+    "file",
+    "discipline",
+    "key",
+    "id",
+    "name",
+    "designation_type",
+    "status",
+    "score",
+    "last_state_given",
+    "last_state_given_in_copy_of"
+  ],
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. Where HRSA's file gives no state (XX) for a designation that an earlier copy gave a state under the same ID, the designation is placed in that last state; snapshot.json lists each one and the day of the copy its state comes from.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. A designation HRSA's file gives no state is counted under XX, as the file has it. 'no_state_given' lists those designations; 'last_state_given' is the state an earlier copy gave one under the same ID, and 'last_state_given_in_copy_of' the day of that copy. A state file lists the designations whose last state given is that state; they are not in its counts.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },
@@ -1365,22 +947,6 @@
       "status": "Designated"
     },
     {
-      "counties": "",
-      "designation_type": "Federally Qualified Health Center",
-      "discipline": "DH",
-      "event": "updated",
-      "event_date_as_published": "03/30/2026",
-      "event_date_iso": "2026-03-30",
-      "file": "hpsa",
-      "id": "6729997288",
-      "key": "DH/6729997288",
-      "name": "Sanos Corp",
-      "score": "23",
-      "state": "PR",
-      "states": "PR",
-      "status": "Designated"
-    },
-    {
       "counties": "Cidra Municipio, PR",
       "designation_type": "Federally Qualified Health Center",
       "discipline": "MH",
@@ -1461,22 +1027,6 @@
       "status": "Designated"
     },
     {
-      "counties": "",
-      "designation_type": "Federally Qualified Health Center",
-      "discipline": "MH",
-      "event": "updated",
-      "event_date_as_published": "03/30/2026",
-      "event_date_iso": "2026-03-30",
-      "file": "hpsa",
-      "id": "772999724A",
-      "key": "MH/772999724A",
-      "name": "Sanos Corp",
-      "score": "18",
-      "state": "PR",
-      "states": "PR",
-      "status": "Designated"
-    },
-    {
       "counties": "San Juan Municipio, PR",
       "designation_type": "Federally Qualified Health Center",
       "discipline": "PC",
@@ -1551,22 +1101,6 @@
       "id": "17299972A1",
       "key": "PC/17299972A1",
       "name": "Corporacion De Servicios De Salud Y Medicina Avanzada",
-      "score": "13",
-      "state": "PR",
-      "states": "PR",
-      "status": "Designated"
-    },
-    {
-      "counties": "",
-      "designation_type": "Federally Qualified Health Center",
-      "discipline": "PC",
-      "event": "updated",
-      "event_date_as_published": "03/30/2026",
-      "event_date_iso": "2026-03-30",
-      "file": "hpsa",
-      "id": "17299972A4",
-      "key": "PC/17299972A4",
-      "name": "Sanos Corp",
       "score": "13",
       "state": "PR",
       "states": "PR",

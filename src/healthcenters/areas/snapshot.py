@@ -123,28 +123,32 @@ def build(root: Path, day: str) -> Snapshot:
     return Snapshot(day, hpsa_rows, mua.rows, sites.rows, info)
 
 
-CARRIED = "states_carried_forward"
+LAST_STATES = "last_states_given"
 
 
-def carried_states(snap: Snapshot) -> dict[str, dict[str, str]]:
-    """Return the designations placed in a state carried forward, by key (see ``carry_states``)."""
-    carried = snap.info.get(CARRIED, {})
-    assert isinstance(carried, dict)  # noqa: S101
-    return carried
+def last_states(snap: Snapshot) -> dict[str, dict[str, str]]:
+    """Return, by key, the last state given to a designation HRSA's file now gives none.
+
+    See ``record_last_states``. Each item holds ``state`` and ``last_published``.
+    """
+    found = snap.info.get(LAST_STATES, {})
+    assert isinstance(found, dict)  # noqa: S101
+    return found
 
 
-def carry_states(old: Snapshot, new: Snapshot) -> int:
+def record_last_states(old: Snapshot, new: Snapshot) -> int:
     """Record, for each designation HRSA now publishes with no state, the last state it had.
 
-    HRSA's December 2026 files dropped the address of a few hundred facility designations, and with
-    it every state column of their rows (all read ``XX``). No other column of the file still names
-    the state. A designation whose key (and so its ID) is the same as in ``old``, and that had a
-    state there, is placed in that state; ``last_published`` is the day of the copy that last gave
-    it. A designation already carried in ``old`` keeps its carried state and day. The tables of
-    ``new`` are not changed: they keep HRSA's ``XX`` as published. Returns how many are carried.
+    HRSA's file of 17 December 2026 dropped the address of a few hundred facility designations, and
+    with it every state column of their rows (all read ``XX``). No other column of the file still
+    names the state. A designation is counted where HRSA's file puts it, so these are counted under
+    ``XX``; the state an earlier copy gave it under the same key (and so the same ID) is kept beside
+    it, as a fact about that copy, with ``last_published``, the day of the copy that last gave it.
+    A designation already recorded in ``old`` keeps its state and day. The tables of ``new`` are
+    not changed. Returns how many are recorded.
     """
     before = {r["key"]: r for r in [*old.hpsa, *old.mua]}
-    earlier = carried_states(old)
+    earlier = last_states(old)
     out: dict[str, dict[str, str]] = {}
     for row in [*new.hpsa, *new.mua]:
         if row["primary_state"] != fields.NO_STATE:
@@ -156,7 +160,7 @@ def carry_states(old: Snapshot, new: Snapshot) -> int:
                 out[key] = {"state": known["primary_state"], "last_published": old.day}
             elif key in earlier:
                 out[key] = dict(earlier[key])
-    new.info[CARRIED] = dict(sorted(out.items()))
+    new.info[LAST_STATES] = dict(sorted(out.items()))
     return len(out)
 
 

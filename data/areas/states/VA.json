@@ -73,126 +73,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "400 N 8th St",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6514697374",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Richmond",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6514697374",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Not Determined",
-      "before": "Richmond City, VA",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6514697374",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "12/08/2026",
-      "before": "09/22/2025",
-      "field": "last_update_date_as_published",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6514697374",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "23219-4805",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6514697374",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "VA",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6514697374",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6514697374",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "VA",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6514697374",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "12/08/2026",
-      "before": "",
-      "field": "withdrawn_date_as_published",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6514697374",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Withdrawn",
-      "before": "Designated",
-      "field": "status",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6514697374",
-      "kind": "withdrawn",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "07/24/2013",
       "before": "09/19/2023",
       "field": "designation_date_as_published",
@@ -709,126 +589,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "400 N 8th St",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7517171051",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Richmond",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7517171051",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Not Determined",
-      "before": "Richmond City, VA",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7517171051",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "12/08/2026",
-      "before": "09/22/2025",
-      "field": "last_update_date_as_published",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7517171051",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "23219-4805",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7517171051",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "VA",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7517171051",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7517171051",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "VA",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7517171051",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "12/08/2026",
-      "before": "",
-      "field": "withdrawn_date_as_published",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7517171051",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Withdrawn",
-      "before": "Designated",
-      "field": "status",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7517171051",
-      "kind": "withdrawn",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "4901 Patrick Henry Hwy",
       "before": "4901 E Patrick Henry Hwy",
       "field": "address",
@@ -1213,126 +973,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "",
-      "before": "400 N 8th St, Suite G 63",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1518421059",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "Richmond",
-      "field": "city",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1518421059",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Not Determined",
-      "before": "Richmond City, VA",
-      "field": "counties",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1518421059",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "12/08/2026",
-      "before": "09/22/2025",
-      "field": "last_update_date_as_published",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1518421059",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "",
-      "before": "23219-4836",
-      "field": "postal_code",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1518421059",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "VA",
-      "field": "primary_state",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1518421059",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Unknown=1",
-      "before": "Non-Rural=1",
-      "field": "rural_status_components",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1518421059",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "XX",
-      "before": "VA",
-      "field": "states",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1518421059",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "12/08/2026",
-      "before": "",
-      "field": "withdrawn_date_as_published",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1518421059",
-      "kind": "field changed",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Withdrawn",
-      "before": "Designated",
-      "field": "status",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "PC/1518421059",
-      "kind": "withdrawn",
-      "name": "Mid-Atlantic Service Unit",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "1260.0",
       "before": "1259.0",
       "field": "designation_population",
@@ -1423,7 +1063,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-004333",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "CVHS Hopewell-Prince George",
       "state": "VA",
       "to_day": "2026-12-17"
@@ -1519,7 +1159,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-018074",
-      "kind": "address changed",
+      "kind": "address added",
       "name": "Tye River Elementary School",
       "state": "VA",
       "to_day": "2026-12-17"
@@ -1814,7 +1454,7 @@
     "after"
   ],
   "counts": {
-    "change_rows": 150,
+    "change_rows": 120,
     "designations": {
       "hpsa-dh": {
         "Designated": {
@@ -1826,8 +1466,8 @@
           "file_rows": 39
         },
         "Withdrawn": {
-          "designations": 118,
-          "file_rows": 277
+          "designations": 117,
+          "file_rows": 276
         }
       },
       "hpsa-mh": {
@@ -1840,8 +1480,8 @@
           "file_rows": 4
         },
         "Withdrawn": {
-          "designations": 98,
-          "file_rows": 277
+          "designations": 97,
+          "file_rows": 276
         }
       },
       "hpsa-pc": {
@@ -1854,8 +1494,8 @@
           "file_rows": 26
         },
         "Withdrawn": {
-          "designations": 156,
-          "file_rows": 494
+          "designations": 155,
+          "file_rows": 493
         }
       },
       "mua": {
@@ -1878,18 +1518,18 @@
     "recent_events": {
       "hpsa-dh": {
         "designated": 19,
-        "updated": 54,
-        "withdrawn": 19
+        "updated": 53,
+        "withdrawn": 18
       },
       "hpsa-mh": {
         "designated": 11,
-        "updated": 32,
-        "withdrawn": 5
+        "updated": 31,
+        "withdrawn": 4
       },
       "hpsa-pc": {
         "designated": 21,
-        "updated": 60,
-        "withdrawn": 17
+        "updated": 59,
+        "withdrawn": 16
       },
       "mua": {
         "designated": 10,
@@ -1903,9 +1543,59 @@
     "sites_added_to_scope_in_window": 10,
     "sites_not_active": 0
   },
+  "no_state_given": [
+    {
+      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
+      "discipline": "DH",
+      "file": "hpsa",
+      "id": "6514697374",
+      "key": "DH/6514697374",
+      "last_state_given": "VA",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "Mid-Atlantic Service Unit",
+      "score": "15",
+      "status": "Withdrawn"
+    },
+    {
+      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
+      "discipline": "MH",
+      "file": "hpsa",
+      "id": "7517171051",
+      "key": "MH/7517171051",
+      "last_state_given": "VA",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "Mid-Atlantic Service Unit",
+      "score": "16",
+      "status": "Withdrawn"
+    },
+    {
+      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
+      "discipline": "PC",
+      "file": "hpsa",
+      "id": "1518421059",
+      "key": "PC/1518421059",
+      "last_state_given": "VA",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "Mid-Atlantic Service Unit",
+      "score": "16",
+      "status": "Withdrawn"
+    }
+  ],
+  "no_state_given_columns": [
+    "file",
+    "discipline",
+    "key",
+    "id",
+    "name",
+    "designation_type",
+    "status",
+    "score",
+    "last_state_given",
+    "last_state_given_in_copy_of"
+  ],
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. Where HRSA's file gives no state (XX) for a designation that an earlier copy gave a state under the same ID, the designation is placed in that last state; snapshot.json lists each one and the day of the copy its state comes from.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. A designation HRSA's file gives no state is counted under XX, as the file has it. 'no_state_given' lists those designations; 'last_state_given' is the state an earlier copy gave one under the same ID, and 'last_state_given_in_copy_of' the day of that copy. A state file lists the designations whose last state given is that state; they are not in its counts.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },
@@ -2609,102 +2299,6 @@
     "last_update_date_iso"
   ],
   "recent": [
-    {
-      "counties": "Not Determined",
-      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
-      "discipline": "DH",
-      "event": "updated",
-      "event_date_as_published": "12/08/2026",
-      "event_date_iso": "2026-12-08",
-      "file": "hpsa",
-      "id": "6514697374",
-      "key": "DH/6514697374",
-      "name": "Mid-Atlantic Service Unit",
-      "score": "15",
-      "state": "VA",
-      "states": "VA",
-      "status": "Withdrawn"
-    },
-    {
-      "counties": "Not Determined",
-      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
-      "discipline": "DH",
-      "event": "withdrawn",
-      "event_date_as_published": "12/08/2026",
-      "event_date_iso": "2026-12-08",
-      "file": "hpsa",
-      "id": "6514697374",
-      "key": "DH/6514697374",
-      "name": "Mid-Atlantic Service Unit",
-      "score": "15",
-      "state": "VA",
-      "states": "VA",
-      "status": "Withdrawn"
-    },
-    {
-      "counties": "Not Determined",
-      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
-      "discipline": "MH",
-      "event": "updated",
-      "event_date_as_published": "12/08/2026",
-      "event_date_iso": "2026-12-08",
-      "file": "hpsa",
-      "id": "7517171051",
-      "key": "MH/7517171051",
-      "name": "Mid-Atlantic Service Unit",
-      "score": "16",
-      "state": "VA",
-      "states": "VA",
-      "status": "Withdrawn"
-    },
-    {
-      "counties": "Not Determined",
-      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
-      "discipline": "MH",
-      "event": "withdrawn",
-      "event_date_as_published": "12/08/2026",
-      "event_date_iso": "2026-12-08",
-      "file": "hpsa",
-      "id": "7517171051",
-      "key": "MH/7517171051",
-      "name": "Mid-Atlantic Service Unit",
-      "score": "16",
-      "state": "VA",
-      "states": "VA",
-      "status": "Withdrawn"
-    },
-    {
-      "counties": "Not Determined",
-      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
-      "discipline": "PC",
-      "event": "updated",
-      "event_date_as_published": "12/08/2026",
-      "event_date_iso": "2026-12-08",
-      "file": "hpsa",
-      "id": "1518421059",
-      "key": "PC/1518421059",
-      "name": "Mid-Atlantic Service Unit",
-      "score": "16",
-      "state": "VA",
-      "states": "VA",
-      "status": "Withdrawn"
-    },
-    {
-      "counties": "Not Determined",
-      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
-      "discipline": "PC",
-      "event": "withdrawn",
-      "event_date_as_published": "12/08/2026",
-      "event_date_iso": "2026-12-08",
-      "file": "hpsa",
-      "id": "1518421059",
-      "key": "PC/1518421059",
-      "name": "Mid-Atlantic Service Unit",
-      "score": "16",
-      "state": "VA",
-      "states": "VA",
-      "status": "Withdrawn"
-    },
     {
       "counties": "King William County, VA",
       "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
