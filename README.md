@@ -42,6 +42,8 @@ uv run healthcenters records check
 
 The other two parts follow the same pattern, with `funding`, `areas` or `medicare` in place of `records` (`fetch hcris` for the cost reports). The downloader names itself "ClinX Open Data Reader", takes only files an agency offers for download, and stops when a site refuses it.
 
+Every pull request runs the tests, `ruff check` and `mypy` (`.github/workflows/checks.yml`). None of them reads the network. Run the same three with `uv run pytest`, `uv run ruff check` and `uv run mypy`.
+
 ## Licence
 
 The code is under the MIT licence (`LICENSE`). The tables are under CC BY 4.0 (`LICENSE-DATA`). The values in them are the agencies' own and are in the public domain.

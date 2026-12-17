@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import datetime as dt
 import hashlib
+import http.client
 import time
 import urllib.error
 import urllib.request
@@ -58,7 +59,7 @@ def download(  # noqa: PLR0913 - one plain call per file
     *,
     body: bytes | None = None,
     day: str | None = None,
-    timeout: float = 600,
+    timeout: float = 120,
 ) -> Download:
     """Download ``url`` to ``raw/<group>/<day>/<file>`` and record it in the manifest.
 
@@ -91,9 +92,15 @@ def download(  # noqa: PLR0913 - one plain call per file
         except urllib.error.HTTPError as err:
             partial.unlink(missing_ok=True)
             # A 5xx answer is the server's own fault and is asked again after a wait.
-            # Anything else (403, 404, 429) is the server's decision and is not asked again.
+            # Anything else (401, 403, 404, 429) is the server's decision and is not asked again.
             if err.code < 500 or attempt == TRIES:
                 raise RefusedError(f"{url} answered {err.code} {err.reason}") from err
+            time.sleep(WAIT_SECONDS * attempt)
+        except (OSError, http.client.HTTPException) as err:
+            # No answer in time or a dropped connection: asked again after a wait.
+            partial.unlink(missing_ok=True)
+            if attempt == TRIES:
+                raise RefusedError(f"{url} did not answer after {TRIES} tries: {err}") from err
             time.sleep(WAIT_SECONDS * attempt)
     partial.replace(target)
     done = Download(
