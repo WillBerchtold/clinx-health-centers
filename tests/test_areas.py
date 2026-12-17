@@ -67,6 +67,7 @@ def day_one() -> tuple[list[dict[str, str]], list[dict[str, str]], list[dict[str
         site_row(**{"BPHC Assigned Number": "BPS-H80-000003", "Site Name": "Third Site"}),
         site_row(**{"BPHC Assigned Number": "BPS-H80-000004", "Site Name": "Fourth Site"}),
         site_row(**{"BPHC Assigned Number": "BPS-H80-000005", "Site Name": "Fifth Site"}),
+        site_row(**{"BPHC Assigned Number": "BPS-H80-000008", "Site Name": "Eighth Site"}),
         site_row(
             **{
                 "BPHC Assigned Number": "BPS-H80-000007",
@@ -131,6 +132,13 @@ def day_two() -> tuple[list[dict[str, str]], list[dict[str, str]], list[dict[str
                 "BPHC Assigned Number": "BPS-H80-000006",
                 "Site Name": "Sixth Site",
                 "Site Added to Scope this Date": "12/15/2025",
+            }
+        ),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000008",
+                "Site Name": "Eighth Site",
+                "Site Address": "1 Invented Road, Suite 4",
             }
         ),
     ]
@@ -284,7 +292,7 @@ def test_a_snapshot_is_the_same_bytes_every_time_and_has_no_secrets(tmp_path: Pa
         assert secret not in joined
     info = json.loads(first["snapshot.json"])
     assert info["day"] == DAY1
-    assert info["rows_out"] == {"hpsa.csv": 9, "mua.csv": 2, "sites.csv": 6}
+    assert info["rows_out"] == {"hpsa.csv": 9, "mua.csv": 2, "sites.csv": 7}
     assert {s["file"] for s in info["sources"]} == {
         *fields.HPSA_SOURCES.values(),
         fields.MUA_SOURCE,
@@ -342,7 +350,8 @@ def test_the_first_snapshot_writes_no_changes_and_the_second_writes_every_kind(
         ("hpsa", "PC/1000000008", "added"): ("status", "", "Designated"),
         ("mua", "00900", "score changed"): ("imu_score", "55.10", "50.00"),
         ("sites", "BPS-H80-000002", "site status changed"): ("site_status", "Active", "Inactive"),
-        ("sites", "BPS-H80-000003", "site moved"): None,
+        ("sites", "BPS-H80-000003", "address changed"): None,
+        ("sites", "BPS-H80-000008", "address written differently"): None,
         ("sites", "BPS-H80-000004", "site no longer listed"): ("site_status", "Active", ""),
         ("sites", "BPS-H80-000005", "field changed"): ("hours_per_week", "40.00", "32.00"),
         ("sites", "BPS-H80-000006", "site added"): ("site_status", "", "Active"),
@@ -359,7 +368,7 @@ def test_the_first_snapshot_writes_no_changes_and_the_second_writes_every_kind(
             assert (by[key]["field"], by[key]["before"], by[key]["after"]) == change
     assert by[("hpsa", "PC/1000000005", "area redrawn")]["before"].startswith("1 components")
     assert by[("hpsa", "PC/1000000005", "area redrawn")]["after"].startswith("2 components")
-    moved = by[("sites", "BPS-H80-000003", "site moved")]
+    moved = by[("sites", "BPS-H80-000003", "address changed")]
     assert "1 Invented Road" in moved["before"]
     assert "2 Invented Road" in moved["after"]
     assert {r["from_day"] for r in rows} == {DAY1}
@@ -585,6 +594,30 @@ def test_street_and_zip_styles_are_compared_as_one() -> None:
     assert not vocabulary.same("postal_code", "49801", "")
     assert not vocabulary.same("designation_type", "HPSA Geographic", "Geographic HPSA")
     assert not vocabulary.same("site_role", "Administrative", "Service Site")
+
+
+def test_an_address_written_differently_is_told_from_one_that_changed() -> None:
+    def site(address: str, city: str = "Sacramento", postal: str = "95825-2231") -> dict[str, str]:
+        return {"address": address, "city": city, "state": "CA", "postal_code": postal}
+
+    written = [
+        ("1442 Ethan Way", "1442 Ethan Way, Suite 100"),
+        ("100 N 3rd St FL 2", "100 N 3rd St"),
+        ("2065 NE Tucson Way, Apt 120", "2065 NE Tucson Way, Apartment 120"),
+        ("2365 Springs Road Northeast", "2365 Springs Rd NE"),
+    ]
+    for before, after in written:
+        assert vocabulary.same_building(site(before), site(after, postal="95825-2232")), before
+    changed = [
+        ("200 Horizon Cir", "200 Horizon Way"),
+        ("100 E School Dr", "100 W School Dr"),
+        ("", "15 Reed Dr"),
+        ("2666 West Ln STE 700", ""),
+    ]
+    for before, after in changed:
+        assert not vocabulary.same_building(site(before), site(after)), before
+    assert not vocabulary.same_building(site("1 Main St"), site("1 Main St", postal="95826"))
+    assert not vocabulary.same_building(site("1 Main St"), site("1 Main St", city="Davis"))
 
 
 def _lost_state(ident: str, area: str) -> dict[str, str]:
@@ -884,5 +917,5 @@ def test_changes_command_compares_two_folders(
     assert run(tmp_path, "changes", str(tmp_path / "one"), str(tmp_path / "two")) == 0
     out = capsys.readouterr().out
     assert "hpsa: withdrawn: 1" in out
-    assert "sites: site moved: 1" in out
+    assert "sites: address changed: 1" in out
     assert "(555)" not in out

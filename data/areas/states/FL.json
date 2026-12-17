@@ -8689,6 +8689,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "50 Holly Ave, Shalimar, FL 32579-1173",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-012068",
+      "kind": "address changed",
+      "name": "Longwood Elementary School",
+      "state": "FL",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Okaloosa County",
       "before": "Not Determined",
       "field": "county",
@@ -8701,14 +8713,14 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "50 Holly Ave, Shalimar, FL 32579-1173",
+      "after": "410 N Main St, Suite 1, Chiefland, FL 32626-0866",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-012068",
-      "kind": "site moved",
-      "name": "Longwood Elementary School",
+      "key": "BPS-H80-012666",
+      "kind": "address changed",
+      "name": "Palms Medical Group - Chiefland",
       "state": "FL",
       "to_day": "2026-12-17"
     },
@@ -8720,18 +8732,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-012666",
       "kind": "field changed",
-      "name": "Palms Medical Group - Chiefland",
-      "state": "FL",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "410 N Main St, Suite 1, Chiefland, FL 32626-0866",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-012666",
-      "kind": "site moved",
       "name": "Palms Medical Group - Chiefland",
       "state": "FL",
       "to_day": "2026-12-17"
@@ -8893,25 +8893,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "Miami-Dade County",
-      "before": "Not Determined",
-      "field": "county",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-016937",
-      "kind": "field changed",
-      "name": "Nathan B. Young Elementary School",
-      "state": "FL",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "14120 NW 24th Ave, Opa Locka, FL 33054-3799",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-016937",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Nathan B. Young Elementary School",
       "state": "FL",
       "to_day": "2026-12-17"
@@ -8922,9 +8910,9 @@
       "field": "county",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-017017",
+      "key": "BPS-H80-016937",
       "kind": "field changed",
-      "name": "Georgia Jones-Ayers Middle School / Allapattah Middle School",
+      "name": "Nathan B. Young Elementary School",
       "state": "FL",
       "to_day": "2026-12-17"
     },
@@ -8935,7 +8923,19 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-017017",
-      "kind": "site moved",
+      "kind": "address changed",
+      "name": "Georgia Jones-Ayers Middle School / Allapattah Middle School",
+      "state": "FL",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Miami-Dade County",
+      "before": "Not Determined",
+      "field": "county",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-017017",
+      "kind": "field changed",
       "name": "Georgia Jones-Ayers Middle School / Allapattah Middle School",
       "state": "FL",
       "to_day": "2026-12-17"
@@ -8983,8 +8983,20 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-019623",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Palm Center Adult Support Services",
+      "state": "FL",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "470 Strong Rd, Quincy, FL 32351-6006",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-021149",
+      "kind": "address changed",
+      "name": "Crossroad Academy Charter School of Business",
       "state": "FL",
       "to_day": "2026-12-17"
     },
@@ -9001,25 +9013,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "470 Strong Rd, Quincy, FL 32351-6006",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-021149",
-      "kind": "site moved",
-      "name": "Crossroad Academy Charter School of Business",
-      "state": "FL",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "1901 S Congress Ave, Suite 100, Boynton Beach, FL 33426-6556",
       "before": "1901 S Congress Ave, Boynton Beach, FL 33426-6556",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-021256",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "FoundCare Boynton Beach",
       "state": "FL",
       "to_day": "2026-12-17"
@@ -9121,6 +9121,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "5957 Rowan Rd, New Port Richey, FL 34653-4531",
+      "before": "37944 Pasco Ave, Dade City, FL 33525-4215",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-031122",
+      "kind": "address changed",
+      "name": "Mobile Dental Unit",
+      "state": "FL",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Mobile Dental Unit",
       "before": "Premier Community HealthCare Group, Inc. Mobile Dental Clinic #2",
       "field": "site_name",
@@ -9133,25 +9145,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "5957 Rowan Rd, New Port Richey, FL 34653-4531",
-      "before": "37944 Pasco Ave, Dade City, FL 33525-4215",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-031122",
-      "kind": "site moved",
-      "name": "Mobile Dental Unit",
-      "state": "FL",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "1295 NW 40th Ave, Lauderhill, FL 33313-5801",
       "before": "1295 NW 40th Ave, Fort Lauderdale, FL 33313",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-031753",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "BROWARD COMMUNITY AND FAMILY HEALTH CENTER - LAUDERHILL",
       "state": "FL",
       "to_day": "2026-12-17"
@@ -9271,7 +9271,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037402",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "The SEED School of Miami",
       "state": "FL",
       "to_day": "2026-12-17"
@@ -9283,7 +9283,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037519",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Comprehensive Care Center",
       "state": "FL",
       "to_day": "2026-12-17"
@@ -9361,6 +9361,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "4100 Prairie Ave, Miami Beach, FL 33140-3590",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-040757",
+      "kind": "address changed",
+      "name": "North Beach Elementary School",
+      "state": "FL",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Miami-Dade County",
       "before": "Not Determined",
       "field": "county",
@@ -9368,18 +9380,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-040757",
       "kind": "field changed",
-      "name": "North Beach Elementary School",
-      "state": "FL",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "4100 Prairie Ave, Miami Beach, FL 33140-3590",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-040757",
-      "kind": "site moved",
       "name": "North Beach Elementary School",
       "state": "FL",
       "to_day": "2026-12-17"

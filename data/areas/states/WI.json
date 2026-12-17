@@ -1225,6 +1225,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": ", Green Bay, WI 54302-1416",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-007273",
+      "kind": "address changed",
+      "name": "GOLDEN HOUSE - Family Violence Center",
+      "state": "WI",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Brown County",
       "before": "Not Determined",
       "field": "county",
@@ -1232,18 +1244,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-007273",
       "kind": "field changed",
-      "name": "GOLDEN HOUSE - Family Violence Center",
-      "state": "WI",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": ", Green Bay, WI 54302-1416",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-007273",
-      "kind": "site moved",
       "name": "GOLDEN HOUSE - Family Violence Center",
       "state": "WI",
       "to_day": "2026-12-17"
@@ -1285,6 +1285,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "4807 S 2nd St, Milwaukee, WI 53207-5919",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-017011",
+      "kind": "address changed",
+      "name": "Sixteenth Street Community Health Centers - St Anthony High School",
+      "state": "WI",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Milwaukee County",
       "before": "Not Determined",
       "field": "county",
@@ -1297,14 +1309,14 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "4807 S 2nd St, Milwaukee, WI 53207-5919",
+      "after": "4325 N Branch St, Wabeno, WI 54566-9075",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-017011",
-      "kind": "site moved",
-      "name": "Sixteenth Street Community Health Centers - St Anthony High School",
+      "key": "BPS-H80-027204",
+      "kind": "address changed",
+      "name": "Wabeno High School",
       "state": "WI",
       "to_day": "2026-12-17"
     },
@@ -1321,14 +1333,14 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "4325 N Branch St, Wabeno, WI 54566-9075",
+      "after": "411 W 8th St, Washburn, WI 54891-9595",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-027204",
-      "kind": "site moved",
-      "name": "Wabeno High School",
+      "key": "BPS-H80-027487",
+      "kind": "address changed",
+      "name": "School District of Washburn- Washburn Elementary",
       "state": "WI",
       "to_day": "2026-12-17"
     },
@@ -1340,18 +1352,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-027487",
       "kind": "field changed",
-      "name": "School District of Washburn- Washburn Elementary",
-      "state": "WI",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "411 W 8th St, Washburn, WI 54891-9595",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-027487",
-      "kind": "site moved",
       "name": "School District of Washburn- Washburn Elementary",
       "state": "WI",
       "to_day": "2026-12-17"
@@ -1387,7 +1387,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-030525",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Ascension St. Ben's Clinic",
       "state": "WI",
       "to_day": "2026-12-17"
@@ -1399,7 +1399,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-031850",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Hayward School District-  Intermediate (Elementary) School Rm117",
       "state": "WI",
       "to_day": "2026-12-17"

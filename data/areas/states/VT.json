@@ -55,7 +55,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-002272",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Valley Vista",
       "state": "VT",
       "to_day": "2026-12-17"
@@ -85,6 +85,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "64 Industrial Park Rd, Alburgh, VT 05440-4170",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-006154",
+      "kind": "address changed",
+      "name": "Alburg Health Center",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Grand Isle County",
       "before": "Not Determined",
       "field": "county",
@@ -97,14 +109,14 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "64 Industrial Park Rd, Alburgh, VT 05440-4170",
+      "after": "44 Main St, Apartment 400, Richford, VT 05476-1141",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-006154",
-      "kind": "site moved",
-      "name": "Alburg Health Center",
+      "key": "BPS-H80-008444",
+      "kind": "address changed",
+      "name": "Richford Dental Clinic",
       "state": "VT",
       "to_day": "2026-12-17"
     },
@@ -116,18 +128,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-008444",
       "kind": "field changed",
-      "name": "Richford Dental Clinic",
-      "state": "VT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "44 Main St, Apartment 400, Richford, VT 05476-1141",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-008444",
-      "kind": "site moved",
       "name": "Richford Dental Clinic",
       "state": "VT",
       "to_day": "2026-12-17"
@@ -145,6 +145,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "43 Union St, Springfield, VT 05156-3133",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-021584",
+      "kind": "address changed",
+      "name": "Union Street School Health Center",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Windsor County",
       "before": "Not Determined",
       "field": "county",
@@ -152,18 +164,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-021584",
       "kind": "field changed",
-      "name": "Union Street School Health Center",
-      "state": "VT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "43 Union St, Springfield, VT 05156-3133",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-021584",
-      "kind": "site moved",
       "name": "Union Street School Health Center",
       "state": "VT",
       "to_day": "2026-12-17"

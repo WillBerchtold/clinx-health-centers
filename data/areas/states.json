@@ -1088,7 +1088,7 @@
       "sites_not_active": 0
     },
     "GA": {
-      "change_rows": 123,
+      "change_rows": 121,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -2438,7 +2438,7 @@
       "sites_not_active": 0
     },
     "MN": {
-      "change_rows": 84,
+      "change_rows": 82,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -2798,7 +2798,7 @@
       "sites_not_active": 0
     },
     "MT": {
-      "change_rows": 86,
+      "change_rows": 79,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -2888,7 +2888,7 @@
       "sites_not_active": 0
     },
     "NC": {
-      "change_rows": 223,
+      "change_rows": 221,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -3788,7 +3788,7 @@
       "sites_not_active": 0
     },
     "OR": {
-      "change_rows": 80,
+      "change_rows": 79,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -4418,7 +4418,7 @@
       "sites_not_active": 0
     },
     "TN": {
-      "change_rows": 80,
+      "change_rows": 78,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -4688,7 +4688,7 @@
       "sites_not_active": 0
     },
     "VA": {
-      "change_rows": 151,
+      "change_rows": 150,
       "designations": {
         "hpsa-dh": {
           "Designated": {

@@ -13,18 +13,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "915 4th St NW",
-      "before": "915 4th Street Northwest",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6302513542",
-      "kind": "field changed",
-      "name": "BENEFIS TETON RURAL HEALTH CLINIC",
-      "state": "MT",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "63351 US Highway 93",
       "before": "63351 United States Highway 93",
       "field": "address",
@@ -93,18 +81,6 @@
       "key": "DH/6307344758",
       "kind": "field changed",
       "name": "ST LUKE COMMUNITY CLINIC ST IGNATIUS",
-      "state": "MT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "226 9th Ave SE",
-      "before": "226 9th Avenue Southeast",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6307580632",
-      "kind": "field changed",
-      "name": "NORTHERN ROCKIES MEDICAL CLINIC",
       "state": "MT",
       "to_day": "2026-12-17"
     },
@@ -189,18 +165,6 @@
       "key": "DH/6307905232",
       "kind": "field changed",
       "name": "Fort Peck Assiniboine & Sioux Tribes - Spotted Bull Recovery Resource Center",
-      "state": "MT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "126 6th Ave SW",
-      "before": "126 6th Avenue Southwest",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6308115116",
-      "kind": "field changed",
-      "name": "ST LUKE COMMUNITY CLINIC RONAN",
       "state": "MT",
       "to_day": "2026-12-17"
     },
@@ -337,18 +301,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "226 9th Ave SE",
-      "before": "226 9th Avenue Southeast",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7304450748",
-      "kind": "field changed",
-      "name": "NORTHERN ROCKIES MEDICAL CLINIC",
-      "state": "MT",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "",
       "before": "603 1/2 Court Ave",
       "field": "address",
@@ -445,18 +397,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "126 6th Ave SW",
-      "before": "126 6th Avenue Southwest",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7305902924",
-      "kind": "field changed",
-      "name": "ST LUKE COMMUNITY CLINIC RONAN",
-      "state": "MT",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "330 Tract Ln",
       "before": "330 Six Tracts Way",
       "field": "address",
@@ -501,18 +441,6 @@
       "key": "MH/7308827895",
       "kind": "field changed",
       "name": "PROVIDENCE ST JOSEPH MEDICAL CENTER RONAN",
-      "state": "MT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "915 4th St NW",
-      "before": "915 4th Street Northwest",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7309006581",
-      "kind": "field changed",
-      "name": "BENEFIS TETON RURAL HEALTH CLINIC",
       "state": "MT",
       "to_day": "2026-12-17"
     },
@@ -883,8 +811,20 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-022110",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Marias Healthcare Services - Conrad",
+      "state": "MT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "505 E Main St, Cut Bank, MT 59427-3015",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-027732",
+      "kind": "address changed",
+      "name": "Glacier Dental Clinic",
       "state": "MT",
       "to_day": "2026-12-17"
     },
@@ -896,18 +836,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-027732",
       "kind": "field changed",
-      "name": "Glacier Dental Clinic",
-      "state": "MT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "505 E Main St, Cut Bank, MT 59427-3015",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-027732",
-      "kind": "site moved",
       "name": "Glacier Dental Clinic",
       "state": "MT",
       "to_day": "2026-12-17"
@@ -933,18 +861,6 @@
       "key": "BPS-H80-034307",
       "kind": "site kind no longer listed by HRSA",
       "name": "Community Health Care Center - Silver State Bldg - Admin",
-      "state": "MT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "19 1st St NE, Choteau, MT 59422-9201",
-      "before": "19 1st Street Northeast, Choteau, MT 59422-9275",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-035142",
-      "kind": "site moved",
-      "name": "Community Health Care Center - Choteau",
       "state": "MT",
       "to_day": "2026-12-17"
     },
@@ -991,7 +907,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037451",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "One Health - Glendive",
       "state": "MT",
       "to_day": "2026-12-17"
@@ -1046,7 +962,7 @@
     "after"
   ],
   "counts": {
-    "change_rows": 86,
+    "change_rows": 79,
     "designations": {
       "hpsa-dh": {
         "Designated": {

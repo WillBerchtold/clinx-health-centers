@@ -745,6 +745,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "102 N Franklin St, Corydon, IA 50060-1405",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-018671",
+      "kind": "address changed",
+      "name": "Corydon",
+      "state": "IA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Wayne County",
       "before": "Not Determined",
       "field": "county",
@@ -752,18 +764,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-018671",
       "kind": "field changed",
-      "name": "Corydon",
-      "state": "IA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "102 N Franklin St, Corydon, IA 50060-1405",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-018671",
-      "kind": "site moved",
       "name": "Corydon",
       "state": "IA",
       "to_day": "2026-12-17"

@@ -205,6 +205,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "66 Spruce St, Suite 4, Presque Isle, ME 04769-3241",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-000760",
+      "kind": "address changed",
+      "name": "PINES Presque Isle FAMILY HEALTH CENTER",
+      "state": "ME",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Aroostook County",
       "before": "Not Determined",
       "field": "county",
@@ -212,18 +224,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-000760",
       "kind": "field changed",
-      "name": "PINES Presque Isle FAMILY HEALTH CENTER",
-      "state": "ME",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "66 Spruce St, Suite 4, Presque Isle, ME 04769-3241",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-000760",
-      "kind": "site moved",
       "name": "PINES Presque Isle FAMILY HEALTH CENTER",
       "state": "ME",
       "to_day": "2026-12-17"
@@ -241,6 +241,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "15 Reed Dr, Lincoln, ME 04457-1713",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-007472",
+      "kind": "address changed",
+      "name": "Mattanawcook Academy School Based Health Center",
+      "state": "ME",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Penobscot County",
       "before": "Not Determined",
       "field": "county",
@@ -248,18 +260,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-007472",
       "kind": "field changed",
-      "name": "Mattanawcook Academy School Based Health Center",
-      "state": "ME",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "15 Reed Dr, Lincoln, ME 04457-1713",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-007472",
-      "kind": "site moved",
       "name": "Mattanawcook Academy School Based Health Center",
       "state": "ME",
       "to_day": "2026-12-17"
@@ -337,6 +337,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "66 Bridge St, Bucksport, ME 04416-4087",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-027630",
+      "kind": "address changed",
+      "name": "Jewett School",
+      "state": "ME",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Hancock County",
       "before": "Not Determined",
       "field": "county",
@@ -344,18 +356,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-027630",
       "kind": "field changed",
-      "name": "Jewett School",
-      "state": "ME",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "66 Bridge St, Bucksport, ME 04416-4087",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-027630",
-      "kind": "site moved",
       "name": "Jewett School",
       "state": "ME",
       "to_day": "2026-12-17"

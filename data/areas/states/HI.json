@@ -745,6 +745,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "67-292 Goodale Ave, Waialua, HI 96791-9664",
+      "before": "67-272 Goodale Ave, Waialua, HI 96791-9664",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-042468",
+      "kind": "address changed",
+      "name": "Wahiawa Health - Wailua Health Center",
+      "state": "HI",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Wahiawa Health - Wailua Health Center",
       "before": "Wahiawa Health - Waialua Health Center",
       "field": "site_name",
@@ -752,18 +764,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-042468",
       "kind": "field changed",
-      "name": "Wahiawa Health - Wailua Health Center",
-      "state": "HI",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "67-292 Goodale Ave, Waialua, HI 96791-9664",
-      "before": "67-272 Goodale Ave, Waialua, HI 96791-9664",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-042468",
-      "kind": "site moved",
       "name": "Wahiawa Health - Wailua Health Center",
       "state": "HI",
       "to_day": "2026-12-17"

@@ -228,9 +228,14 @@ Kinds for designations (`hpsa`, `mua`):
 | `area redrawn` | The component count or fingerprint changed (the `before` and `after` show both) |
 | `field changed` | Any other kept column changed, one row for each column |
 
-Kinds for sites: `site added`, `site no longer listed`, `site status changed`, `site moved` (the
-street address, city, state or postal code changed; the two addresses are written out in
-`before` and `after`) and `field changed`.
+Kinds for sites: `site added`, `site no longer listed`, `site kind no longer listed by HRSA`,
+`site status changed`, `address written differently`, `address changed` and `field changed`. When
+the street address, city, state or postal code changed, the two addresses are written out in
+`before` and `after`. The change is `address written differently` when the two agree once the
+unit part (suite, apartment, room, floor, building) is left out and both are written in one style,
+with the same city, state and five-digit ZIP Code; otherwise it is `address changed`, which
+includes an address HRSA's file gives where it gave none before, or no longer gives. HRSA's file
+does not say why an address changed, so neither kind says that a site moved.
 
 A change of status also changes dates in HRSA's file, and those appear as `field changed` rows
 beside the status row. ISO date columns are not compared on their own because they only restate

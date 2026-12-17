@@ -853,6 +853,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "1410 Moline St, Apartment 108, Aurora, CO 80010-3625",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-004830",
+      "kind": "address changed",
+      "name": "Forest Manor Apartments",
+      "state": "CO",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Arapahoe County",
       "before": "Not Determined",
       "field": "county",
@@ -860,18 +872,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-004830",
       "kind": "field changed",
-      "name": "Forest Manor Apartments",
-      "state": "CO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "1410 Moline St, Apartment 108, Aurora, CO 80010-3625",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-004830",
-      "kind": "site moved",
       "name": "Forest Manor Apartments",
       "state": "CO",
       "to_day": "2026-12-17"
@@ -889,6 +889,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "15132 E Hampden Ave, Suite G, Aurora, CO 80014-5038",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-005081",
+      "kind": "address changed",
+      "name": "STRIDE CHC  -  Hampden and Chambers",
+      "state": "CO",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Arapahoe County",
       "before": "Not Determined",
       "field": "county",
@@ -901,25 +913,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "15132 E Hampden Ave, Suite G, Aurora, CO 80014-5038",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-005081",
-      "kind": "site moved",
-      "name": "STRIDE CHC  -  Hampden and Chambers",
-      "state": "CO",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "233 Main St, San Luis, CO 81152-5095",
       "before": "233 Main St STE B, San Luis, CO 81152-5095",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-007581",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "San Luis Health Center, Ernesto Pacheco Dental Clinic, or San Luis Physical Therapy and Rehabilitation",
       "state": "CO",
       "to_day": "2026-12-17"
@@ -943,7 +943,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-009521",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Mobile Health Services Van 1",
       "state": "CO",
       "to_day": "2026-12-17"
@@ -1009,6 +1009,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "101 Hamilton Creek Rd, Silverthorne, CO 80498",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-014947",
+      "kind": "address changed",
+      "name": "Silverthorne Elementary",
+      "state": "CO",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Summit County",
       "before": "Not Determined",
       "field": "county",
@@ -1016,18 +1028,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-014947",
       "kind": "field changed",
-      "name": "Silverthorne Elementary",
-      "state": "CO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "101 Hamilton Creek Rd, Silverthorne, CO 80498",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-014947",
-      "kind": "site moved",
       "name": "Silverthorne Elementary",
       "state": "CO",
       "to_day": "2026-12-17"
@@ -1105,6 +1105,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "2880 Monroe Ave, Loveland, CO 80538-3274",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-030681",
+      "kind": "address changed",
+      "name": "Sunrise Thompson Health Clinic",
+      "state": "CO",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Larimer County",
       "before": "Not Determined",
       "field": "county",
@@ -1112,18 +1124,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-030681",
       "kind": "field changed",
-      "name": "Sunrise Thompson Health Clinic",
-      "state": "CO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "2880 Monroe Ave, Loveland, CO 80538-3274",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-030681",
-      "kind": "site moved",
       "name": "Sunrise Thompson Health Clinic",
       "state": "CO",
       "to_day": "2026-12-17"
@@ -1357,6 +1357,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "303 Main St, Wiley, CO 81092-5020",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-042900",
+      "kind": "address changed",
+      "name": "High Plains Wiley Clinic",
+      "state": "CO",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Prowers County",
       "before": "Not Determined",
       "field": "county",
@@ -1364,18 +1376,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-042900",
       "kind": "field changed",
-      "name": "High Plains Wiley Clinic",
-      "state": "CO",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "303 Main St, Wiley, CO 81092-5020",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-042900",
-      "kind": "site moved",
       "name": "High Plains Wiley Clinic",
       "state": "CO",
       "to_day": "2026-12-17"

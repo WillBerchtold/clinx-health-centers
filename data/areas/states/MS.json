@@ -1627,7 +1627,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-000808",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "YAZOO CITY HIGH SCHOOL",
       "state": "MS",
       "to_day": "2026-12-17"
@@ -1927,8 +1927,20 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-012247",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Petal High School",
+      "state": "MS",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "531 Highway 28 E, Taylorsville, MS 39168",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-013409",
+      "kind": "address changed",
+      "name": "Family Health Center Taylorsville",
       "state": "MS",
       "to_day": "2026-12-17"
     },
@@ -1945,25 +1957,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "531 Highway 28 E, Taylorsville, MS 39168",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-013409",
-      "kind": "site moved",
-      "name": "Family Health Center Taylorsville",
-      "state": "MS",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "715 Division St, Biloxi, MS 39530-2209",
       "before": "715A Division St, Biloxi, MS 39530",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-014793",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Biloxi Health Center",
       "state": "MS",
       "to_day": "2026-12-17"
@@ -1981,6 +1981,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "14050 Highway 18, Raymond, MS 39154-9795",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-027100",
+      "kind": "address changed",
+      "name": "Raymond High School",
+      "state": "MS",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Hinds County",
       "before": "Not Determined",
       "field": "county",
@@ -1988,18 +2000,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-027100",
       "kind": "field changed",
-      "name": "Raymond High School",
-      "state": "MS",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "14050 Highway 18, Raymond, MS 39154-9795",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-027100",
-      "kind": "site moved",
       "name": "Raymond High School",
       "state": "MS",
       "to_day": "2026-12-17"
@@ -2113,6 +2113,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "103 Basket St, Itta Bena, MS 38941-2801",
+      "before": "102 Basket St, Itta Bena, MS 38941-2802",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-042845",
+      "kind": "address changed",
+      "name": "DHC-Itta Bena",
+      "state": "MS",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "09/27/2026",
       "before": "09/19/2026",
       "field": "added_to_scope_as_published",
@@ -2120,18 +2132,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-042845",
       "kind": "field changed",
-      "name": "DHC-Itta Bena",
-      "state": "MS",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "103 Basket St, Itta Bena, MS 38941-2801",
-      "before": "102 Basket St, Itta Bena, MS 38941-2802",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-042845",
-      "kind": "site moved",
       "name": "DHC-Itta Bena",
       "state": "MS",
       "to_day": "2026-12-17"

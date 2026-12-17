@@ -1525,6 +1525,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "406 Levee Rd, Saint Joseph, LA 71366-6661",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-008710",
+      "kind": "address changed",
+      "name": "Tensas Dental Clinic",
+      "state": "LA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Tensas Parish",
       "before": "Not Determined",
       "field": "county",
@@ -1532,18 +1544,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-008710",
       "kind": "field changed",
-      "name": "Tensas Dental Clinic",
-      "state": "LA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "406 Levee Rd, Saint Joseph, LA 71366-6661",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-008710",
-      "kind": "site moved",
       "name": "Tensas Dental Clinic",
       "state": "LA",
       "to_day": "2026-12-17"
@@ -1573,6 +1573,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "425 W Lafayette St, Winnfield, LA 71483",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-012690",
+      "kind": "address changed",
+      "name": "Winn Community Dental Center",
+      "state": "LA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Winn Parish",
       "before": "Not Determined",
       "field": "county",
@@ -1580,18 +1592,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-012690",
       "kind": "field changed",
-      "name": "Winn Community Dental Center",
-      "state": "LA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "425 W Lafayette St, Winnfield, LA 71483",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-012690",
-      "kind": "site moved",
       "name": "Winn Community Dental Center",
       "state": "LA",
       "to_day": "2026-12-17"
@@ -1621,6 +1621,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "4739 LA Highway 419, Batchelor, LA 70715-3472",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-017315",
+      "kind": "address changed",
+      "name": "Upper Pointe Coupee Elementary School",
+      "state": "LA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Pointe Coupee Parish",
       "before": "Not Determined",
       "field": "county",
@@ -1633,14 +1645,14 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "4739 LA Highway 419, Batchelor, LA 70715-3472",
+      "after": "63508 Roch Rd, Roseland, LA 70456-1816",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-017315",
-      "kind": "site moved",
-      "name": "Upper Pointe Coupee Elementary School",
+      "key": "BPS-H80-017958",
+      "kind": "address changed",
+      "name": "Southeast Community Health Systems - North Tangi Head Start",
       "state": "LA",
       "to_day": "2026-12-17"
     },
@@ -1652,18 +1664,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-017958",
       "kind": "field changed",
-      "name": "Southeast Community Health Systems - North Tangi Head Start",
-      "state": "LA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "63508 Roch Rd, Roseland, LA 70456-1816",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-017958",
-      "kind": "site moved",
       "name": "Southeast Community Health Systems - North Tangi Head Start",
       "state": "LA",
       "to_day": "2026-12-17"
@@ -1693,6 +1693,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "425 W Lafayette St, Winnfield, LA 71483",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-024994",
+      "kind": "address changed",
+      "name": "Trinity CHC Mobile Dental Center",
+      "state": "LA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Winn Parish",
       "before": "Not Determined",
       "field": "county",
@@ -1705,14 +1717,14 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "425 W Lafayette St, Winnfield, LA 71483",
+      "after": "1501 Abundance St, New Orleans, LA 70119-2098",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-024994",
-      "kind": "site moved",
-      "name": "Trinity CHC Mobile Dental Center",
+      "key": "BPS-H80-027021",
+      "kind": "address changed",
+      "name": "DePaul Community Health Centers - St. Leo the Great School",
       "state": "LA",
       "to_day": "2026-12-17"
     },
@@ -1724,18 +1736,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-027021",
       "kind": "field changed",
-      "name": "DePaul Community Health Centers - St. Leo the Great School",
-      "state": "LA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "1501 Abundance St, New Orleans, LA 70119-2098",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-027021",
-      "kind": "site moved",
       "name": "DePaul Community Health Centers - St. Leo the Great School",
       "state": "LA",
       "to_day": "2026-12-17"
@@ -1807,7 +1807,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-036458",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Provencal Elementary SBHC",
       "state": "LA",
       "to_day": "2026-12-17"
@@ -1819,7 +1819,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-036533",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "DePaul Community Health Centers - Westbank Expressway",
       "state": "LA",
       "to_day": "2026-12-17"

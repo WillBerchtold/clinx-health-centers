@@ -41,7 +41,8 @@ SITE_KINDS = (
     "site no longer listed",
     "site kind no longer listed by HRSA",
     "site status changed",
-    "site moved",
+    "address written differently",
+    "address changed",
     "field changed",
 )
 KINDS = (*DESIGNATION_KINDS, *SITE_KINDS[:-1])
@@ -180,9 +181,14 @@ def site_changes(old_rows: list[Row], new_rows: list[Row], frm: str, to: str) ->
         emit(old[key], "site no longer listed", "site_status", old[key]["site_status"], "")
     for key in sorted(old.keys() & new.keys()):
         before, after = old[key], new[key]
-        moved = not all(vocabulary.same(c, before[c], after[c]) for c in ADDRESS_FIELDS)
-        if moved:
-            emit(after, "site moved", "address", _address(before), _address(after))
+        if not all(vocabulary.same(c, before[c], after[c]) for c in ADDRESS_FIELDS):
+            # The file does not say why an address changed, so neither kind says a site moved.
+            kind = (
+                "address written differently"
+                if vocabulary.same_building(before, after)
+                else "address changed"
+            )
+            emit(after, kind, "address", _address(before), _address(after))
         for column in after:
             if _skip(column) or vocabulary.same(column, before[column], after[column]):
                 continue

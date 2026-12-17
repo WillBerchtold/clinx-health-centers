@@ -937,6 +937,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "150 Lincoln St, Stratford, CT 06614-4093",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-000688",
+      "kind": "address changed",
+      "name": "David Wooster Middle School - SBHC",
+      "state": "CT",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Greater Bridgeport Planning Region",
       "before": "Not Determined",
       "field": "county",
@@ -949,25 +961,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "150 Lincoln St, Stratford, CT 06614-4093",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-000688",
-      "kind": "site moved",
-      "name": "David Wooster Middle School - SBHC",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "1 Shaws Cove, New London, CT 06320-4902",
       "before": "1 Shaws Cv, New London, CT 06320-4902",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-000729",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "COMMUNITY HEALTH CENTER OF NEW LONDON",
       "state": "CT",
       "to_day": "2026-12-17"
@@ -1009,6 +1009,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "481 Gold Star Hwy, Groton, CT 06340-6702",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-009428",
+      "kind": "address changed",
+      "name": "COMMUNITY HEALTH CENTER OF GROTON",
+      "state": "CT",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Southeastern Connecticut Planning Region",
       "before": "Not Determined",
       "field": "county",
@@ -1016,18 +1028,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-009428",
       "kind": "field changed",
-      "name": "COMMUNITY HEALTH CENTER OF GROTON",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "481 Gold Star Hwy, Groton, CT 06340-6702",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-009428",
-      "kind": "site moved",
       "name": "COMMUNITY HEALTH CENTER OF GROTON",
       "state": "CT",
       "to_day": "2026-12-17"
@@ -1057,25 +1057,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "Capitol Planning Region",
-      "before": "Not Determined",
-      "field": "county",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-019693",
-      "kind": "field changed",
-      "name": "Smith Elementary School SBHC",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "142 Rutherford St, New Britain, CT 06051-3299",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-019693",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Smith Elementary School SBHC",
       "state": "CT",
       "to_day": "2026-12-17"
@@ -1086,9 +1074,9 @@
       "field": "county",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-021169",
+      "key": "BPS-H80-019693",
       "kind": "field changed",
-      "name": "Lincoln Elementary School SBHC",
+      "name": "Smith Elementary School SBHC",
       "state": "CT",
       "to_day": "2026-12-17"
     },
@@ -1099,8 +1087,32 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-021169",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Lincoln Elementary School SBHC",
+      "state": "CT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Capitol Planning Region",
+      "before": "Not Determined",
+      "field": "county",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-021169",
+      "kind": "field changed",
+      "name": "Lincoln Elementary School SBHC",
+      "state": "CT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "53 Ellsworth Ave, Danbury, CT 06810-5948",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-021408",
+      "kind": "address changed",
+      "name": "Ellsworth Avenue Elementary School",
       "state": "CT",
       "to_day": "2026-12-17"
     },
@@ -1117,37 +1129,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "53 Ellsworth Ave, Danbury, CT 06810-5948",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-021408",
-      "kind": "site moved",
-      "name": "Ellsworth Avenue Elementary School",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Capitol Planning Region",
-      "before": "Not Determined",
-      "field": "county",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-022208",
-      "kind": "field changed",
-      "name": "Wheeler Family Health and Wellness Center - 49",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "49 Woodland St, Hartford, CT 06105-2337",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-022208",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Wheeler Family Health and Wellness Center - 49",
       "state": "CT",
       "to_day": "2026-12-17"
@@ -1158,9 +1146,9 @@
       "field": "county",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-027473",
+      "key": "BPS-H80-022208",
       "kind": "field changed",
-      "name": "Prudence Crandall School SBHC",
+      "name": "Wheeler Family Health and Wellness Center - 49",
       "state": "CT",
       "to_day": "2026-12-17"
     },
@@ -1171,8 +1159,32 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-027473",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Prudence Crandall School SBHC",
+      "state": "CT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Capitol Planning Region",
+      "before": "Not Determined",
+      "field": "county",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-027473",
+      "kind": "field changed",
+      "name": "Prudence Crandall School SBHC",
+      "state": "CT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "45 Joe Williams Rd, Moodus, CT 06469-1128",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-030328",
+      "kind": "address changed",
+      "name": "East Haddam Elementary School SBHC",
       "state": "CT",
       "to_day": "2026-12-17"
     },
@@ -1184,18 +1196,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-030328",
       "kind": "field changed",
-      "name": "East Haddam Elementary School SBHC",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "45 Joe Williams Rd, Moodus, CT 06469-1128",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-030328",
-      "kind": "site moved",
       "name": "East Haddam Elementary School SBHC",
       "state": "CT",
       "to_day": "2026-12-17"
@@ -1273,6 +1273,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "450 Forbes St, East Hartford, CT 06118-1716",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-LAL-035470",
+      "kind": "address changed",
+      "name": "Sunset Ridge Middle School Based Health Center",
+      "state": "CT",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Capitol Planning Region",
       "before": "",
       "field": "county",
@@ -1280,18 +1292,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-LAL-035470",
       "kind": "field changed",
-      "name": "Sunset Ridge Middle School Based Health Center",
-      "state": "CT",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "450 Forbes St, East Hartford, CT 06118-1716",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-LAL-035470",
-      "kind": "site moved",
       "name": "Sunset Ridge Middle School Based Health Center",
       "state": "CT",
       "to_day": "2026-12-17"

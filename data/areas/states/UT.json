@@ -523,7 +523,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-013214",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Neighborhood Clinic at Mountainview School",
       "state": "UT",
       "to_day": "2026-12-17"
@@ -535,7 +535,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-013490",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Mountainlands Community Health Center - Vernal",
       "state": "UT",
       "to_day": "2026-12-17"

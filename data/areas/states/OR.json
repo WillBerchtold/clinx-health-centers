@@ -517,6 +517,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "44 N 11th Ave, Cornelius, OR 97113-9020",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-002927",
+      "kind": "address changed",
+      "name": "VIRGINIA GARCIA MEMORIAL HEALTH CENTER- CORNELIUS DENTAL",
+      "state": "OR",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Washington County",
       "before": "Not Determined",
       "field": "county",
@@ -524,18 +536,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-002927",
       "kind": "field changed",
-      "name": "VIRGINIA GARCIA MEMORIAL HEALTH CENTER- CORNELIUS DENTAL",
-      "state": "OR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "44 N 11th Ave, Cornelius, OR 97113-9020",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-002927",
-      "kind": "site moved",
       "name": "VIRGINIA GARCIA MEMORIAL HEALTH CENTER- CORNELIUS DENTAL",
       "state": "OR",
       "to_day": "2026-12-17"
@@ -589,6 +589,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "450 S 4th St, Central Point, OR 97502-2297",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-014456",
+      "kind": "address changed",
+      "name": "La Clinica School Based Health Center at Central Point Elementary School",
+      "state": "OR",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Jackson County",
       "before": "Not Determined",
       "field": "county",
@@ -596,18 +608,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-014456",
       "kind": "field changed",
-      "name": "La Clinica School Based Health Center at Central Point Elementary School",
-      "state": "OR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "450 S 4th St, Central Point, OR 97502-2297",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-014456",
-      "kind": "site moved",
       "name": "La Clinica School Based Health Center at Central Point Elementary School",
       "state": "OR",
       "to_day": "2026-12-17"
@@ -709,25 +709,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "Jackson County",
-      "before": "Not Determined",
-      "field": "county",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-027337",
-      "kind": "field changed",
-      "name": "La Clinica School-Based Health Center at Patrick Elementary School",
-      "state": "OR",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "1500 2nd Ave, Gold Hill, OR 97525-9728",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-027337",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "La Clinica School-Based Health Center at Patrick Elementary School",
       "state": "OR",
       "to_day": "2026-12-17"
@@ -738,9 +726,9 @@
       "field": "county",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-027381",
+      "key": "BPS-H80-027337",
       "kind": "field changed",
-      "name": "La Clinica School-Based Health Center at Sams Valley Elementary School",
+      "name": "La Clinica School-Based Health Center at Patrick Elementary School",
       "state": "OR",
       "to_day": "2026-12-17"
     },
@@ -751,7 +739,19 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-027381",
-      "kind": "site moved",
+      "kind": "address changed",
+      "name": "La Clinica School-Based Health Center at Sams Valley Elementary School",
+      "state": "OR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Jackson County",
+      "before": "Not Determined",
+      "field": "county",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-027381",
+      "kind": "field changed",
       "name": "La Clinica School-Based Health Center at Sams Valley Elementary School",
       "state": "OR",
       "to_day": "2026-12-17"
@@ -769,6 +769,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "1322 E McAndrews Rd, Medford, OR 97504-6177",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-030465",
+      "kind": "address changed",
+      "name": "East McAndrews Suite 202",
+      "state": "OR",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Jackson County",
       "before": "Not Determined",
       "field": "county",
@@ -776,18 +788,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-030465",
       "kind": "field changed",
-      "name": "East McAndrews Suite 202",
-      "state": "OR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "1322 E McAndrews Rd, Medford, OR 97504-6177",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-030465",
-      "kind": "site moved",
       "name": "East McAndrews Suite 202",
       "state": "OR",
       "to_day": "2026-12-17"
@@ -849,18 +849,6 @@
       "key": "BPS-H80-032864",
       "kind": "field changed",
       "name": "NHC Mobile Dental",
-      "state": "OR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "2065 NE Tucson Way, Apartment 120, Bend, OR 97701-5182",
-      "before": "2065 NE Tucson Way, Apt 120, Bend, OR 97701-5182",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-032967",
-      "kind": "site moved",
-      "name": "Mosaic Pharmacy - Bend",
       "state": "OR",
       "to_day": "2026-12-17"
     },
@@ -974,7 +962,7 @@
     "after"
   ],
   "counts": {
-    "change_rows": 80,
+    "change_rows": 79,
     "designations": {
       "hpsa-dh": {
         "Designated": {

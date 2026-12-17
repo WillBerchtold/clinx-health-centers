@@ -997,18 +997,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "3804 Executive Ave, Apartment D 1",
-      "before": "3804 Executive Ave APT D1",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7519995161",
-      "kind": "field changed",
-      "name": "Arlandria Health Center",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "Non-Rural=1",
       "before": "Rural=1",
       "field": "rural_status_components",
@@ -1429,6 +1417,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "4260 Crossings Blvd, #2, Prince George, VA 23875-1400",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-004333",
+      "kind": "address changed",
+      "name": "CVHS Hopewell-Prince George",
+      "state": "VA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Prince George County",
       "before": "Not Determined",
       "field": "county",
@@ -1441,25 +1441,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "4260 Crossings Blvd, #2, Prince George, VA 23875-1400",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-004333",
-      "kind": "site moved",
-      "name": "CVHS Hopewell-Prince George",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "1033 28th St, Newport News, VA 23607-4295",
       "before": "1033 28th St, Ste 1, Newport News, VA 23607-4295",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-007798",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "East End Physicians",
       "state": "VA",
       "to_day": "2026-12-17"
@@ -1507,7 +1495,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-014879",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Lunera Health - Dumfries",
       "state": "VA",
       "to_day": "2026-12-17"
@@ -1525,6 +1513,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "5198 Thomas Nelson Hwy, Arrington, VA 22922-2637",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-018074",
+      "kind": "address changed",
+      "name": "Tye River Elementary School",
+      "state": "VA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Nelson County",
       "before": "Not Determined",
       "field": "county",
@@ -1532,18 +1532,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-018074",
       "kind": "field changed",
-      "name": "Tye River Elementary School",
-      "state": "VA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "5198 Thomas Nelson Hwy, Arrington, VA 22922-2637",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-018074",
-      "kind": "site moved",
       "name": "Tye River Elementary School",
       "state": "VA",
       "to_day": "2026-12-17"
@@ -1826,7 +1814,7 @@
     "after"
   ],
   "counts": {
-    "change_rows": 151,
+    "change_rows": 150,
     "designations": {
       "hpsa-dh": {
         "Designated": {

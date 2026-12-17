@@ -2017,6 +2017,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": ", Indianapolis, IN 46202-1305",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-007331",
+      "kind": "address changed",
+      "name": "The Julian Center Clinic",
+      "state": "IN",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Marion County",
       "before": "Not Determined",
       "field": "county",
@@ -2024,18 +2036,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-007331",
       "kind": "field changed",
-      "name": "The Julian Center Clinic",
-      "state": "IN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": ", Indianapolis, IN 46202-1305",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-007331",
-      "kind": "site moved",
       "name": "The Julian Center Clinic",
       "state": "IN",
       "to_day": "2026-12-17"
@@ -2227,7 +2227,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037821",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Meridian Health Services Corp",
       "state": "IN",
       "to_day": "2026-12-17"
@@ -2329,6 +2329,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "1513 Main St, Vincennes, IN 47591-6238",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-042246",
+      "kind": "address changed",
+      "name": "Vigo Elementary",
+      "state": "IN",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Knox County",
       "before": "Not Determined",
       "field": "county",
@@ -2336,18 +2348,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-042246",
       "kind": "field changed",
-      "name": "Vigo Elementary",
-      "state": "IN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "1513 Main St, Vincennes, IN 47591-6238",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-042246",
-      "kind": "site moved",
       "name": "Vigo Elementary",
       "state": "IN",
       "to_day": "2026-12-17"
@@ -2365,25 +2365,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "Knox County",
-      "before": "Not Determined",
-      "field": "county",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-042367",
-      "kind": "field changed",
-      "name": "North Knox Jr/Sr High School",
-      "state": "IN",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "10890 N State Road 159, Bicknell, IN 47512-8184",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-042367",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "North Knox Jr/Sr High School",
       "state": "IN",
       "to_day": "2026-12-17"
@@ -2394,9 +2382,9 @@
       "field": "county",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-042398",
+      "key": "BPS-H80-042367",
       "kind": "field changed",
-      "name": "Tecumseh Harrison Elementary",
+      "name": "North Knox Jr/Sr High School",
       "state": "IN",
       "to_day": "2026-12-17"
     },
@@ -2407,7 +2395,19 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-042398",
-      "kind": "site moved",
+      "kind": "address changed",
+      "name": "Tecumseh Harrison Elementary",
+      "state": "IN",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Knox County",
+      "before": "Not Determined",
+      "field": "county",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-042398",
+      "kind": "field changed",
       "name": "Tecumseh Harrison Elementary",
       "state": "IN",
       "to_day": "2026-12-17"
@@ -2503,7 +2503,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-LAL-033389",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "219 Health Network Inc.",
       "state": "IN",
       "to_day": "2026-12-17"
@@ -2527,7 +2527,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-LAL-035475",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "219 Health Network Inc.",
       "state": "IN",
       "to_day": "2026-12-17"

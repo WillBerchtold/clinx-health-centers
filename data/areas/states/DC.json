@@ -37,25 +37,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "District of Columbia",
-      "before": "Not Determined",
-      "field": "county",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-011008",
-      "kind": "field changed",
-      "name": "H.D. Woodson Student Health Center",
-      "state": "DC",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "540 55th St NE, Washington, DC 20019-6799",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-011008",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "H.D. Woodson Student Health Center",
       "state": "DC",
       "to_day": "2026-12-17"
@@ -66,9 +54,9 @@
       "field": "county",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-012637",
+      "key": "BPS-H80-011008",
       "kind": "field changed",
-      "name": "Central Union Mission",
+      "name": "H.D. Woodson Student Health Center",
       "state": "DC",
       "to_day": "2026-12-17"
     },
@@ -79,7 +67,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-012637",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Central Union Mission",
       "state": "DC",
       "to_day": "2026-12-17"
@@ -90,9 +78,9 @@
       "field": "county",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-015239",
+      "key": "BPS-H80-012637",
       "kind": "field changed",
-      "name": "Powell Elementary School (SBMH)",
+      "name": "Central Union Mission",
       "state": "DC",
       "to_day": "2026-12-17"
     },
@@ -103,8 +91,32 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-015239",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Powell Elementary School (SBMH)",
+      "state": "DC",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "District of Columbia",
+      "before": "Not Determined",
+      "field": "county",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-015239",
+      "kind": "field changed",
+      "name": "Powell Elementary School (SBMH)",
+      "state": "DC",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "4400 Iowa Ave NW, Washington, DC 20011-5604",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-015242",
+      "kind": "address changed",
+      "name": "McFarland Middle School (SBMH)",
       "state": "DC",
       "to_day": "2026-12-17"
     },
@@ -116,18 +128,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-015242",
       "kind": "field changed",
-      "name": "McFarland Middle School (SBMH)",
-      "state": "DC",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "4400 Iowa Ave NW, Washington, DC 20011-5604",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-015242",
-      "kind": "site moved",
       "name": "McFarland Middle School (SBMH)",
       "state": "DC",
       "to_day": "2026-12-17"
@@ -151,7 +151,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-032855",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "The Michelle Obama Southeast Center of Bread for the City",
       "state": "DC",
       "to_day": "2026-12-17"

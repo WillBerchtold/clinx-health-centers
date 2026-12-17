@@ -1963,8 +1963,20 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-013157",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Mount Clemens",
+      "state": "MI",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "200 Arnet St, Suite 150, Ypsilanti, MI 48198-5735",
+      "before": "200 Arnet St, Ypsilanti, MI 48198-5753",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-015495",
+      "kind": "address written differently",
+      "name": "Packard Health East Suite 150",
       "state": "MI",
       "to_day": "2026-12-17"
     },
@@ -1976,18 +1988,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-015495",
       "kind": "field changed",
-      "name": "Packard Health East Suite 150",
-      "state": "MI",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "200 Arnet St, Suite 150, Ypsilanti, MI 48198-5735",
-      "before": "200 Arnet St, Ypsilanti, MI 48198-5753",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-015495",
-      "kind": "site moved",
       "name": "Packard Health East Suite 150",
       "state": "MI",
       "to_day": "2026-12-17"
@@ -2071,7 +2071,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-030550",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Verona Elementary School",
       "state": "MI",
       "to_day": "2026-12-17"
@@ -2143,7 +2143,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037499",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Cedar Springs Middle School",
       "state": "MI",
       "to_day": "2026-12-17"
@@ -2155,7 +2155,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037816",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Family Medical Center - Cass Tech",
       "state": "MI",
       "to_day": "2026-12-17"
@@ -2191,7 +2191,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-038948",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Tri County Middle School E3 Program",
       "state": "MI",
       "to_day": "2026-12-17"
@@ -2203,7 +2203,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-039016",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Traverse City East Middle School E3",
       "state": "MI",
       "to_day": "2026-12-17"

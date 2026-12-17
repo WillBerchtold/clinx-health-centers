@@ -475,7 +475,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-009046",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Family Health Care Clinic, Inc. --Town Creek",
       "state": "AL",
       "to_day": "2026-12-17"
@@ -523,7 +523,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-032744",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Family Health Care Clinic, Inc. Mobile unit2",
       "state": "AL",
       "to_day": "2026-12-17"

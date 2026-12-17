@@ -1693,6 +1693,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "610 E Dr Martin Luther King Jr Dr, Maxton, NC 28364-1800",
+      "before": "610 E Martin Luther King Jr Dr, Maxton, NC 28364-1800",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-004030",
+      "kind": "address changed",
+      "name": "Maxton Medical Center",
+      "state": "NC",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Maxton Medical Center",
       "before": "MAXTON MEDICAL CENTER",
       "field": "site_name",
@@ -1700,18 +1712,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-004030",
       "kind": "field changed",
-      "name": "Maxton Medical Center",
-      "state": "NC",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "610 E Dr Martin Luther King Jr Dr, Maxton, NC 28364-1800",
-      "before": "610 E Martin Luther King Jr Dr, Maxton, NC 28364-1800",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-004030",
-      "kind": "site moved",
       "name": "Maxton Medical Center",
       "state": "NC",
       "to_day": "2026-12-17"
@@ -1771,7 +1771,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-011361",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "GOSHEN MEDICAL CENTER - ROSEWOOD",
       "state": "NC",
       "to_day": "2026-12-17"
@@ -1843,7 +1843,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-017641",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Rural Health Group at Stovall",
       "state": "NC",
       "to_day": "2026-12-17"
@@ -1857,18 +1857,6 @@
       "key": "BPS-H80-018935",
       "kind": "site kind no longer listed by HRSA",
       "name": "Carolina Family Ancillary Services",
-      "state": "NC",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "2365 Springs Rd NE, Hickory, NC 28601-3067",
-      "before": "2365 Springs Road Northeast, Hickory, NC 28601-3067",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-019698",
-      "kind": "site moved",
-      "name": "Catawba Valley Family Medicine - Northeast Hickory",
       "state": "NC",
       "to_day": "2026-12-17"
     },
@@ -1891,7 +1879,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-027067",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Kintegra Family Dentistry - Lincolnton",
       "state": "NC",
       "to_day": "2026-12-17"
@@ -1903,8 +1891,20 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-027194",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Blue Ridge Health - Lake Lure",
+      "state": "NC",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "1430 S Wilmington St, Raleigh, NC 27603-2526",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-027568",
+      "kind": "address changed",
+      "name": "Horizon at Oak City Cares",
       "state": "NC",
       "to_day": "2026-12-17"
     },
@@ -1916,18 +1916,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-027568",
       "kind": "field changed",
-      "name": "Horizon at Oak City Cares",
-      "state": "NC",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "1430 S Wilmington St, Raleigh, NC 27603-2526",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-027568",
-      "kind": "site moved",
       "name": "Horizon at Oak City Cares",
       "state": "NC",
       "to_day": "2026-12-17"
@@ -1951,7 +1939,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-028298",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "GOSHEN MEDICAL CENTER - ROSEWOOD WELLNESS",
       "state": "NC",
       "to_day": "2026-12-17"
@@ -2317,6 +2305,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "642 Highway 274, Vale, NC 28168-7435",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-037197",
+      "kind": "address changed",
+      "name": "Kintegra at North Brook Elementary",
+      "state": "NC",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Lincoln County",
       "before": "Not Determined",
       "field": "county",
@@ -2324,18 +2324,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-037197",
       "kind": "field changed",
-      "name": "Kintegra at North Brook Elementary",
-      "state": "NC",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "642 Highway 274, Vale, NC 28168-7435",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-037197",
-      "kind": "site moved",
       "name": "Kintegra at North Brook Elementary",
       "state": "NC",
       "to_day": "2026-12-17"
@@ -2359,7 +2347,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-038897",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Advance CarePlex - Wake Forest",
       "state": "NC",
       "to_day": "2026-12-17"
@@ -2371,7 +2359,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-039435",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Hertford County High School Based Health Center",
       "state": "NC",
       "to_day": "2026-12-17"
@@ -2389,14 +2377,14 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "216 Patterson Ave SE, Concord, NC 28025-3518",
-      "before": "216 Patterson Avenue Southeast, Concord, NC 28025-3518",
+      "after": ", Hendersonville, NC 28792",
+      "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-040571",
-      "kind": "site moved",
-      "name": "Resource Center at Salvation Army",
+      "key": "BPS-H80-041032",
+      "kind": "address changed",
+      "name": "Blue Ridge Health at Safelight, Inc.",
       "state": "NC",
       "to_day": "2026-12-17"
     },
@@ -2408,18 +2396,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-041032",
       "kind": "field changed",
-      "name": "Blue Ridge Health at Safelight, Inc.",
-      "state": "NC",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": ", Hendersonville, NC 28792",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-041032",
-      "kind": "site moved",
       "name": "Blue Ridge Health at Safelight, Inc.",
       "state": "NC",
       "to_day": "2026-12-17"
@@ -2461,6 +2437,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "451 Knollwood St, Winston Salem, NC 27103-3400",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-041590",
+      "kind": "address changed",
+      "name": "CRCHC at Moore Magnet Elementary School",
+      "state": "NC",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Forsyth County",
       "before": "Not Determined",
       "field": "county",
@@ -2468,18 +2456,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-041590",
       "kind": "field changed",
-      "name": "CRCHC at Moore Magnet Elementary School",
-      "state": "NC",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "451 Knollwood St, Winston Salem, NC 27103-3400",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-041590",
-      "kind": "site moved",
       "name": "CRCHC at Moore Magnet Elementary School",
       "state": "NC",
       "to_day": "2026-12-17"
@@ -2659,7 +2635,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-LAL-037048",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "MAHEC at Old Fort Elementary",
       "state": "NC",
       "to_day": "2026-12-17"
@@ -2671,7 +2647,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-LAL-041973",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "BDIHS Durham",
       "state": "NC",
       "to_day": "2026-12-17"
@@ -2690,7 +2666,7 @@
     "after"
   ],
   "counts": {
-    "change_rows": 223,
+    "change_rows": 221,
     "designations": {
       "hpsa-dh": {
         "Designated": {

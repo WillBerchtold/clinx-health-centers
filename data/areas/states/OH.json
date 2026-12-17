@@ -1699,7 +1699,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-012809",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "HealthSource Lebanon",
       "state": "OH",
       "to_day": "2026-12-17"
@@ -1765,6 +1765,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "4290 N James H McGee Blvd, Dayton, OH 45417-9577",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-018574",
+      "kind": "address changed",
+      "name": "Community Health Centers of Greater Dayton - Mobile Health Unit",
+      "state": "OH",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Montgomery County",
       "before": "Not Determined",
       "field": "county",
@@ -1772,18 +1784,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-018574",
       "kind": "field changed",
-      "name": "Community Health Centers of Greater Dayton - Mobile Health Unit",
-      "state": "OH",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "4290 N James H McGee Blvd, Dayton, OH 45417-9577",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-018574",
-      "kind": "site moved",
       "name": "Community Health Centers of Greater Dayton - Mobile Health Unit",
       "state": "OH",
       "to_day": "2026-12-17"
@@ -1885,6 +1885,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": ", Columbus, OH 43219",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-027157",
+      "kind": "address changed",
+      "name": "CHOICES Domestic Violence Shelter",
+      "state": "OH",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Franklin County",
       "before": "Not Determined",
       "field": "county",
@@ -1892,18 +1904,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-027157",
       "kind": "field changed",
-      "name": "CHOICES Domestic Violence Shelter",
-      "state": "OH",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": ", Columbus, OH 43219",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-027157",
-      "kind": "site moved",
       "name": "CHOICES Domestic Violence Shelter",
       "state": "OH",
       "to_day": "2026-12-17"
@@ -1939,7 +1939,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-029457",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "FHS - Sandusky High School",
       "state": "OH",
       "to_day": "2026-12-17"
@@ -1975,7 +1975,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-031955",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Knox County Dental",
       "state": "OH",
       "to_day": "2026-12-17"
@@ -2101,6 +2101,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": ", Mount Vernon, OH 43050-2410",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-038328",
+      "kind": "address changed",
+      "name": "KCCHC ND Mount Vernon",
+      "state": "OH",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Knox County",
       "before": "Not Determined",
       "field": "county",
@@ -2108,18 +2120,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-038328",
       "kind": "field changed",
-      "name": "KCCHC ND Mount Vernon",
-      "state": "OH",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": ", Mount Vernon, OH 43050-2410",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-038328",
-      "kind": "site moved",
       "name": "KCCHC ND Mount Vernon",
       "state": "OH",
       "to_day": "2026-12-17"

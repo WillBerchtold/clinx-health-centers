@@ -2785,6 +2785,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "424 Hahlo St, Houston, TX 77020-3022",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-002728",
+      "kind": "address changed",
+      "name": "Denver Harbor Family Health Center",
+      "state": "TX",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Harris County",
       "before": "Not Determined",
       "field": "county",
@@ -2792,18 +2804,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-002728",
       "kind": "field changed",
-      "name": "Denver Harbor Family Health Center",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "424 Hahlo St, Houston, TX 77020-3022",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-002728",
-      "kind": "site moved",
       "name": "Denver Harbor Family Health Center",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3013,6 +3013,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "10335 US Highway 290 E, Manor, TX 78653-4686",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-014855",
+      "kind": "address changed",
+      "name": "Manor Mustang Health Center",
+      "state": "TX",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Travis County",
       "before": "Not Determined",
       "field": "county",
@@ -3025,14 +3037,14 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "10335 US Highway 290 E, Manor, TX 78653-4686",
+      "after": "533 FM-359, Brookshire, TX 77423-9006",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-014855",
-      "kind": "site moved",
-      "name": "Manor Mustang Health Center",
+      "key": "BPS-H80-014913",
+      "kind": "address changed",
+      "name": "Brookshire Center",
       "state": "TX",
       "to_day": "2026-12-17"
     },
@@ -3044,18 +3056,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-014913",
       "kind": "field changed",
-      "name": "Brookshire Center",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "533 FM-359, Brookshire, TX 77423-9006",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-014913",
-      "kind": "site moved",
       "name": "Brookshire Center",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3127,7 +3127,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-018765",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "CommuniCare Health Centers - Potranco",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3169,6 +3169,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "14674 Greg Dr, El Paso, TX 79938-9241",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-024983",
+      "kind": "address changed",
+      "name": "Family Planning Primary Care Mobile",
+      "state": "TX",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "El Paso County",
       "before": "Not Determined",
       "field": "county",
@@ -3176,18 +3188,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-024983",
       "kind": "field changed",
-      "name": "Family Planning Primary Care Mobile",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "14674 Greg Dr, El Paso, TX 79938-9241",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-024983",
-      "kind": "site moved",
       "name": "Family Planning Primary Care Mobile",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3259,7 +3259,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-029644",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "CommUnityCare Riverside Pediatrics",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3277,6 +3277,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "5400 Sun Valley Dr, El Paso, TX 79924-3498",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-030231",
+      "kind": "address changed",
+      "name": "Andress High School",
+      "state": "TX",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "El Paso County",
       "before": "Not Determined",
       "field": "county",
@@ -3284,18 +3296,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-030231",
       "kind": "field changed",
-      "name": "Andress High School",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "5400 Sun Valley Dr, El Paso, TX 79924-3498",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-030231",
-      "kind": "site moved",
       "name": "Andress High School",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3309,6 +3309,18 @@
       "key": "BPS-H80-030353",
       "kind": "site kind no longer listed by HRSA",
       "name": "Tyler Family Circle of Care - Admin Office Houston St.",
+      "state": "TX",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "4105 Maplewood Ave, Suite 1000, Wichita Falls, TX 76308-2934",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-030520",
+      "kind": "address changed",
+      "name": "chc Pediatrics at Sikes Lake",
       "state": "TX",
       "to_day": "2026-12-17"
     },
@@ -3337,18 +3349,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "4105 Maplewood Ave, Suite 1000, Wichita Falls, TX 76308-2934",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-030520",
-      "kind": "site moved",
-      "name": "chc Pediatrics at Sikes Lake",
-      "state": "TX",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "",
       "before": "Administrative",
       "field": "site_role",
@@ -3367,7 +3367,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-031234",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "YES Prep North Central Elementary",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3379,7 +3379,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-031362",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Bee Busy Wellness Center - Bissonnet",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3463,7 +3463,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-034235",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "CommuniCare Health Centers - Encino Park",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3487,7 +3487,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-034420",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "CommuniCare Health Centers - Stone Oak",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3523,7 +3523,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-036083",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Ft. Hancock Clinic",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3655,7 +3655,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-039336",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Sambrano Elementary School",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3667,7 +3667,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-039390",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Wellness Pointe - LISD - Bailey Elementary",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3691,7 +3691,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-039800",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Wellness Pointe - LISD - Foster Middle School",
       "state": "TX",
       "to_day": "2026-12-17"
@@ -3703,7 +3703,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-039961",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Frontera Healthcare Fredericksburg Clinic",
       "state": "TX",
       "to_day": "2026-12-17"

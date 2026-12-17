@@ -2659,7 +2659,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-002201",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "SWOPE HEALTH SERVICES CENTRAL.",
       "state": "MO",
       "to_day": "2026-12-17"
@@ -2695,7 +2695,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-005926",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "MOBILE MEDICAL CLINIC.",
       "state": "MO",
       "to_day": "2026-12-17"
@@ -2749,6 +2749,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "506 Rosewood Dr, Kirksville, MO 63501-2437",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-027389",
+      "kind": "address changed",
+      "name": "Kirksville Veteran's Clinic",
+      "state": "MO",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Adair County",
       "before": "Not Determined",
       "field": "county",
@@ -2761,25 +2773,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "506 Rosewood Dr, Kirksville, MO 63501-2437",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-027389",
-      "kind": "site moved",
-      "name": "Kirksville Veteran's Clinic",
-      "state": "MO",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "3801 Dr Martin Luther King Jr Blvd, Kansas City, MO 64130-2807",
       "before": "Dr Martin Luther King Junior Blvd, Kansas City, MO 64129-1993",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-029770",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Mobile Dental Unit.",
       "state": "MO",
       "to_day": "2026-12-17"
@@ -2815,7 +2815,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-033119",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Missouri Highlands Health Care - Poplar Bluff",
       "state": "MO",
       "to_day": "2026-12-17"
@@ -2935,7 +2935,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-040198",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Mobile Dental Unit #2",
       "state": "MO",
       "to_day": "2026-12-17"
@@ -2947,7 +2947,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-040201",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Pediatric Mobile Unit",
       "state": "MO",
       "to_day": "2026-12-17"

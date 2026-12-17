@@ -8233,6 +8233,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "1508 Garces Hwy, Suite 1, Delano, CA 93215-3607",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-001535",
+      "kind": "address changed",
+      "name": "Delano Community Health Center",
+      "state": "CA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Kern County",
       "before": "Not Determined",
       "field": "county",
@@ -8240,18 +8252,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-001535",
       "kind": "field changed",
-      "name": "Delano Community Health Center",
-      "state": "CA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "1508 Garces Hwy, Suite 1, Delano, CA 93215-3607",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-001535",
-      "kind": "site moved",
       "name": "Delano Community Health Center",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -8305,6 +8305,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "4815 Valley Blvd, #C, Los Angeles, CA 90032-3314",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-002058",
+      "kind": "address changed",
+      "name": "ARROYO VISTA FAMILY HEALTH CENTER ~ El Sereno Valley",
+      "state": "CA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Los Angeles County",
       "before": "Not Determined",
       "field": "county",
@@ -8312,18 +8324,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-002058",
       "kind": "field changed",
-      "name": "ARROYO VISTA FAMILY HEALTH CENTER ~ El Sereno Valley",
-      "state": "CA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "4815 Valley Blvd, #C, Los Angeles, CA 90032-3314",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-002058",
-      "kind": "site moved",
       "name": "ARROYO VISTA FAMILY HEALTH CENTER ~ El Sereno Valley",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -8527,7 +8527,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-007991",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Gateway Community School (Camarillo)",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -8563,7 +8563,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-008858",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "SJCH at Dominguez High School",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -8593,6 +8593,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "510 Cypress St, Suite D, Fort Bragg, CA 95437-5486",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-010864",
+      "kind": "address changed",
+      "name": "Mendocino Coast Clinics, Inc.",
+      "state": "CA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Mendocino County",
       "before": "Not Determined",
       "field": "county",
@@ -8600,18 +8612,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-010864",
       "kind": "field changed",
-      "name": "Mendocino Coast Clinics, Inc.",
-      "state": "CA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "510 Cypress St, Suite D, Fort Bragg, CA 95437-5486",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-010864",
-      "kind": "site moved",
       "name": "Mendocino Coast Clinics, Inc.",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -8665,6 +8665,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "6550 Front St, Forestville, CA 95436-9116",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-011916",
+      "kind": "address changed",
+      "name": "Forestville Wellness Center",
+      "state": "CA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Sonoma County",
       "before": "Not Determined",
       "field": "county",
@@ -8672,18 +8684,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-011916",
       "kind": "field changed",
-      "name": "Forestville Wellness Center",
-      "state": "CA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "6550 Front St, Forestville, CA 95436-9116",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-011916",
-      "kind": "site moved",
       "name": "Forestville Wellness Center",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -8719,8 +8719,20 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-012417",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Downtown Family Health Center at Connections",
+      "state": "CA",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "4600 Panama Ln, Unit 102B, Bakersfield, CA 93313-3511",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-012508",
+      "kind": "address changed",
+      "name": "Omni Family Health",
       "state": "CA",
       "to_day": "2026-12-17"
     },
@@ -8732,18 +8744,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-012508",
       "kind": "field changed",
-      "name": "Omni Family Health",
-      "state": "CA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "4600 Panama Ln, Unit 102B, Bakersfield, CA 93313-3511",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-012508",
-      "kind": "site moved",
       "name": "Omni Family Health",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -8809,6 +8809,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "644 14th St, Oakland, CA 94612-1253",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-014323",
+      "kind": "address changed",
+      "name": "Dellums Apartment - Supportive Housing Program",
+      "state": "CA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Alameda County",
       "before": "Not Determined",
       "field": "county",
@@ -8816,18 +8828,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-014323",
       "kind": "field changed",
-      "name": "Dellums Apartment - Supportive Housing Program",
-      "state": "CA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "644 14th St, Oakland, CA 94612-1253",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-014323",
-      "kind": "site moved",
       "name": "Dellums Apartment - Supportive Housing Program",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -8857,6 +8857,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "1422 Noriega St, San Francisco, CA 94122-4432",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-015071",
+      "kind": "address changed",
+      "name": "NEMS SUNSET ENROLLMENT SERVICE CENTER AND RADIOLOGY",
+      "state": "CA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "San Francisco County",
       "before": "Not Determined",
       "field": "county",
@@ -8864,18 +8876,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-015071",
       "kind": "field changed",
-      "name": "NEMS SUNSET ENROLLMENT SERVICE CENTER AND RADIOLOGY",
-      "state": "CA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "1422 Noriega St, San Francisco, CA 94122-4432",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-015071",
-      "kind": "site moved",
       "name": "NEMS SUNSET ENROLLMENT SERVICE CENTER AND RADIOLOGY",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -8935,7 +8935,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-016982",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "EL PROYECTO DEL BARRIO--NORTHRIDGE COMMUNITY CLINIC",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -9025,6 +9025,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "4300 Cutting Blvd, Richmond, CA 94804-3399",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-017810",
+      "kind": "address changed",
+      "name": "Kennedy High School Health Clinic",
+      "state": "CA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Contra Costa County",
       "before": "Not Determined",
       "field": "county",
@@ -9032,18 +9044,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-017810",
       "kind": "field changed",
-      "name": "Kennedy High School Health Clinic",
-      "state": "CA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "4300 Cutting Blvd, Richmond, CA 94804-3399",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-017810",
-      "kind": "site moved",
       "name": "Kennedy High School Health Clinic",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -9121,6 +9121,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "4415 S Central Ave, Los Angeles, CA 90011-3629",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-018946",
+      "kind": "address changed",
+      "name": "SCFHC Medical/Dental Annex",
+      "state": "CA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Los Angeles County",
       "before": "Not Determined",
       "field": "county",
@@ -9128,18 +9140,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-018946",
       "kind": "field changed",
-      "name": "SCFHC Medical/Dental Annex",
-      "state": "CA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "4415 S Central Ave, Los Angeles, CA 90011-3629",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-018946",
-      "kind": "site moved",
       "name": "SCFHC Medical/Dental Annex",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -9283,7 +9283,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-021520",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Cares Community Health dba One Community Health Arden-Arcade Campus",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -9313,6 +9313,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "14117 Hubbard St, Sylmar, CA 91342-4700",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-021700",
+      "kind": "address changed",
+      "name": "Community Medical Wellness Centers USA-Sylmar",
+      "state": "CA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Los Angeles County",
       "before": "Not Determined",
       "field": "county",
@@ -9320,18 +9332,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-021700",
       "kind": "field changed",
-      "name": "Community Medical Wellness Centers USA-Sylmar",
-      "state": "CA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "14117 Hubbard St, Sylmar, CA 91342-4700",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-021700",
-      "kind": "site moved",
       "name": "Community Medical Wellness Centers USA-Sylmar",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -9649,25 +9649,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "Los Angeles County",
-      "before": "Not Determined",
-      "field": "county",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-027637",
-      "kind": "field changed",
-      "name": "The Childrens Clinic - S. Mark Taper Foundation Childrens Clinic Family Health Center",
-      "state": "CA",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "455 E Columbia St, Long Beach, CA 90806-1602",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-027637",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "The Childrens Clinic - S. Mark Taper Foundation Childrens Clinic Family Health Center",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -9678,9 +9666,9 @@
       "field": "county",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-027638",
+      "key": "BPS-H80-027637",
       "kind": "field changed",
-      "name": "Children's Hospital Los Angeles - Ruth's Place",
+      "name": "The Childrens Clinic - S. Mark Taper Foundation Childrens Clinic Family Health Center",
       "state": "CA",
       "to_day": "2026-12-17"
     },
@@ -9691,20 +9679,20 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-027638",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Children's Hospital Los Angeles - Ruth's Place",
       "state": "CA",
       "to_day": "2026-12-17"
     },
     {
-      "after": "Ventura County",
+      "after": "Los Angeles County",
       "before": "Not Determined",
       "field": "county",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-027701",
+      "key": "BPS-H80-027638",
       "kind": "field changed",
-      "name": "Frontier High School",
+      "name": "Children's Hospital Los Angeles - Ruth's Place",
       "state": "CA",
       "to_day": "2026-12-17"
     },
@@ -9715,7 +9703,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-027701",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Frontier High School",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -9726,9 +9714,9 @@
       "field": "county",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-027752",
+      "key": "BPS-H80-027701",
       "kind": "field changed",
-      "name": "Channel Islands High School",
+      "name": "Frontier High School",
       "state": "CA",
       "to_day": "2026-12-17"
     },
@@ -9739,8 +9727,32 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-027752",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Channel Islands High School",
+      "state": "CA",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Ventura County",
+      "before": "Not Determined",
+      "field": "county",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-027752",
+      "kind": "field changed",
+      "name": "Channel Islands High School",
+      "state": "CA",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "4500 Tierra Rejada Rd, Moorpark, CA 93021-9772",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-027754",
+      "kind": "address changed",
+      "name": "Moorpark High School",
       "state": "CA",
       "to_day": "2026-12-17"
     },
@@ -9752,18 +9764,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-027754",
       "kind": "field changed",
-      "name": "Moorpark High School",
-      "state": "CA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "4500 Tierra Rejada Rd, Moorpark, CA 93021-9772",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-027754",
-      "kind": "site moved",
       "name": "Moorpark High School",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -9913,6 +9913,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "4074 Fairmount Ave, San Diego, CA 92105-1608",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-030578",
+      "kind": "address changed",
+      "name": "La Maestra City Heights Clinic",
+      "state": "CA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "San Diego County",
       "before": "Not Determined",
       "field": "county",
@@ -9920,18 +9932,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-030578",
       "kind": "field changed",
-      "name": "La Maestra City Heights Clinic",
-      "state": "CA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "4074 Fairmount Ave, San Diego, CA 92105-1608",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-030578",
-      "kind": "site moved",
       "name": "La Maestra City Heights Clinic",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -10075,8 +10075,20 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-031631",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Center for Family Health & Education, Inc dba Priority Care Medical Group - Long Beach 2",
+      "state": "CA",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "14630 Armstrong Woods Rd, Guerneville, CA 95446-9559",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-031720",
+      "kind": "address changed",
+      "name": "School Clinic - Guerneville",
       "state": "CA",
       "to_day": "2026-12-17"
     },
@@ -10088,18 +10100,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-031720",
       "kind": "field changed",
-      "name": "School Clinic - Guerneville",
-      "state": "CA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "14630 Armstrong Woods Rd, Guerneville, CA 95446-9559",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-031720",
-      "kind": "site moved",
       "name": "School Clinic - Guerneville",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -10135,7 +10135,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-031924",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Benevolence Health Center- Alvarado",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -10147,7 +10147,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-031925",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Benevolence Health Center - Sylmar",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -10207,7 +10207,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-032389",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "HealthRIGHT 360 Integrated Care Center",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -10231,7 +10231,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-032456",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Camino Health Center - San Clemente",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -10537,6 +10537,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "2252 W Winton Ave, Hayward, CA 94545-1212",
+      "before": "2000 Doolittle Dr, San Leandro, CA 94577-3277",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-035110",
+      "kind": "address changed",
+      "name": "AHS Mobile - Unit #1",
+      "state": "CA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "AHS Mobile - Unit #1",
       "before": "AHS Mobile Unit #1",
       "field": "site_name",
@@ -10544,18 +10556,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-035110",
       "kind": "field changed",
-      "name": "AHS Mobile - Unit #1",
-      "state": "CA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "2252 W Winton Ave, Hayward, CA 94545-1212",
-      "before": "2000 Doolittle Dr, San Leandro, CA 94577-3277",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-035110",
-      "kind": "site moved",
       "name": "AHS Mobile - Unit #1",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -10915,7 +10915,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037061",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Felicita Elementary School",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -10927,7 +10927,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037063",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "North Broadway Elementary School",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -10939,7 +10939,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037064",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Orange Glen Elementary School",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -10951,7 +10951,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037182",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Lincoln Elementary School",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -10963,7 +10963,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037183",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Pioneer Elementary School",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -10975,7 +10975,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037184",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Reidy Creek Elementary School",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -11077,6 +11077,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "2252 W Winton Ave, Hayward, CA 94545-1212",
+      "before": "1699 W Grand Ave, Oakland, CA 94607-1606",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-037756",
+      "kind": "address changed",
+      "name": "AHS Mobile - Unit #2",
+      "state": "CA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "AHS Mobile - Unit #2",
       "before": "AHS Mobile Unit #2",
       "field": "site_name",
@@ -11084,18 +11096,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-037756",
       "kind": "field changed",
-      "name": "AHS Mobile - Unit #2",
-      "state": "CA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "2252 W Winton Ave, Hayward, CA 94545-1212",
-      "before": "1699 W Grand Ave, Oakland, CA 94607-1606",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-037756",
-      "kind": "site moved",
       "name": "AHS Mobile - Unit #2",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -11821,6 +11821,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "1600 N Imperial Ave, Imperial, CA 92251-1398",
+      "before": "1600 N Imperial Ave, El Centro, CA 92243",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-041414",
+      "kind": "address changed",
+      "name": "PACE by Innercare",
+      "state": "CA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "PACE by Innercare",
       "before": "Innercare Imperial and PACE",
       "field": "site_name",
@@ -11828,18 +11840,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-041414",
       "kind": "field changed",
-      "name": "PACE by Innercare",
-      "state": "CA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "1600 N Imperial Ave, Imperial, CA 92251-1398",
-      "before": "1600 N Imperial Ave, El Centro, CA 92243",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-041414",
-      "kind": "site moved",
       "name": "PACE by Innercare",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -12763,7 +12763,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-LAL-009767",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Kings Winery Medical Clinic",
       "state": "CA",
       "to_day": "2026-12-17"
@@ -12931,7 +12931,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-LAL-030851",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "San Judas Community Health Center - Wilshire",
       "state": "CA",
       "to_day": "2026-12-17"

@@ -229,6 +229,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "50 Goodridge St, Lynn, MA 01902-2699",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-005961",
+      "kind": "address changed",
+      "name": "LYNN ENGLISH HIGH SCHOOL",
+      "state": "MA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Essex County",
       "before": "Not Determined",
       "field": "county",
@@ -236,18 +248,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-005961",
       "kind": "field changed",
-      "name": "LYNN ENGLISH HIGH SCHOOL",
-      "state": "MA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "50 Goodridge St, Lynn, MA 01902-2699",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-005961",
-      "kind": "site moved",
       "name": "LYNN ENGLISH HIGH SCHOOL",
       "state": "MA",
       "to_day": "2026-12-17"
@@ -337,6 +337,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "505 Congress St, Boston, MA 02210-2902",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-018771",
+      "kind": "address changed",
+      "name": "Seaport",
+      "state": "MA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Suffolk County",
       "before": "Not Determined",
       "field": "county",
@@ -344,18 +356,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-018771",
       "kind": "field changed",
-      "name": "Seaport",
-      "state": "MA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "505 Congress St, Boston, MA 02210-2902",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-018771",
-      "kind": "site moved",
       "name": "Seaport",
       "state": "MA",
       "to_day": "2026-12-17"
@@ -409,6 +409,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "401 Acushnet Ave, New Bedford, MA 02740-6237",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-024602",
+      "kind": "address changed",
+      "name": "Acushnet Ave",
+      "state": "MA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Bristol County",
       "before": "Not Determined",
       "field": "county",
@@ -421,14 +433,14 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "401 Acushnet Ave, New Bedford, MA 02740-6237",
+      "after": "482 Lowell St, Lawrence, MA 01841-4598",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-024602",
-      "kind": "site moved",
-      "name": "Acushnet Ave",
+      "key": "BPS-H80-027268",
+      "kind": "address changed",
+      "name": "Pegasus House",
       "state": "MA",
       "to_day": "2026-12-17"
     },
@@ -440,18 +452,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-027268",
       "kind": "field changed",
-      "name": "Pegasus House",
-      "state": "MA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "482 Lowell St, Lawrence, MA 01841-4598",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-027268",
-      "kind": "site moved",
       "name": "Pegasus House",
       "state": "MA",
       "to_day": "2026-12-17"

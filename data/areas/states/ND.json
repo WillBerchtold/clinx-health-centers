@@ -415,8 +415,20 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-029405",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Community Health Service Inc. - Grafton",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "128 Foussard Ave NE, Saint John, ND 58369-4003",
+      "before": "128 Foussard Ave SE, Saint John, ND 58369",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-033122",
+      "kind": "address changed",
+      "name": "St. John Health Center",
       "state": "ND",
       "to_day": "2026-12-17"
     },
@@ -428,18 +440,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-033122",
       "kind": "field changed",
-      "name": "St. John Health Center",
-      "state": "ND",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "128 Foussard Ave NE, Saint John, ND 58369-4003",
-      "before": "128 Foussard Ave SE, Saint John, ND 58369",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-033122",
-      "kind": "site moved",
       "name": "St. John Health Center",
       "state": "ND",
       "to_day": "2026-12-17"

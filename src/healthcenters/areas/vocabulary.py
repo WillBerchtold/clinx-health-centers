@@ -84,6 +84,12 @@ _WORDS = {
     "BUILDING": "BLDG",
     "ROOM": "RM",
     "FLOOR": "FL",
+    "APARTMENT": "APT",
+    "JUNIOR": "JR",
+    "NORTHEAST": "NE",
+    "NORTHWEST": "NW",
+    "SOUTHEAST": "SE",
+    "SOUTHWEST": "SW",
     "NORTH": "N",
     "SOUTH": "S",
     "EAST": "E",
@@ -106,6 +112,36 @@ def street(text: str) -> str:
     """Return a street address in one fixed style: capitals, short words, no punctuation."""
     words = re.sub(r"[^A-Z0-9]+", " ", text.upper().replace("#", " STE ")).split()
     return "".join(_WORDS.get(w, w) for w in words)
+
+
+# Words that start the unit part of a street address (a suite, room, floor or building).
+_UNIT_WORDS = frozenset({"STE", "APT", "UNIT", "RM", "FL", "BLDG", "SPC", "DEPT"})
+
+
+def building(text: str) -> str:
+    """Return a street address in the style of ``street``, without its unit (suite, room, floor)."""
+    plain = re.sub(r"[^A-Z0-9]+", " ", text.upper().replace("#", " STE "))
+    words = [_WORDS.get(w, w) for w in plain.split()]
+    for at, word in enumerate(words):
+        if at > 0 and word in _UNIT_WORDS:
+            words = words[:at]
+            break
+    return "".join(words)
+
+
+def same_building(before: dict[str, str], after: dict[str, str]) -> bool:
+    """Return True if two site addresses differ only in a unit part or in style.
+
+    That is: the same street address without its unit, city, state and five-digit ZIP Code. A blank
+    street address is never the same.
+    """
+    return (
+        building(before["address"]) != ""
+        and building(before["address"]) == building(after["address"])
+        and street(before["city"]) == street(after["city"])
+        and before["state"] == after["state"]
+        and zip5(before["postal_code"]) == zip5(after["postal_code"])
+    )
 
 
 def zip5(text: str) -> str:

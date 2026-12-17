@@ -1591,7 +1591,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-002182",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Toulon Community Health Center",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -1621,6 +1621,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "5401 S Wentworth Ave, Chicago, IL 60609-6300",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-003986",
+      "kind": "address changed",
+      "name": "ACCESS Grand Boulevard Health and Specialty Center",
+      "state": "IL",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Cook County",
       "before": "Not Determined",
       "field": "county",
@@ -1628,18 +1640,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-003986",
       "kind": "field changed",
-      "name": "ACCESS Grand Boulevard Health and Specialty Center",
-      "state": "IL",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "5401 S Wentworth Ave, Chicago, IL 60609-6300",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-003986",
-      "kind": "site moved",
       "name": "ACCESS Grand Boulevard Health and Specialty Center",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -1675,7 +1675,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-005295",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "ACCESS Blue Island Family Health Center",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -1717,6 +1717,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": ", Joliet, IL 60433",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-010960",
+      "kind": "address changed",
+      "name": "Mobile Medical and Dental Unit",
+      "state": "IL",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Will County",
       "before": "Not Determined",
       "field": "county",
@@ -1724,18 +1736,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-010960",
       "kind": "field changed",
-      "name": "Mobile Medical and Dental Unit",
-      "state": "IL",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": ", Joliet, IL 60433",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-010960",
-      "kind": "site moved",
       "name": "Mobile Medical and Dental Unit",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -1777,6 +1777,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "402 N Saint Louis Ave, Chicago, IL 60624-1332",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-015423",
+      "kind": "address changed",
+      "name": "LCHC at Breakthrough Men's Shelter",
+      "state": "IL",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Cook County",
       "before": "Not Determined",
       "field": "county",
@@ -1784,18 +1796,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-015423",
       "kind": "field changed",
-      "name": "LCHC at Breakthrough Men's Shelter",
-      "state": "IL",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "402 N Saint Louis Ave, Chicago, IL 60624-1332",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-015423",
-      "kind": "site moved",
       "name": "LCHC at Breakthrough Men's Shelter",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -1813,25 +1813,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "Macoupin County",
-      "before": "Not Determined",
-      "field": "county",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-019679",
-      "kind": "field changed",
-      "name": "Gillespie Community Unit School District #7",
-      "state": "IL",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "510 W Elm St, Gillespie, IL 62033-1197",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-019679",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Gillespie Community Unit School District #7",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -1842,9 +1830,9 @@
       "field": "county",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-019680",
+      "key": "BPS-H80-019679",
       "kind": "field changed",
-      "name": "Bunker Hill Community Unit School District #8",
+      "name": "Gillespie Community Unit School District #7",
       "state": "IL",
       "to_day": "2026-12-17"
     },
@@ -1855,8 +1843,32 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-019680",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Bunker Hill Community Unit School District #8",
+      "state": "IL",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Macoupin County",
+      "before": "Not Determined",
+      "field": "county",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-019680",
+      "kind": "field changed",
+      "name": "Bunker Hill Community Unit School District #8",
+      "state": "IL",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": ", Chicago, IL 60624",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-020774",
+      "kind": "address changed",
+      "name": "LCHC at Neopolitan Lighthouse",
       "state": "IL",
       "to_day": "2026-12-17"
     },
@@ -1868,18 +1880,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-020774",
       "kind": "field changed",
-      "name": "LCHC at Neopolitan Lighthouse",
-      "state": "IL",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": ", Chicago, IL 60624",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-020774",
-      "kind": "site moved",
       "name": "LCHC at Neopolitan Lighthouse",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -1909,6 +1909,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "6447 Cermak Rd, Berwyn, IL 60402-2311",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-021110",
+      "kind": "address changed",
+      "name": "Alivio's Walk In Wellness Center at Berwyn",
+      "state": "IL",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Cook County",
       "before": "Not Determined",
       "field": "county",
@@ -1921,14 +1933,14 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "6447 Cermak Rd, Berwyn, IL 60402-2311",
+      "after": "13289 Kessler Rd, Cairo, IL 62914-3101",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-021110",
-      "kind": "site moved",
-      "name": "Alivio's Walk In Wellness Center at Berwyn",
+      "key": "BPS-H80-024427",
+      "kind": "address changed",
+      "name": "Cairo Diagnostic Center Site",
       "state": "IL",
       "to_day": "2026-12-17"
     },
@@ -1940,18 +1952,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-024427",
       "kind": "field changed",
-      "name": "Cairo Diagnostic Center Site",
-      "state": "IL",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "13289 Kessler Rd, Cairo, IL 62914-3101",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-024427",
-      "kind": "site moved",
       "name": "Cairo Diagnostic Center Site",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -1987,7 +1987,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-031495",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Family Christian Health Center MCHC",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -2071,7 +2071,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-035171",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Goreville Medical Clinic",
       "state": "IL",
       "to_day": "2026-12-17"
@@ -2143,8 +2143,20 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-041233",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Fulton High School",
+      "state": "IL",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": ", Chicago, IL 60617-4408",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-041239",
+      "kind": "address changed",
+      "name": "LCHC at Rosenthal Family Lodge - Family Rescue",
       "state": "IL",
       "to_day": "2026-12-17"
     },
@@ -2156,18 +2168,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-041239",
       "kind": "field changed",
-      "name": "LCHC at Rosenthal Family Lodge - Family Rescue",
-      "state": "IL",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": ", Chicago, IL 60617-4408",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-041239",
-      "kind": "site moved",
       "name": "LCHC at Rosenthal Family Lodge - Family Rescue",
       "state": "IL",
       "to_day": "2026-12-17"

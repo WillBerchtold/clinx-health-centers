@@ -1489,6 +1489,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": ", Oklahoma City, OK 73112-8711",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-006772",
+      "kind": "address changed",
+      "name": "YWCA PASSAGEWAYS",
+      "state": "OK",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Oklahoma County",
       "before": "Not Determined",
       "field": "county",
@@ -1496,18 +1508,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-006772",
       "kind": "field changed",
-      "name": "YWCA PASSAGEWAYS",
-      "state": "OK",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": ", Oklahoma City, OK 73112-8711",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-006772",
-      "kind": "site moved",
       "name": "YWCA PASSAGEWAYS",
       "state": "OK",
       "to_day": "2026-12-17"
@@ -1537,6 +1537,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "1500 E Downing St, Suite 208, Tahlequah, OK 74464-3234",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-010874",
+      "kind": "address changed",
+      "name": "NeoHealth OB",
+      "state": "OK",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Cherokee County",
       "before": "Not Determined",
       "field": "county",
@@ -1544,18 +1556,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-010874",
       "kind": "field changed",
-      "name": "NeoHealth OB",
-      "state": "OK",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "1500 E Downing St, Suite 208, Tahlequah, OK 74464-3234",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-010874",
-      "kind": "site moved",
       "name": "NeoHealth OB",
       "state": "OK",
       "to_day": "2026-12-17"
@@ -1591,7 +1591,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-028245",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Tahlequah ENT",
       "state": "OK",
       "to_day": "2026-12-17"
@@ -1627,7 +1627,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-031275",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "LCHC Burns Flat",
       "state": "OK",
       "to_day": "2026-12-17"
@@ -1747,7 +1747,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-040043",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Variety Care Turtle Creek-Edmond",
       "state": "OK",
       "to_day": "2026-12-17"

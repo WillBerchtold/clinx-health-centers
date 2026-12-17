@@ -181,18 +181,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "868 York Avenue Southwest",
-      "before": "868 York Ave SW",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6139991359",
-      "kind": "field changed",
-      "name": "FAMILY HEALTH CENTERS OF GEORGIA, INC., THE",
-      "state": "GA",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "140 Norwood Rd",
       "before": "1008 Atlanta Hwy",
       "field": "address",
@@ -501,18 +489,6 @@
       "key": "MH/713999130H",
       "kind": "field changed",
       "name": "COASTAL COMMUNITY HEALTH SERVICES, INC.",
-      "state": "GA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "868 York Avenue Southwest",
-      "before": "868 York Ave SW",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7139991329",
-      "kind": "field changed",
-      "name": "FAMILY HEALTH CENTERS OF GEORGIA, INC., THE",
       "state": "GA",
       "to_day": "2026-12-17"
     },
@@ -1087,8 +1063,20 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-017821",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Pediatric Urgent Care",
+      "state": "GA",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "6754 Highway 72 W, Colbert, GA 30628-2407",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-018311",
+      "kind": "address changed",
+      "name": "MedLink Colbert Building 2",
       "state": "GA",
       "to_day": "2026-12-17"
     },
@@ -1105,25 +1093,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "6754 Highway 72 W, Colbert, GA 30628-2407",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-018311",
-      "kind": "site moved",
-      "name": "MedLink Colbert Building 2",
-      "state": "GA",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "137 W Athens St, Suite 103, Winder, GA 30680-1786",
       "before": "137 W Athens St, Winder, GA 30680-1710",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-018749",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "MedLink Winder Women's Health Center",
       "state": "GA",
       "to_day": "2026-12-17"
@@ -1153,6 +1129,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "4681 US Highway 84 Byp W, Thomasville, GA 31792-2607",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-021150",
+      "kind": "address changed",
+      "name": "Primary Care of Southwest Georgia . - TCMS",
+      "state": "GA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Thomas County",
       "before": "Not Determined",
       "field": "county",
@@ -1160,18 +1148,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-021150",
       "kind": "field changed",
-      "name": "Primary Care of Southwest Georgia . - TCMS",
-      "state": "GA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "4681 US Highway 84 Byp W, Thomasville, GA 31792-2607",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-021150",
-      "kind": "site moved",
       "name": "Primary Care of Southwest Georgia . - TCMS",
       "state": "GA",
       "to_day": "2026-12-17"
@@ -1195,8 +1171,20 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-022251",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "The Family Health Center at College Park School-Based",
+      "state": "GA",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "137 W Athens St, Winder, GA 30680-1790",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-024680",
+      "kind": "address changed",
+      "name": "MedLink Winder Imaging Center",
       "state": "GA",
       "to_day": "2026-12-17"
     },
@@ -1213,14 +1201,14 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "137 W Athens St, Winder, GA 30680-1790",
+      "after": "425 Pennsylvania Ave, Savannah, GA 31404-1239",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-024680",
-      "kind": "site moved",
-      "name": "MedLink Winder Imaging Center",
+      "key": "BPS-H80-030016",
+      "kind": "address changed",
+      "name": "Pennsylvania Avenue Resource Center (PARC)",
       "state": "GA",
       "to_day": "2026-12-17"
     },
@@ -1237,14 +1225,14 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "425 Pennsylvania Ave, Savannah, GA 31404-1239",
+      "after": "510 N Cobb St, Milledgeville, GA 31061-2635",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-030016",
-      "kind": "site moved",
-      "name": "Pennsylvania Avenue Resource Center (PARC)",
+      "key": "BPS-H80-030712",
+      "kind": "address changed",
+      "name": "Oconee Valley Healthcare, Inc. Milledgeville",
       "state": "GA",
       "to_day": "2026-12-17"
     },
@@ -1256,18 +1244,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-030712",
       "kind": "field changed",
-      "name": "Oconee Valley Healthcare, Inc. Milledgeville",
-      "state": "GA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "510 N Cobb St, Milledgeville, GA 31061-2635",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-030712",
-      "kind": "site moved",
       "name": "Oconee Valley Healthcare, Inc. Milledgeville",
       "state": "GA",
       "to_day": "2026-12-17"
@@ -1339,7 +1315,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-040471",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Heron Health Center- School Based Clinic",
       "state": "GA",
       "to_day": "2026-12-17"
@@ -1490,7 +1466,7 @@
     "after"
   ],
   "counts": {
-    "change_rows": 123,
+    "change_rows": 121,
     "designations": {
       "hpsa-dh": {
         "Designated": {

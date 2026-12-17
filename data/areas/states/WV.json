@@ -1069,6 +1069,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "50 Underwood Cir, Mount Zion, WV 26151-8556",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-006026",
+      "kind": "address changed",
+      "name": "MHHCC CALHOUN MIDDLE/ HIGH SBH",
+      "state": "WV",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Calhoun County",
       "before": "Not Determined",
       "field": "county",
@@ -1076,18 +1088,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-006026",
       "kind": "field changed",
-      "name": "MHHCC CALHOUN MIDDLE/ HIGH SBH",
-      "state": "WV",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "50 Underwood Cir, Mount Zion, WV 26151-8556",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-006026",
-      "kind": "site moved",
       "name": "MHHCC CALHOUN MIDDLE/ HIGH SBH",
       "state": "WV",
       "to_day": "2026-12-17"
@@ -1123,7 +1123,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-010252",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "New River Health SBHC - Independence High School",
       "state": "WV",
       "to_day": "2026-12-17"
@@ -1135,8 +1135,20 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-010870",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Alderson Medical Center",
+      "state": "WV",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "400 Stanaford Rd, Beckley, WV 25801-3190",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-012001",
+      "kind": "address changed",
+      "name": "Woodrow Wilson School-Based Clinic",
       "state": "WV",
       "to_day": "2026-12-17"
     },
@@ -1153,14 +1165,14 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "400 Stanaford Rd, Beckley, WV 25801-3190",
+      "after": "5260 E Little Kanawha Hwy, Grantsville, WV 26147-8167",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-012001",
-      "kind": "site moved",
-      "name": "Woodrow Wilson School-Based Clinic",
+      "key": "BPS-H80-012271",
+      "kind": "address changed",
+      "name": "Calhoun Gilmer Career Center",
       "state": "WV",
       "to_day": "2026-12-17"
     },
@@ -1172,18 +1184,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-012271",
       "kind": "field changed",
-      "name": "Calhoun Gilmer Career Center",
-      "state": "WV",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "5260 E Little Kanawha Hwy, Grantsville, WV 26147-8167",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-012271",
-      "kind": "site moved",
       "name": "Calhoun Gilmer Career Center",
       "state": "WV",
       "to_day": "2026-12-17"
@@ -1213,6 +1213,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "150 Kennedy St, Elkins, WV 26241-9547",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-017174",
+      "kind": "address changed",
+      "name": "Midland Elementary School",
+      "state": "WV",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Randolph County",
       "before": "Not Determined",
       "field": "county",
@@ -1220,18 +1232,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-017174",
       "kind": "field changed",
-      "name": "Midland Elementary School",
-      "state": "WV",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "150 Kennedy St, Elkins, WV 26241-9547",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-017174",
-      "kind": "site moved",
       "name": "Midland Elementary School",
       "state": "WV",
       "to_day": "2026-12-17"
@@ -1261,6 +1261,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "5120 Elk River Rd N, Elkview, WV 25071-9722",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-023367",
+      "kind": "address changed",
+      "name": "Elk River Health Center",
+      "state": "WV",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Kanawha County",
       "before": "Not Determined",
       "field": "county",
@@ -1268,18 +1280,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-023367",
       "kind": "field changed",
-      "name": "Elk River Health Center",
-      "state": "WV",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "5120 Elk River Rd N, Elkview, WV 25071-9722",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-023367",
-      "kind": "site moved",
       "name": "Elk River Health Center",
       "state": "WV",
       "to_day": "2026-12-17"
@@ -1297,6 +1297,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "4933 Cabin Creek Rd, Miami, WV 25134-9998",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-027655",
+      "kind": "address changed",
+      "name": "Cubs Wellness Center/Sharon Dawes Elementary",
+      "state": "WV",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Kanawha County",
       "before": "Not Determined",
       "field": "county",
@@ -1309,37 +1321,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "4933 Cabin Creek Rd, Miami, WV 25134-9998",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-027655",
-      "kind": "site moved",
-      "name": "Cubs Wellness Center/Sharon Dawes Elementary",
-      "state": "WV",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Greenbrier County",
-      "before": "Not Determined",
-      "field": "county",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-027941",
-      "kind": "field changed",
-      "name": "Lewisburg Elementary School Wellness Center",
-      "state": "WV",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "492 W Washington St, Lewisburg, WV 24901-1375",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-027941",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Lewisburg Elementary School Wellness Center",
       "state": "WV",
       "to_day": "2026-12-17"
@@ -1350,9 +1338,9 @@
       "field": "county",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-027942",
+      "key": "BPS-H80-027941",
       "kind": "field changed",
-      "name": "White Sulphur Springs Elementary School Wellness Center",
+      "name": "Lewisburg Elementary School Wellness Center",
       "state": "WV",
       "to_day": "2026-12-17"
     },
@@ -1363,8 +1351,32 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-027942",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "White Sulphur Springs Elementary School Wellness Center",
+      "state": "WV",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Greenbrier County",
+      "before": "Not Determined",
+      "field": "county",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-027942",
+      "kind": "field changed",
+      "name": "White Sulphur Springs Elementary School Wellness Center",
+      "state": "WV",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "6617 Beech Run Rd, Jumping Branch, WV 25969-6037",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-027977",
+      "kind": "address changed",
+      "name": "Jumping Branch Elementary School Wellness Center",
       "state": "WV",
       "to_day": "2026-12-17"
     },
@@ -1376,18 +1388,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-027977",
       "kind": "field changed",
-      "name": "Jumping Branch Elementary School Wellness Center",
-      "state": "WV",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "6617 Beech Run Rd, Jumping Branch, WV 25969-6037",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-027977",
-      "kind": "site moved",
       "name": "Jumping Branch Elementary School Wellness Center",
       "state": "WV",
       "to_day": "2026-12-17"
@@ -1513,6 +1513,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "5 Parkway Dr, Williamson, WV 25661-3428",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-036961",
+      "kind": "address changed",
+      "name": "Williamson School-Based Health Center",
+      "state": "WV",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Mingo County",
       "before": "Not Determined",
       "field": "county",
@@ -1520,18 +1532,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-036961",
       "kind": "field changed",
-      "name": "Williamson School-Based Health Center",
-      "state": "WV",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "5 Parkway Dr, Williamson, WV 25661-3428",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-036961",
-      "kind": "site moved",
       "name": "Williamson School-Based Health Center",
       "state": "WV",
       "to_day": "2026-12-17"
@@ -1555,7 +1555,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-038856",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "AccessHealth School-Based Clinic Ridgeview Elementary",
       "state": "WV",
       "to_day": "2026-12-17"
@@ -1567,7 +1567,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-039609",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Van Elementary School Health Center",
       "state": "WV",
       "to_day": "2026-12-17"
@@ -1615,7 +1615,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-040956",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Tug Fork Clinic",
       "state": "WV",
       "to_day": "2026-12-17"
@@ -1663,7 +1663,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-042938",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Coalfield Health Center - Main Street",
       "state": "WV",
       "to_day": "2026-12-17"
@@ -1723,7 +1723,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-LAL-041319",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Coalfield Health Center - Main Street",
       "state": "WV",
       "to_day": "2026-12-17"

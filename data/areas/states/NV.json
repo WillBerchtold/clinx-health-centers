@@ -745,6 +745,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "445 Ralston St, Reno, NV 89503-4432",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-013055",
+      "kind": "address changed",
+      "name": "Change Point",
+      "state": "NV",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Washoe County",
       "before": "Not Determined",
       "field": "county",
@@ -752,18 +764,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-013055",
       "kind": "field changed",
-      "name": "Change Point",
-      "state": "NV",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "445 Ralston St, Reno, NV 89503-4432",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-013055",
-      "kind": "site moved",
       "name": "Change Point",
       "state": "NV",
       "to_day": "2026-12-17"
@@ -811,7 +811,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037440",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "All For Health - Nellis Blvd. II",
       "state": "NV",
       "to_day": "2026-12-17"

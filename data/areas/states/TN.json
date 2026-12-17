@@ -157,18 +157,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "143 SE Parkway Ct",
-      "before": "143 Southeast Parkway Ct",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/64799947FR",
-      "kind": "field changed",
-      "name": "MERCY HEALTH SERVICES, INC.",
-      "state": "TN",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "08/25/2017",
       "before": "12/15/2022",
       "field": "designation_date_as_published",
@@ -397,18 +385,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "143 SE Parkway Ct",
-      "before": "143 Southeast Parkway Ct",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/747999477I",
-      "kind": "field changed",
-      "name": "MERCY HEALTH SERVICES, INC.",
-      "state": "TN",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "Designated",
       "before": "",
       "field": "status",
@@ -613,6 +589,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "4966 Highway 11w, Rogersville, TN 37857-6089",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-008658",
+      "kind": "address changed",
+      "name": "H.C. Mobile Unit #1",
+      "state": "TN",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Hawkins County",
       "before": "Not Determined",
       "field": "county",
@@ -620,18 +608,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-008658",
       "kind": "field changed",
-      "name": "H.C. Mobile Unit #1",
-      "state": "TN",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "4966 Highway 11w, Rogersville, TN 37857-6089",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-008658",
-      "kind": "site moved",
       "name": "H.C. Mobile Unit #1",
       "state": "TN",
       "to_day": "2026-12-17"
@@ -691,8 +667,20 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-017517",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Lewisburg Family",
+      "state": "TN",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "4593 Elvis Presley Blvd, Suite 101, Memphis, TN 38116-1511",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-020920",
+      "kind": "address changed",
+      "name": "Whitehaven Health Center",
       "state": "TN",
       "to_day": "2026-12-17"
     },
@@ -709,14 +697,14 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "4593 Elvis Presley Blvd, Suite 101, Memphis, TN 38116-1511",
+      "after": "1501 Figuers Dr, Franklin, TN 37064-3830",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-020920",
-      "kind": "site moved",
-      "name": "Whitehaven Health Center",
+      "key": "BPS-H80-027438",
+      "kind": "address changed",
+      "name": "Mercy office at FSSD Franklin Elementary School",
       "state": "TN",
       "to_day": "2026-12-17"
     },
@@ -733,25 +721,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "1501 Figuers Dr, Franklin, TN 37064-3830",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-027438",
-      "kind": "site moved",
-      "name": "Mercy office at FSSD Franklin Elementary School",
-      "state": "TN",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "2240 Sutherland Ave, Suite 103, Knoxville, TN 37919-2333",
       "before": "2240 Sutherland Ave, Knoxville, TN 37919-2350",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-033938",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "CHS Cherokee Mills",
       "state": "TN",
       "to_day": "2026-12-17"
@@ -974,7 +950,7 @@
     "after"
   ],
   "counts": {
-    "change_rows": 80,
+    "change_rows": 78,
     "designations": {
       "hpsa-dh": {
         "Designated": {

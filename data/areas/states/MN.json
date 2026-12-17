@@ -265,18 +265,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "590 Park St, Apartment 208",
-      "before": "590 Park St Apt 208",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "DH/6279992768",
-      "kind": "field changed",
-      "name": "Health Start",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "101 Main St",
       "before": "101 S Main St",
       "field": "address",
@@ -601,18 +589,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "590 Park St, Apartment 208",
-      "before": "590 Park St Apt 208",
-      "field": "address",
-      "file": "hpsa",
-      "from_day": "2026-11-16",
-      "key": "MH/7279992744",
-      "kind": "field changed",
-      "name": "Health Start",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "1000 SW University Dr",
       "before": "University Dr SE",
       "field": "address",
@@ -907,8 +883,20 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-007115",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "CHURCHES UNITED FOR THE HOMELESS",
+      "state": "MN",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "525 Portland Ave, Minneapolis, MN 55415-1569",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-009459",
+      "kind": "address changed",
+      "name": "Hennepin County Public Health Clinic",
       "state": "MN",
       "to_day": "2026-12-17"
     },
@@ -937,18 +925,6 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "525 Portland Ave, Minneapolis, MN 55415-1569",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-009459",
-      "kind": "site moved",
-      "name": "Hennepin County Public Health Clinic",
-      "state": "MN",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "1.00",
       "before": "18.00",
       "field": "hours_per_week",
@@ -967,7 +943,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-034474",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Endeavors",
       "state": "MN",
       "to_day": "2026-12-17"
@@ -1003,7 +979,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-LAL-020830",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Axis Lake",
       "state": "MN",
       "to_day": "2026-12-17"
@@ -1022,7 +998,7 @@
     "after"
   ],
   "counts": {
-    "change_rows": 84,
+    "change_rows": 82,
     "designations": {
       "hpsa-dh": {
         "Designated": {

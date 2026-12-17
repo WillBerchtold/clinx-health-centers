@@ -2425,6 +2425,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "511 7th Ave, Brooklyn, NY 11215-6100",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-001335",
+      "kind": "address changed",
+      "name": "PS 10 School-Based Health Center",
+      "state": "NY",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Kings County",
       "before": "Not Determined",
       "field": "county",
@@ -2432,18 +2444,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-001335",
       "kind": "field changed",
-      "name": "PS 10 School-Based Health Center",
-      "state": "NY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "511 7th Ave, Brooklyn, NY 11215-6100",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-001335",
-      "kind": "site moved",
       "name": "PS 10 School-Based Health Center",
       "state": "NY",
       "to_day": "2026-12-17"
@@ -2521,6 +2521,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": ", Bronx, NY 10474",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-006512",
+      "kind": "address changed",
+      "name": "Domestic Violence Shelter",
+      "state": "NY",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Bronx County",
       "before": "Not Determined",
       "field": "county",
@@ -2528,18 +2540,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-006512",
       "kind": "field changed",
-      "name": "Domestic Violence Shelter",
-      "state": "NY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": ", Bronx, NY 10474",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-006512",
-      "kind": "site moved",
       "name": "Domestic Violence Shelter",
       "state": "NY",
       "to_day": "2026-12-17"
@@ -2605,6 +2605,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "10-29 41st Ave, Long Island City, NY 11101-7346",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-011599",
+      "kind": "address changed",
+      "name": "QUEENSBRIDGE CLINIC",
+      "state": "NY",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Queens County",
       "before": "Not Determined",
       "field": "county",
@@ -2612,18 +2624,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-011599",
       "kind": "field changed",
-      "name": "QUEENSBRIDGE CLINIC",
-      "state": "NY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "10-29 41st Ave, Long Island City, NY 11101-7346",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-011599",
-      "kind": "site moved",
       "name": "QUEENSBRIDGE CLINIC",
       "state": "NY",
       "to_day": "2026-12-17"
@@ -2653,6 +2653,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": ", Syracuse, NY 13204-2829",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-013557",
+      "kind": "address changed",
+      "name": "SBHC - Westside Academy (Blodgett)",
+      "state": "NY",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Onondaga County",
       "before": "Not Determined",
       "field": "county",
@@ -2660,18 +2672,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-013557",
       "kind": "field changed",
-      "name": "SBHC - Westside Academy (Blodgett)",
-      "state": "NY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": ", Syracuse, NY 13204-2829",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-013557",
-      "kind": "site moved",
       "name": "SBHC - Westside Academy (Blodgett)",
       "state": "NY",
       "to_day": "2026-12-17"
@@ -2785,25 +2785,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "Kings County",
-      "before": "Not Determined",
-      "field": "county",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-021781",
-      "kind": "field changed",
-      "name": "PS 12/MS 484",
-      "state": "NY",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "430 Howard Ave, Brooklyn, NY 11233-4558",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-021781",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "PS 12/MS 484",
       "state": "NY",
       "to_day": "2026-12-17"
@@ -2814,9 +2802,9 @@
       "field": "county",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-021866",
+      "key": "BPS-H80-021781",
       "kind": "field changed",
-      "name": "PS 091",
+      "name": "PS 12/MS 484",
       "state": "NY",
       "to_day": "2026-12-17"
     },
@@ -2827,7 +2815,19 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-021866",
-      "kind": "site moved",
+      "kind": "address changed",
+      "name": "PS 091",
+      "state": "NY",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Kings County",
+      "before": "Not Determined",
+      "field": "county",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-021866",
+      "kind": "field changed",
       "name": "PS 091",
       "state": "NY",
       "to_day": "2026-12-17"
@@ -2893,6 +2893,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "6413 Route 55, Wingdale, NY 12594-1501",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-024704",
+      "kind": "address changed",
+      "name": "Wingdale Elementary School",
+      "state": "NY",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Dutchess County",
       "before": "Not Determined",
       "field": "county",
@@ -2900,18 +2912,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-024704",
       "kind": "field changed",
-      "name": "Wingdale Elementary School",
-      "state": "NY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "6413 Route 55, Wingdale, NY 12594-1501",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-024704",
-      "kind": "site moved",
       "name": "Wingdale Elementary School",
       "state": "NY",
       "to_day": "2026-12-17"
@@ -2953,6 +2953,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "1025 Morrison Ave, Bronx, NY 10472-5971",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-028072",
+      "kind": "address changed",
+      "name": "James Kieran School Based Health Center",
+      "state": "NY",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Bronx County",
       "before": "Not Determined",
       "field": "county",
@@ -2965,14 +2977,14 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "1025 Morrison Ave, Bronx, NY 10472-5971",
+      "after": ", Rochester, NY 14611",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-028072",
-      "kind": "site moved",
-      "name": "James Kieran School Based Health Center",
+      "key": "BPS-H80-030498",
+      "kind": "address changed",
+      "name": "Willow - Alternatives for Battered Women",
       "state": "NY",
       "to_day": "2026-12-17"
     },
@@ -2984,18 +2996,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-030498",
       "kind": "field changed",
-      "name": "Willow - Alternatives for Battered Women",
-      "state": "NY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": ", Rochester, NY 14611",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-030498",
-      "kind": "site moved",
       "name": "Willow - Alternatives for Battered Women",
       "state": "NY",
       "to_day": "2026-12-17"
@@ -3031,7 +3031,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-030807",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Saranac Lake Family Health",
       "state": "NY",
       "to_day": "2026-12-17"
@@ -3103,7 +3103,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-036363",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "BMS Urgent Care",
       "state": "NY",
       "to_day": "2026-12-17"
@@ -3139,7 +3139,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-039498",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Trillium Health at Monroe Square (THMS)",
       "state": "NY",
       "to_day": "2026-12-17"
@@ -3439,7 +3439,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-LAL-036522",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Hudson Valley Regional Community Health Centers - Putnam",
       "state": "NY",
       "to_day": "2026-12-17"
@@ -3487,7 +3487,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-LAL-040377",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Community Medical and Dental Clinic, Inc. -  Infinity",
       "state": "NY",
       "to_day": "2026-12-17"

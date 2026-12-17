@@ -2143,7 +2143,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-001194",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "LEWIS COUNTY PRIMARY CARE CENTER, INC.",
       "state": "KY",
       "to_day": "2026-12-17"
@@ -2167,7 +2167,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-005041",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "SHELBY VALLEY CLINIC",
       "state": "KY",
       "to_day": "2026-12-17"
@@ -2191,7 +2191,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-015478",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Grace CHC SBH Frakes School",
       "state": "KY",
       "to_day": "2026-12-17"
@@ -2227,7 +2227,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-018611",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Grace Community Health Center, Inc. - Hyden",
       "state": "KY",
       "to_day": "2026-12-17"
@@ -2257,25 +2257,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "Carroll County",
-      "before": "Not Determined",
-      "field": "county",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-021719",
-      "kind": "field changed",
-      "name": "Carroll County Middle School",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "408 5th St, Carrollton, KY 41008-1298",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-021719",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Carroll County Middle School",
       "state": "KY",
       "to_day": "2026-12-17"
@@ -2286,9 +2274,9 @@
       "field": "county",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-021743",
+      "key": "BPS-H80-021719",
       "kind": "field changed",
-      "name": "Carroll County Alternative Learning Center",
+      "name": "Carroll County Middle School",
       "state": "KY",
       "to_day": "2026-12-17"
     },
@@ -2299,7 +2287,19 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-021743",
-      "kind": "site moved",
+      "kind": "address changed",
+      "name": "Carroll County Alternative Learning Center",
+      "state": "KY",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Carroll County",
+      "before": "Not Determined",
+      "field": "county",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-021743",
+      "kind": "field changed",
       "name": "Carroll County Alternative Learning Center",
       "state": "KY",
       "to_day": "2026-12-17"
@@ -2365,6 +2365,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "1350 Medical Park Dr, Maysville, KY 41056-9615",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-030528",
+      "kind": "address changed",
+      "name": "PrimaryPlus Annex",
+      "state": "KY",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Mason County",
       "before": "Not Determined",
       "field": "county",
@@ -2372,18 +2384,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-030528",
       "kind": "field changed",
-      "name": "PrimaryPlus Annex",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "1350 Medical Park Dr, Maysville, KY 41056-9615",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-030528",
-      "kind": "site moved",
       "name": "PrimaryPlus Annex",
       "state": "KY",
       "to_day": "2026-12-17"
@@ -2443,7 +2443,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-033433",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "First Choice Lincoln",
       "state": "KY",
       "to_day": "2026-12-17"
@@ -2461,6 +2461,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "130 Middle School Dr, Warfield, KY 41267-8300",
+      "before": "130 Crum Middle School Dr, Crum, WV 25669",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-034970",
+      "kind": "address changed",
+      "name": "Martin County Middle School",
+      "state": "KY",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Martin County",
       "before": "Wayne County",
       "field": "county",
@@ -2468,18 +2480,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-034970",
       "kind": "field changed",
-      "name": "Martin County Middle School",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "130 Middle School Dr, Warfield, KY 41267-8300",
-      "before": "130 Crum Middle School Dr, Crum, WV 25669",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-034970",
-      "kind": "site moved",
       "name": "Martin County Middle School",
       "state": "KY",
       "to_day": "2026-12-17"
@@ -2539,7 +2539,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-035778",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Big Sandy Community Health Center",
       "state": "KY",
       "to_day": "2026-12-17"
@@ -2551,7 +2551,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-035843",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Dayspring Regional Health Center",
       "state": "KY",
       "to_day": "2026-12-17"
@@ -2593,6 +2593,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "129 Fraley Miller Plz, Grayson, KY 41143-1366",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-037019",
+      "kind": "address changed",
+      "name": "HomePlace Clinic - Grayson",
+      "state": "KY",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Carter County",
       "before": "Not Determined",
       "field": "county",
@@ -2605,25 +2617,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "129 Fraley Miller Plz, Grayson, KY 41143-1366",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-037019",
-      "kind": "site moved",
-      "name": "HomePlace Clinic - Grayson",
-      "state": "KY",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "2085 Highway 460 E, Frenchburg, KY 40322-7803",
       "before": "2085 US Highway 460 E, Frenchburg, KY 40322-8384",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037217",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Juniper Health Menifee County",
       "state": "KY",
       "to_day": "2026-12-17"
@@ -2659,7 +2659,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-038420",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "PrimaryPlus Mobile Unit",
       "state": "KY",
       "to_day": "2026-12-17"

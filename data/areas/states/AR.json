@@ -1321,6 +1321,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "Highway 44, Wabash, AR 72389-8801",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-006166",
+      "kind": "address changed",
+      "name": "LAKEVIEW AREA CLINIC",
+      "state": "AR",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Phillips County",
       "before": "Not Determined",
       "field": "county",
@@ -1328,18 +1340,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-006166",
       "kind": "field changed",
-      "name": "LAKEVIEW AREA CLINIC",
-      "state": "AR",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "Highway 44, Wabash, AR 72389-8801",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-006166",
-      "kind": "site moved",
       "name": "LAKEVIEW AREA CLINIC",
       "state": "AR",
       "to_day": "2026-12-17"
@@ -1399,7 +1399,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-013842",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Siloam Springs School Based Health Center",
       "state": "AR",
       "to_day": "2026-12-17"
@@ -1423,7 +1423,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-021154",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "North Little Rock Community Health Center",
       "state": "AR",
       "to_day": "2026-12-17"
@@ -1435,7 +1435,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-021393",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "East Arkansas Family Health Center - Marvell",
       "state": "AR",
       "to_day": "2026-12-17"
@@ -1459,7 +1459,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-024402",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "ARcare-111",
       "state": "AR",
       "to_day": "2026-12-17"
@@ -1471,7 +1471,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-031911",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "ARcare - 028",
       "state": "AR",
       "to_day": "2026-12-17"
@@ -1495,7 +1495,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-032903",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Clarksville Behavioral Health",
       "state": "AR",
       "to_day": "2026-12-17"
@@ -1543,7 +1543,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-038145",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Broadhurst St Medical Clinic",
       "state": "AR",
       "to_day": "2026-12-17"

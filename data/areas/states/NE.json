@@ -1825,6 +1825,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "4519 S 24th St, Omaha, NE 68107-1894",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-029801",
+      "kind": "address changed",
+      "name": "OneWorld Community Health Centers South High School-Based Health Center",
+      "state": "NE",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Douglas County",
       "before": "Not Determined",
       "field": "county",
@@ -1832,18 +1844,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-029801",
       "kind": "field changed",
-      "name": "OneWorld Community Health Centers South High School-Based Health Center",
-      "state": "NE",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "4519 S 24th St, Omaha, NE 68107-1894",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-029801",
-      "kind": "site moved",
       "name": "OneWorld Community Health Centers South High School-Based Health Center",
       "state": "NE",
       "to_day": "2026-12-17"
@@ -1861,6 +1861,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "5030 Grand Ave, Omaha, NE 68104-2367",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-037035",
+      "kind": "address changed",
+      "name": "Charles Drew Health Center Inc. at Radius",
+      "state": "NE",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Douglas County",
       "before": "Not Determined",
       "field": "county",
@@ -1868,18 +1880,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-037035",
       "kind": "field changed",
-      "name": "Charles Drew Health Center Inc. at Radius",
-      "state": "NE",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "5030 Grand Ave, Omaha, NE 68104-2367",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-037035",
-      "kind": "site moved",
       "name": "Charles Drew Health Center Inc. at Radius",
       "state": "NE",
       "to_day": "2026-12-17"

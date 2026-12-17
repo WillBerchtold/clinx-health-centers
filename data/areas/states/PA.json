@@ -1819,7 +1819,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-008684",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Norristown Regional Health Center",
       "state": "PA",
       "to_day": "2026-12-17"
@@ -1867,7 +1867,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-013140",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Philadelphia FIGHT Jonathan Lax Treatment Center",
       "state": "PA",
       "to_day": "2026-12-17"
@@ -1927,7 +1927,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-021373",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Kane Dental and Primary Care Center",
       "state": "PA",
       "to_day": "2026-12-17"
@@ -1939,7 +1939,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-021967",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "FIGHT Pediatric and Adolescent Medicine YHEP Clinic",
       "state": "PA",
       "to_day": "2026-12-17"
@@ -2035,7 +2035,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037505",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Keystone Chiropractic Chambers Hill Drive",
       "state": "PA",
       "to_day": "2026-12-17"
@@ -2047,7 +2047,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037525",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Keystone Education Center",
       "state": "PA",
       "to_day": "2026-12-17"
@@ -2227,7 +2227,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-LAL-038223",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Star Community Health Dental Van-Monroe",
       "state": "PA",
       "to_day": "2026-12-17"

@@ -1123,7 +1123,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-002100",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "TCCH Basin City - WIC",
       "state": "WA",
       "to_day": "2026-12-17"
@@ -1159,7 +1159,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-004409",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "WOODLAND CLINIC",
       "state": "WA",
       "to_day": "2026-12-17"
@@ -1213,6 +1213,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "14090 Fryelands Blvd SE, Monroe, WA 98272-2693",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-010569",
+      "kind": "address changed",
+      "name": "Sea Mar CHC - Monroe Fryelands Blvd. SE",
+      "state": "WA",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Snohomish County",
       "before": "Not Determined",
       "field": "county",
@@ -1220,18 +1232,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-010569",
       "kind": "field changed",
-      "name": "Sea Mar CHC - Monroe Fryelands Blvd. SE",
-      "state": "WA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "14090 Fryelands Blvd SE, Monroe, WA 98272-2693",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-010569",
-      "kind": "site moved",
       "name": "Sea Mar CHC - Monroe Fryelands Blvd. SE",
       "state": "WA",
       "to_day": "2026-12-17"
@@ -1309,25 +1309,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "Chelan County",
-      "before": "Not Determined",
-      "field": "county",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-024535",
-      "kind": "field changed",
-      "name": "CVCH West Side High School Health Center",
-      "state": "WA",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "1510 9th St, Wenatchee, WA 98801-1656",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-024535",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "CVCH West Side High School Health Center",
       "state": "WA",
       "to_day": "2026-12-17"
@@ -1338,9 +1326,9 @@
       "field": "county",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-024577",
+      "key": "BPS-H80-024535",
       "kind": "field changed",
-      "name": "CVCH Orchard Middle School Health Center",
+      "name": "CVCH West Side High School Health Center",
       "state": "WA",
       "to_day": "2026-12-17"
     },
@@ -1351,8 +1339,32 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-024577",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "CVCH Orchard Middle School Health Center",
+      "state": "WA",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Chelan County",
+      "before": "Not Determined",
+      "field": "county",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-024577",
+      "kind": "field changed",
+      "name": "CVCH Orchard Middle School Health Center",
+      "state": "WA",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "1455 N Baker Ave, East Wenatchee, WA 98802-4336",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-024582",
+      "kind": "address changed",
+      "name": "CVCH Lee Elementary School Health Center",
       "state": "WA",
       "to_day": "2026-12-17"
     },
@@ -1364,18 +1376,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-024582",
       "kind": "field changed",
-      "name": "CVCH Lee Elementary School Health Center",
-      "state": "WA",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "1455 N Baker Ave, East Wenatchee, WA 98802-4336",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-024582",
-      "kind": "site moved",
       "name": "CVCH Lee Elementary School Health Center",
       "state": "WA",
       "to_day": "2026-12-17"
@@ -1435,7 +1435,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-031175",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "SBHC at Bethel Middle School",
       "state": "WA",
       "to_day": "2026-12-17"
@@ -1471,7 +1471,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-033646",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Peninsula Community Health Services - Key Peninsula",
       "state": "WA",
       "to_day": "2026-12-17"

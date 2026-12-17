@@ -889,6 +889,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": ", Overland Park, KS 66204",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-019709",
+      "kind": "address changed",
+      "name": "Safehome",
+      "state": "KS",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Johnson County",
       "before": "Not Determined",
       "field": "county",
@@ -896,18 +908,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-019709",
       "kind": "field changed",
-      "name": "Safehome",
-      "state": "KS",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": ", Overland Park, KS 66204",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-019709",
-      "kind": "site moved",
       "name": "Safehome",
       "state": "KS",
       "to_day": "2026-12-17"
@@ -925,6 +925,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "1500 Riley St, Atchison, KS 66002-1513",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-024705",
+      "kind": "address changed",
+      "name": "Atchison High School",
+      "state": "KS",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Atchison County",
       "before": "Not Determined",
       "field": "county",
@@ -932,18 +944,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-024705",
       "kind": "field changed",
-      "name": "Atchison High School",
-      "state": "KS",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "1500 Riley St, Atchison, KS 66002-1513",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-024705",
-      "kind": "site moved",
       "name": "Atchison High School",
       "state": "KS",
       "to_day": "2026-12-17"

@@ -2047,7 +2047,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-003602",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "LAS CLINICAS DEL NORTE",
       "state": "NM",
       "to_day": "2026-12-17"
@@ -2059,7 +2059,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-005231",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "PMS-SOCORRO COMM HEALTH CENTER",
       "state": "NM",
       "to_day": "2026-12-17"
@@ -2071,7 +2071,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-005496",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Embudo Medical Clinic",
       "state": "NM",
       "to_day": "2026-12-17"
@@ -2101,25 +2101,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "Chaves County",
-      "before": "Not Determined",
-      "field": "county",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-017336",
-      "kind": "field changed",
-      "name": "La Casa Community Behavioral Health Services Psycho Social Rehab Center",
-      "state": "NM",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "1010 S Garden Ave, Roswell, NM 88203-6866",
       "before": ", , XX ",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-017336",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "La Casa Community Behavioral Health Services Psycho Social Rehab Center",
       "state": "NM",
       "to_day": "2026-12-17"
@@ -2130,9 +2118,9 @@
       "field": "county",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-017403",
+      "key": "BPS-H80-017336",
       "kind": "field changed",
-      "name": "La Casa School Based Medical/Dental Center, Roswell High School",
+      "name": "La Casa Community Behavioral Health Services Psycho Social Rehab Center",
       "state": "NM",
       "to_day": "2026-12-17"
     },
@@ -2143,20 +2131,20 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-017403",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "La Casa School Based Medical/Dental Center, Roswell High School",
       "state": "NM",
       "to_day": "2026-12-17"
     },
     {
-      "after": "Santa Fe County",
+      "after": "Chaves County",
       "before": "Not Determined",
       "field": "county",
       "file": "sites",
       "from_day": "2026-11-16",
-      "key": "BPS-H80-017757",
+      "key": "BPS-H80-017403",
       "kind": "field changed",
-      "name": "PMS - Aspen Community Magnet School",
+      "name": "La Casa School Based Medical/Dental Center, Roswell High School",
       "state": "NM",
       "to_day": "2026-12-17"
     },
@@ -2167,8 +2155,32 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-017757",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "PMS - Aspen Community Magnet School",
+      "state": "NM",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Santa Fe County",
+      "before": "Not Determined",
+      "field": "county",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-017757",
+      "kind": "field changed",
+      "name": "PMS - Aspen Community Magnet School",
+      "state": "NM",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "4161 S Meadows Rd, Santa Fe, NM 87507-3060",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-017964",
+      "kind": "address changed",
+      "name": "PMS - Ortiz Middle School",
       "state": "NM",
       "to_day": "2026-12-17"
     },
@@ -2180,18 +2192,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-017964",
       "kind": "field changed",
-      "name": "PMS - Ortiz Middle School",
-      "state": "NM",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "4161 S Meadows Rd, Santa Fe, NM 87507-3060",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-017964",
-      "kind": "site moved",
       "name": "PMS - Ortiz Middle School",
       "state": "NM",
       "to_day": "2026-12-17"
@@ -2245,6 +2245,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "141 E Booth St, Santa Fe, NM 87505-2695",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-028341",
+      "kind": "address changed",
+      "name": "PMS - Wood Gormley Elementary School",
+      "state": "NM",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Santa Fe County",
       "before": "Not Determined",
       "field": "county",
@@ -2257,25 +2269,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "141 E Booth St, Santa Fe, NM 87505-2695",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-028341",
-      "kind": "site moved",
-      "name": "PMS - Wood Gormley Elementary School",
-      "state": "NM",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "835 Spruce St, Suite A, Espanola, NM 87532-3455",
       "before": "835 Spruce St, Ste B, Espanola, NM 87532-3455",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-031339",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "PMS - Valley Community Health Center",
       "state": "NM",
       "to_day": "2026-12-17"

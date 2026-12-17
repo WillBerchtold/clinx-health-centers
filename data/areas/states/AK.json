@@ -4303,7 +4303,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-001358",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Pelican Health Center",
       "state": "AK",
       "to_day": "2026-12-17"
@@ -4411,7 +4411,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-005348",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Haines Health Center",
       "state": "AK",
       "to_day": "2026-12-17"
@@ -4429,6 +4429,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "5th Ave & Ted Stevens Way, Kotzebue, AK 99752",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-011671",
+      "kind": "address changed",
+      "name": "Maniilaq Health Center",
+      "state": "AK",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Northwest Arctic Borough",
       "before": "Not Determined",
       "field": "county",
@@ -4436,18 +4448,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-011671",
       "kind": "field changed",
-      "name": "Maniilaq Health Center",
-      "state": "AK",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "5th Ave & Ted Stevens Way, Kotzebue, AK 99752",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-011671",
-      "kind": "site moved",
       "name": "Maniilaq Health Center",
       "state": "AK",
       "to_day": "2026-12-17"
@@ -4465,6 +4465,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "13930 E Timberwolf Loop, Talkeetna, AK 99676-9500",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-019233",
+      "kind": "address changed",
+      "name": "Talkeetna Elementary School",
+      "state": "AK",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Matanuska-Susitna Borough",
       "before": "Not Determined",
       "field": "county",
@@ -4472,18 +4484,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-019233",
       "kind": "field changed",
-      "name": "Talkeetna Elementary School",
-      "state": "AK",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "13930 E Timberwolf Loop, Talkeetna, AK 99676-9500",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-019233",
-      "kind": "site moved",
       "name": "Talkeetna Elementary School",
       "state": "AK",
       "to_day": "2026-12-17"
@@ -4513,6 +4513,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "Hickle Hwy, Bettles Field, AK 99726",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-032016",
+      "kind": "address changed",
+      "name": "Frank Tobuk Sr. Health Center",
+      "state": "AK",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Yukon-Koyukuk Census Area",
       "before": "Not Determined",
       "field": "county",
@@ -4525,25 +4537,13 @@
       "to_day": "2026-12-17"
     },
     {
-      "after": "Hickle Hwy, Bettles Field, AK 99726",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-032016",
-      "kind": "site moved",
-      "name": "Frank Tobuk Sr. Health Center",
-      "state": "AK",
-      "to_day": "2026-12-17"
-    },
-    {
       "after": "1944 Allen Ct, #A, Juneau, AK 99801-9598",
       "before": "1944 Allen Court, Juneau, AK 99801-9598",
       "field": "address",
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037820",
-      "kind": "site moved",
+      "kind": "address written differently",
       "name": "Lemon Creek Clinic",
       "state": "AK",
       "to_day": "2026-12-17"
@@ -4555,7 +4555,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-037968",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Tok Site",
       "state": "AK",
       "to_day": "2026-12-17"

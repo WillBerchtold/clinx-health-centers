@@ -577,6 +577,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "408 N Allumbaugh St, Boise, ID 83704-9209",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-001423",
+      "kind": "address changed",
+      "name": "SANE SOLUTIONS- ADA",
+      "state": "ID",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Ada County",
       "before": "Not Determined",
       "field": "county",
@@ -584,18 +596,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-001423",
       "kind": "field changed",
-      "name": "SANE SOLUTIONS- ADA",
-      "state": "ID",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "408 N Allumbaugh St, Boise, ID 83704-9209",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-001423",
-      "kind": "site moved",
       "name": "SANE SOLUTIONS- ADA",
       "state": "ID",
       "to_day": "2026-12-17"
@@ -643,7 +643,7 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-015029",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Shoshone-Bannock Tribes Tribal Health and Human Services Community Health Center",
       "state": "ID",
       "to_day": "2026-12-17"
@@ -661,6 +661,18 @@
       "to_day": "2026-12-17"
     },
     {
+      "after": "13898 N Schooner St, Rathdrum, ID 83858-8653",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-024593",
+      "kind": "address changed",
+      "name": "Heritage Health SBHC Betty Kiefer Elementary",
+      "state": "ID",
+      "to_day": "2026-12-17"
+    },
+    {
       "after": "Kootenai County",
       "before": "Not Determined",
       "field": "county",
@@ -668,18 +680,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-024593",
       "kind": "field changed",
-      "name": "Heritage Health SBHC Betty Kiefer Elementary",
-      "state": "ID",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "13898 N Schooner St, Rathdrum, ID 83858-8653",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-024593",
-      "kind": "site moved",
       "name": "Heritage Health SBHC Betty Kiefer Elementary",
       "state": "ID",
       "to_day": "2026-12-17"
@@ -715,8 +715,20 @@
       "file": "sites",
       "from_day": "2026-11-16",
       "key": "BPS-H80-036309",
-      "kind": "site moved",
+      "kind": "address changed",
       "name": "Terry Reilly Florence Clinic",
+      "state": "ID",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "7801 W Diamond Back Dr, Pocatello, ID 83204-7347",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-037256",
+      "kind": "address changed",
+      "name": "CENTURY HIGH SCHOOL",
       "state": "ID",
       "to_day": "2026-12-17"
     },
@@ -728,18 +740,6 @@
       "from_day": "2026-11-16",
       "key": "BPS-H80-037256",
       "kind": "field changed",
-      "name": "CENTURY HIGH SCHOOL",
-      "state": "ID",
-      "to_day": "2026-12-17"
-    },
-    {
-      "after": "7801 W Diamond Back Dr, Pocatello, ID 83204-7347",
-      "before": ", , XX ",
-      "field": "address",
-      "file": "sites",
-      "from_day": "2026-11-16",
-      "key": "BPS-H80-037256",
-      "kind": "site moved",
       "name": "CENTURY HIGH SCHOOL",
       "state": "ID",
       "to_day": "2026-12-17"
