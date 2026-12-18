@@ -1,0 +1,22 @@
+# Secret scan settings. Everything gitleaks checks by default stays on.
+#
+# One exception: in the area and site files, the field named "key" holds HRSA's own public
+# identifier for a shortage designation or a health center site (for example PC/1062720461 or
+# BPS-H80-035152). The generic-api-key rule reads the word "key" and reports each one.
+#
+# The exception applies only when the rule's whole match is that field name followed by one of
+# HRSA's identifier shapes and its closing quote. A "key" field holding anything else, or an
+# identifier with anything added to it, is still reported, and so is every other rule's finding.
+# It is tied to the matched text, not the line, because on a very large diff gitleaks does not
+# place a match on its line reliably.
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "HRSA designation and site identifiers in a field named key"
+targetRules = ["generic-api-key"]
+regexTarget = "match"
+regexes = [
+  '''^key": "(?:(?:PC|DH|MH)/[0-9]{6,10}[A-Z]?[0-9]?|BPS-[A-Z0-9]{3}-[0-9]{6}|[0-9]{5,10})"$''',
+]
