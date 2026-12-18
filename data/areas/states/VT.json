@@ -1,5 +1,222 @@
 {
-  "changes": [],
+  "changes": [
+    {
+      "after": "275 Route 30 N",
+      "before": "275 Vt Route 30 N",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6509995017",
+      "kind": "field changed",
+      "name": "COMMUNITY HEALTH CENTERS OF THE RUTLAND REGION, INC.",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "185 Grafton Rd",
+      "before": "PO BOX 216",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6509995033",
+      "kind": "field changed",
+      "name": "GRACE COTTAGE FAMILY HEALTH",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "275 Route 30 N",
+      "before": "275 Vt Route 30 N",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7509995010",
+      "kind": "field changed",
+      "name": "COMMUNITY HEALTH CENTERS OF THE RUTLAND REGION, INC.",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "185 Grafton Rd",
+      "before": "PO BOX 216",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7509995027",
+      "kind": "field changed",
+      "name": "GRACE COTTAGE FAMILY HEALTH",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "23 Upper Plain, Bradford, VT 05033-9016",
+      "before": "23 Upper Pln, Bradford, VT 05033-9016",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-002272",
+      "kind": "address changed",
+      "name": "Valley Vista",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-003448",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "NOTCH Pharmacy",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-005349",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "NORTHERN COUNTIES HEALTH CARE, INC.",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "64 Industrial Park Rd, Alburgh, VT 05440-4170",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-006154",
+      "kind": "address added",
+      "name": "Alburg Health Center",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Grand Isle County",
+      "before": "Not Determined",
+      "field": "county",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-006154",
+      "kind": "field changed",
+      "name": "Alburg Health Center",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "44 Main St, Apartment 400, Richford, VT 05476-1141",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-008444",
+      "kind": "address added",
+      "name": "Richford Dental Clinic",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Franklin County",
+      "before": "Not Determined",
+      "field": "county",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-008444",
+      "kind": "field changed",
+      "name": "Richford Dental Clinic",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-018682",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "CHCRR Administration",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "43 Union St, Springfield, VT 05156-3133",
+      "before": ", , XX ",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-021584",
+      "kind": "address added",
+      "name": "Union Street School Health Center",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Windsor County",
+      "before": "Not Determined",
+      "field": "county",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-021584",
+      "kind": "field changed",
+      "name": "Union Street School Health Center",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-024881",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "CHCRR Financial Services",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-032539",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "Swanton Rexall",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-033553",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "Fairfax Pharmacy",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-039752",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "Community Health Pharmacy",
+      "state": "VT",
+      "to_day": "2026-12-17"
+    }
+  ],
   "changes_columns": [
     "from_day",
     "to_day",
@@ -13,7 +230,7 @@
     "after"
   ],
   "counts": {
-    "change_rows": 0,
+    "change_rows": 18,
     "designations": {
       "hpsa-dh": {
         "Designated": {
@@ -97,14 +314,27 @@
       }
     },
     "sites": {
-      "Active": 98
+      "Active": 94
     },
     "sites_added_to_scope_in_window": 2,
     "sites_not_active": 0
   },
+  "no_state_given": [],
+  "no_state_given_columns": [
+    "file",
+    "discipline",
+    "key",
+    "id",
+    "name",
+    "designation_type",
+    "status",
+    "score",
+    "last_state_given",
+    "last_state_given_in_copy_of"
+  ],
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. A designation HRSA's file gives no state is counted under XX, as the file has it. 'no_state_given' lists those designations; 'last_state_given' is the state an earlier copy gave one under the same ID, and 'last_state_given_in_copy_of' the day of that copy. A state file lists the designations whose last state given is that state; they are not in its counts.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },
@@ -548,7 +778,7 @@
     },
     {
       "counties": "Bennington County, VT;Windham County, VT",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "designated",
       "event_date_as_published": "03/31/2026",
@@ -564,7 +794,7 @@
     },
     {
       "counties": "Bennington County, VT;Windham County, VT",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "updated",
       "event_date_as_published": "03/31/2026",
@@ -580,7 +810,7 @@
     },
     {
       "counties": "Essex County, VT",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "DH",
       "event": "designated",
       "event_date_as_published": "02/25/2026",
@@ -596,7 +826,7 @@
     },
     {
       "counties": "Essex County, VT",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "DH",
       "event": "updated",
       "event_date_as_published": "02/25/2026",
@@ -612,7 +842,7 @@
     },
     {
       "counties": "Bennington County, VT",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "DH",
       "event": "designated",
       "event_date_as_published": "02/25/2026",
@@ -628,7 +858,7 @@
     },
     {
       "counties": "Bennington County, VT",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "DH",
       "event": "updated",
       "event_date_as_published": "02/25/2026",
@@ -706,8 +936,8 @@
     "postal_code",
     "county"
   ],
-  "snapshot_day": "2026-11-16",
+  "snapshot_day": "2026-12-17",
   "state": "VT",
-  "window_end": "2026-11-16",
-  "window_start": "2025-11-16"
+  "window_end": "2026-12-17",
+  "window_start": "2025-12-17"
 }

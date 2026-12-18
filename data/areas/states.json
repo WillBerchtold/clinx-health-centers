@@ -1,55 +1,55 @@
 {
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. A designation HRSA's file gives no state is counted under XX, as the file has it. 'no_state_given' lists those designations; 'last_state_given' is the state an earlier copy gave one under the same ID, and 'last_state_given_in_copy_of' the day of that copy. A state file lists the designations whose last state given is that state; they are not in its counts.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },
-  "snapshot_day": "2026-11-16",
+  "snapshot_day": "2026-12-17",
   "states": {
     "AK": {
-      "change_rows": 0,
+      "change_rows": 218,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 327,
-            "file_rows": 338
+            "designations": 320,
+            "file_rows": 331
           },
           "Proposed For Withdrawal": {
             "designations": 15,
             "file_rows": 19
           },
           "Withdrawn": {
-            "designations": 57,
-            "file_rows": 73
+            "designations": 56,
+            "file_rows": 72
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 329,
-            "file_rows": 344
+            "designations": 322,
+            "file_rows": 337
           },
           "Proposed For Withdrawal": {
             "designations": 14,
             "file_rows": 20
           },
           "Withdrawn": {
-            "designations": 73,
-            "file_rows": 76
+            "designations": 72,
+            "file_rows": 75
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 329,
-            "file_rows": 338
+            "designations": 322,
+            "file_rows": 331
           },
           "Proposed For Withdrawal": {
             "designations": 13,
             "file_rows": 17
           },
           "Withdrawn": {
-            "designations": 83,
-            "file_rows": 110
+            "designations": 82,
+            "file_rows": 109
           }
         },
         "mua": {
@@ -82,7 +82,7 @@
         },
         "hpsa-pc": {
           "designated": 6,
-          "updated": 47,
+          "updated": 46,
           "withdrawn": 2
         },
         "mua": {
@@ -92,18 +92,18 @@
         }
       },
       "sites": {
-        "Active": 223
+        "Active": 211
       },
       "sites_added_to_scope_in_window": 1,
       "sites_not_active": 0
     },
     "AL": {
-      "change_rows": 0,
+      "change_rows": 55,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 93,
-            "file_rows": 93
+            "designations": 94,
+            "file_rows": 94
           },
           "Proposed For Withdrawal": {
             "designations": 5,
@@ -161,18 +161,18 @@
       "designations_with_components_in_other_states": 4,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 9,
-          "updated": 11,
+          "designated": 7,
+          "updated": 10,
           "withdrawn": 0
         },
         "hpsa-mh": {
-          "designated": 9,
-          "updated": 12,
+          "designated": 6,
+          "updated": 10,
           "withdrawn": 0
         },
         "hpsa-pc": {
-          "designated": 17,
-          "updated": 33,
+          "designated": 14,
+          "updated": 31,
           "withdrawn": 3
         },
         "mua": {
@@ -182,18 +182,18 @@
         }
       },
       "sites": {
-        "Active": 231
+        "Active": 219
       },
-      "sites_added_to_scope_in_window": 16,
+      "sites_added_to_scope_in_window": 18,
       "sites_not_active": 0
     },
     "AR": {
-      "change_rows": 0,
+      "change_rows": 116,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 149,
-            "file_rows": 157
+            "designations": 162,
+            "file_rows": 170
           },
           "Proposed For Withdrawal": {
             "designations": 7,
@@ -206,8 +206,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 88,
-            "file_rows": 126
+            "designations": 101,
+            "file_rows": 139
           },
           "Proposed For Withdrawal": {
             "designations": 6,
@@ -220,8 +220,8 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 148,
-            "file_rows": 148
+            "designations": 161,
+            "file_rows": 161
           },
           "Proposed For Withdrawal": {
             "designations": 9,
@@ -251,19 +251,19 @@
       "designations_with_components_in_other_states": 0,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 25,
-          "updated": 48,
-          "withdrawn": 5
+          "designated": 37,
+          "updated": 61,
+          "withdrawn": 6
         },
         "hpsa-mh": {
-          "designated": 6,
-          "updated": 14,
-          "withdrawn": 5
+          "designated": 18,
+          "updated": 27,
+          "withdrawn": 6
         },
         "hpsa-pc": {
-          "designated": 12,
-          "updated": 40,
-          "withdrawn": 5
+          "designated": 24,
+          "updated": 53,
+          "withdrawn": 6
         },
         "mua": {
           "designated": 2,
@@ -272,13 +272,13 @@
         }
       },
       "sites": {
-        "Active": 291
+        "Active": 274
       },
-      "sites_added_to_scope_in_window": 24,
+      "sites_added_to_scope_in_window": 18,
       "sites_not_active": 0
     },
     "AS": {
-      "change_rows": 0,
+      "change_rows": 1,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -368,48 +368,48 @@
       "sites_not_active": 0
     },
     "AZ": {
-      "change_rows": 0,
+      "change_rows": 191,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 210,
-            "file_rows": 923
+            "designations": 200,
+            "file_rows": 913
           },
           "Proposed For Withdrawal": {
             "designations": 77,
             "file_rows": 875
           },
           "Withdrawn": {
-            "designations": 225,
-            "file_rows": 1462
+            "designations": 223,
+            "file_rows": 1460
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 212,
-            "file_rows": 852
+            "designations": 202,
+            "file_rows": 842
           },
           "Proposed For Withdrawal": {
             "designations": 70,
             "file_rows": 726
           },
           "Withdrawn": {
-            "designations": 91,
-            "file_rows": 395
+            "designations": 89,
+            "file_rows": 393
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 229,
-            "file_rows": 1073
+            "designations": 220,
+            "file_rows": 1064
           },
           "Proposed For Withdrawal": {
             "designations": 45,
             "file_rows": 567
           },
           "Withdrawn": {
-            "designations": 267,
-            "file_rows": 1914
+            "designations": 264,
+            "file_rows": 1911
           }
         },
         "mua": {
@@ -431,18 +431,18 @@
       "designations_with_components_in_other_states": 1,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 60,
+          "designated": 57,
           "updated": 71,
           "withdrawn": 1
         },
         "hpsa-mh": {
-          "designated": 72,
+          "designated": 71,
           "updated": 86,
           "withdrawn": 1
         },
         "hpsa-pc": {
-          "designated": 29,
-          "updated": 99,
+          "designated": 28,
+          "updated": 97,
           "withdrawn": 36
         },
         "mua": {
@@ -452,54 +452,54 @@
         }
       },
       "sites": {
-        "Active": 302
+        "Active": 265
       },
-      "sites_added_to_scope_in_window": 28,
+      "sites_added_to_scope_in_window": 26,
       "sites_not_active": 0
     },
     "CA": {
-      "change_rows": 0,
+      "change_rows": 942,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 562,
-            "file_rows": 1782
+            "designations": 564,
+            "file_rows": 1814
           },
           "Proposed For Withdrawal": {
             "designations": 45,
             "file_rows": 473
           },
           "Withdrawn": {
-            "designations": 405,
-            "file_rows": 1437
+            "designations": 402,
+            "file_rows": 1434
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 582,
-            "file_rows": 2070
+            "designations": 593,
+            "file_rows": 2422
           },
           "Proposed For Withdrawal": {
             "designations": 105,
             "file_rows": 2114
           },
           "Withdrawn": {
-            "designations": 320,
-            "file_rows": 2084
+            "designations": 317,
+            "file_rows": 2081
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 630,
-            "file_rows": 2178
+            "designations": 632,
+            "file_rows": 2206
           },
           "Proposed For Withdrawal": {
-            "designations": 129,
-            "file_rows": 1531
+            "designations": 130,
+            "file_rows": 1574
           },
           "Withdrawn": {
-            "designations": 751,
-            "file_rows": 5178
+            "designations": 746,
+            "file_rows": 5173
           }
         },
         "mua": {
@@ -522,17 +522,17 @@
       "recent_events": {
         "hpsa-dh": {
           "designated": 50,
-          "updated": 61,
+          "updated": 79,
           "withdrawn": 2
         },
         "hpsa-mh": {
-          "designated": 79,
-          "updated": 116,
+          "designated": 89,
+          "updated": 144,
           "withdrawn": 12
         },
         "hpsa-pc": {
           "designated": 110,
-          "updated": 252,
+          "updated": 269,
           "withdrawn": 6
         },
         "mua": {
@@ -542,13 +542,13 @@
         }
       },
       "sites": {
-        "Active": 3132
+        "Active": 2888
       },
-      "sites_added_to_scope_in_window": 319,
+      "sites_added_to_scope_in_window": 284,
       "sites_not_active": 0
     },
     "CO": {
-      "change_rows": 0,
+      "change_rows": 104,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -580,8 +580,8 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 122,
-            "file_rows": 310
+            "designations": 121,
+            "file_rows": 309
           },
           "Proposed For Withdrawal": {
             "designations": 27,
@@ -611,18 +611,18 @@
       "designations_with_components_in_other_states": 2,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 15,
-          "updated": 33,
+          "designated": 13,
+          "updated": 32,
           "withdrawn": 1
         },
         "hpsa-mh": {
-          "designated": 4,
-          "updated": 15,
+          "designated": 2,
+          "updated": 13,
           "withdrawn": 0
         },
         "hpsa-pc": {
-          "designated": 23,
-          "updated": 49,
+          "designated": 21,
+          "updated": 46,
           "withdrawn": 2
         },
         "mua": {
@@ -632,18 +632,18 @@
         }
       },
       "sites": {
-        "Active": 290
+        "Active": 269
       },
-      "sites_added_to_scope_in_window": 15,
+      "sites_added_to_scope_in_window": 16,
       "sites_not_active": 0
     },
     "CT": {
-      "change_rows": 0,
+      "change_rows": 64,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 38,
-            "file_rows": 100
+            "designations": 36,
+            "file_rows": 98
           },
           "Proposed For Withdrawal": {
             "designations": 22,
@@ -656,8 +656,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 38,
-            "file_rows": 202
+            "designations": 36,
+            "file_rows": 200
           },
           "Proposed For Withdrawal": {
             "designations": 17,
@@ -670,8 +670,8 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 41,
-            "file_rows": 111
+            "designations": 39,
+            "file_rows": 109
           },
           "Proposed For Withdrawal": {
             "designations": 27,
@@ -722,13 +722,13 @@
         }
       },
       "sites": {
-        "Active": 449
+        "Active": 453
       },
-      "sites_added_to_scope_in_window": 6,
+      "sites_added_to_scope_in_window": 8,
       "sites_not_active": 0
     },
     "DC": {
-      "change_rows": 0,
+      "change_rows": 13,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -812,13 +812,13 @@
         }
       },
       "sites": {
-        "Active": 73
+        "Active": 74
       },
       "sites_added_to_scope_in_window": 3,
       "sites_not_active": 0
     },
     "DE": {
-      "change_rows": 0,
+      "change_rows": 7,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -902,54 +902,54 @@
         }
       },
       "sites": {
-        "Active": 16
+        "Active": 13
       },
       "sites_added_to_scope_in_window": 1,
       "sites_not_active": 0
     },
     "FL": {
-      "change_rows": 0,
+      "change_rows": 276,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 217,
-            "file_rows": 237
+            "designations": 211,
+            "file_rows": 353
           },
           "Proposed For Withdrawal": {
-            "designations": 80,
-            "file_rows": 1023
+            "designations": 79,
+            "file_rows": 1019
           },
           "Withdrawn": {
-            "designations": 204,
-            "file_rows": 2040
+            "designations": 205,
+            "file_rows": 2041
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 207,
-            "file_rows": 241
+            "designations": 181,
+            "file_rows": 215
           },
           "Proposed For Withdrawal": {
             "designations": 34,
             "file_rows": 457
           },
           "Withdrawn": {
-            "designations": 192,
-            "file_rows": 1096
+            "designations": 193,
+            "file_rows": 1097
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 235,
-            "file_rows": 386
+            "designations": 213,
+            "file_rows": 364
           },
           "Proposed For Withdrawal": {
             "designations": 72,
             "file_rows": 1097
           },
           "Withdrawn": {
-            "designations": 313,
-            "file_rows": 2150
+            "designations": 314,
+            "file_rows": 2151
           }
         },
         "mua": {
@@ -971,19 +971,19 @@
       "designations_with_components_in_other_states": 0,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 21,
-          "updated": 77,
-          "withdrawn": 5
+          "designated": 35,
+          "updated": 74,
+          "withdrawn": 6
         },
         "hpsa-mh": {
-          "designated": 20,
-          "updated": 97,
-          "withdrawn": 16
+          "designated": 19,
+          "updated": 74,
+          "withdrawn": 17
         },
         "hpsa-pc": {
-          "designated": 17,
-          "updated": 118,
-          "withdrawn": 28
+          "designated": 16,
+          "updated": 99,
+          "withdrawn": 29
         },
         "mua": {
           "designated": 1,
@@ -992,13 +992,13 @@
         }
       },
       "sites": {
-        "Active": 786
+        "Active": 740
       },
-      "sites_added_to_scope_in_window": 71,
+      "sites_added_to_scope_in_window": 69,
       "sites_not_active": 0
     },
     "FM": {
-      "change_rows": 0,
+      "change_rows": 2,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -1082,18 +1082,18 @@
         }
       },
       "sites": {
-        "Active": 16
+        "Active": 14
       },
       "sites_added_to_scope_in_window": 0,
       "sites_not_active": 0
     },
     "GA": {
-      "change_rows": 0,
+      "change_rows": 114,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 110,
-            "file_rows": 172
+            "designations": 111,
+            "file_rows": 173
           },
           "Proposed For Withdrawal": {
             "designations": 75,
@@ -1106,8 +1106,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 83,
-            "file_rows": 188
+            "designations": 84,
+            "file_rows": 189
           },
           "Proposed For Withdrawal": {
             "designations": 11,
@@ -1120,16 +1120,16 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 205,
-            "file_rows": 267
+            "designations": 206,
+            "file_rows": 268
           },
           "Proposed For Withdrawal": {
             "designations": 45,
             "file_rows": 231
           },
           "Withdrawn": {
-            "designations": 193,
-            "file_rows": 449
+            "designations": 192,
+            "file_rows": 448
           }
         },
         "mua": {
@@ -1152,17 +1152,17 @@
       "recent_events": {
         "hpsa-dh": {
           "designated": 1,
-          "updated": 7,
+          "updated": 9,
           "withdrawn": 1
         },
         "hpsa-mh": {
           "designated": 4,
-          "updated": 10,
+          "updated": 12,
           "withdrawn": 1
         },
         "hpsa-pc": {
           "designated": 20,
-          "updated": 64,
+          "updated": 65,
           "withdrawn": 2
         },
         "mua": {
@@ -1172,13 +1172,13 @@
         }
       },
       "sites": {
-        "Active": 469
+        "Active": 452
       },
-      "sites_added_to_scope_in_window": 45,
+      "sites_added_to_scope_in_window": 36,
       "sites_not_active": 0
     },
     "GU": {
-      "change_rows": 0,
+      "change_rows": 5,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -1268,12 +1268,12 @@
       "sites_not_active": 0
     },
     "HI": {
-      "change_rows": 0,
+      "change_rows": 66,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 33,
-            "file_rows": 59
+            "designations": 35,
+            "file_rows": 61
           },
           "Proposed For Withdrawal": {
             "designations": 2,
@@ -1286,8 +1286,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 33,
-            "file_rows": 33
+            "designations": 35,
+            "file_rows": 35
           },
           "Proposed For Withdrawal": {
             "designations": 0,
@@ -1300,8 +1300,8 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 33,
-            "file_rows": 63
+            "designations": 35,
+            "file_rows": 65
           },
           "Proposed For Withdrawal": {
             "designations": 0,
@@ -1331,18 +1331,18 @@
       "designations_with_components_in_other_states": 4,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 1,
-          "updated": 6,
+          "designated": 3,
+          "updated": 9,
           "withdrawn": 0
         },
         "hpsa-mh": {
-          "designated": 1,
-          "updated": 4,
+          "designated": 3,
+          "updated": 7,
           "withdrawn": 0
         },
         "hpsa-pc": {
-          "designated": 0,
-          "updated": 10,
+          "designated": 2,
+          "updated": 13,
           "withdrawn": 1
         },
         "mua": {
@@ -1352,54 +1352,54 @@
         }
       },
       "sites": {
-        "Active": 143
+        "Active": 121
       },
-      "sites_added_to_scope_in_window": 15,
+      "sites_added_to_scope_in_window": 12,
       "sites_not_active": 0
     },
     "IA": {
-      "change_rows": 0,
+      "change_rows": 69,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 131,
-            "file_rows": 219
+            "designations": 140,
+            "file_rows": 228
           },
           "Proposed For Withdrawal": {
             "designations": 20,
             "file_rows": 20
           },
           "Withdrawn": {
-            "designations": 136,
-            "file_rows": 249
+            "designations": 137,
+            "file_rows": 250
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 156,
-            "file_rows": 373
+            "designations": 165,
+            "file_rows": 382
           },
           "Proposed For Withdrawal": {
             "designations": 18,
             "file_rows": 105
           },
           "Withdrawn": {
-            "designations": 97,
-            "file_rows": 357
+            "designations": 98,
+            "file_rows": 358
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 163,
-            "file_rows": 325
+            "designations": 172,
+            "file_rows": 334
           },
           "Proposed For Withdrawal": {
             "designations": 19,
             "file_rows": 31
           },
           "Withdrawn": {
-            "designations": 205,
-            "file_rows": 1452
+            "designations": 206,
+            "file_rows": 1453
           }
         },
         "mua": {
@@ -1421,18 +1421,18 @@
       "designations_with_components_in_other_states": 3,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 13,
-          "updated": 19,
+          "designated": 21,
+          "updated": 26,
           "withdrawn": 3
         },
         "hpsa-mh": {
-          "designated": 8,
-          "updated": 29,
+          "designated": 16,
+          "updated": 36,
           "withdrawn": 13
         },
         "hpsa-pc": {
-          "designated": 10,
-          "updated": 31,
+          "designated": 18,
+          "updated": 39,
           "withdrawn": 7
         },
         "mua": {
@@ -1442,18 +1442,18 @@
         }
       },
       "sites": {
-        "Active": 130
+        "Active": 121
       },
-      "sites_added_to_scope_in_window": 14,
+      "sites_added_to_scope_in_window": 13,
       "sites_not_active": 0
     },
     "ID": {
-      "change_rows": 0,
+      "change_rows": 68,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 84,
-            "file_rows": 85
+            "designations": 87,
+            "file_rows": 88
           },
           "Proposed For Withdrawal": {
             "designations": 14,
@@ -1466,8 +1466,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 65,
-            "file_rows": 102
+            "designations": 68,
+            "file_rows": 105
           },
           "Proposed For Withdrawal": {
             "designations": 0,
@@ -1480,8 +1480,8 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 104,
-            "file_rows": 127
+            "designations": 107,
+            "file_rows": 130
           },
           "Proposed For Withdrawal": {
             "designations": 10,
@@ -1511,18 +1511,18 @@
       "designations_with_components_in_other_states": 1,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 1,
-          "updated": 3,
+          "designated": 3,
+          "updated": 5,
           "withdrawn": 0
         },
         "hpsa-mh": {
-          "designated": 1,
-          "updated": 6,
+          "designated": 3,
+          "updated": 8,
           "withdrawn": 0
         },
         "hpsa-pc": {
-          "designated": 10,
-          "updated": 25,
+          "designated": 12,
+          "updated": 27,
           "withdrawn": 0
         },
         "mua": {
@@ -1532,54 +1532,54 @@
         }
       },
       "sites": {
-        "Active": 246
+        "Active": 235
       },
-      "sites_added_to_scope_in_window": 19,
+      "sites_added_to_scope_in_window": 18,
       "sites_not_active": 0
     },
     "IL": {
-      "change_rows": 0,
+      "change_rows": 189,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 256,
-            "file_rows": 476
+            "designations": 257,
+            "file_rows": 477
           },
           "Proposed For Withdrawal": {
             "designations": 39,
             "file_rows": 576
           },
           "Withdrawn": {
-            "designations": 158,
-            "file_rows": 801
+            "designations": 159,
+            "file_rows": 802
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 191,
-            "file_rows": 471
+            "designations": 192,
+            "file_rows": 472
           },
           "Proposed For Withdrawal": {
             "designations": 54,
             "file_rows": 726
           },
           "Withdrawn": {
-            "designations": 135,
-            "file_rows": 1069
+            "designations": 136,
+            "file_rows": 1070
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 302,
-            "file_rows": 797
+            "designations": 303,
+            "file_rows": 798
           },
           "Proposed For Withdrawal": {
             "designations": 52,
             "file_rows": 619
           },
           "Withdrawn": {
-            "designations": 283,
-            "file_rows": 1498
+            "designations": 284,
+            "file_rows": 1499
           }
         },
         "mua": {
@@ -1601,18 +1601,18 @@
       "designations_with_components_in_other_states": 0,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 63,
-          "updated": 79,
+          "designated": 48,
+          "updated": 68,
           "withdrawn": 1
         },
         "hpsa-mh": {
-          "designated": 33,
-          "updated": 63,
+          "designated": 19,
+          "updated": 52,
           "withdrawn": 1
         },
         "hpsa-pc": {
-          "designated": 70,
-          "updated": 121,
+          "designated": 56,
+          "updated": 110,
           "withdrawn": 5
         },
         "mua": {
@@ -1622,54 +1622,54 @@
         }
       },
       "sites": {
-        "Active": 541
+        "Active": 522
       },
       "sites_added_to_scope_in_window": 38,
       "sites_not_active": 0
     },
     "IN": {
-      "change_rows": 0,
+      "change_rows": 199,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 129,
-            "file_rows": 129
+            "designations": 127,
+            "file_rows": 127
           },
           "Proposed For Withdrawal": {
             "designations": 6,
             "file_rows": 6
           },
           "Withdrawn": {
-            "designations": 109,
-            "file_rows": 234
+            "designations": 111,
+            "file_rows": 236
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 104,
-            "file_rows": 179
+            "designations": 102,
+            "file_rows": 177
           },
           "Proposed For Withdrawal": {
             "designations": 13,
             "file_rows": 40
           },
           "Withdrawn": {
-            "designations": 71,
-            "file_rows": 225
+            "designations": 73,
+            "file_rows": 227
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 145,
-            "file_rows": 231
+            "designations": 143,
+            "file_rows": 229
           },
           "Proposed For Withdrawal": {
             "designations": 29,
             "file_rows": 133
           },
           "Withdrawn": {
-            "designations": 191,
-            "file_rows": 705
+            "designations": 193,
+            "file_rows": 707
           }
         },
         "mua": {
@@ -1691,19 +1691,19 @@
       "designations_with_components_in_other_states": 0,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 4,
-          "updated": 22,
-          "withdrawn": 3
+          "designated": 5,
+          "updated": 28,
+          "withdrawn": 5
         },
         "hpsa-mh": {
-          "designated": 11,
-          "updated": 29,
-          "withdrawn": 2
+          "designated": 12,
+          "updated": 35,
+          "withdrawn": 4
         },
         "hpsa-pc": {
-          "designated": 9,
-          "updated": 46,
-          "withdrawn": 5
+          "designated": 10,
+          "updated": 52,
+          "withdrawn": 7
         },
         "mua": {
           "designated": 0,
@@ -1712,18 +1712,18 @@
         }
       },
       "sites": {
-        "Active": 540
+        "Active": 502
       },
-      "sites_added_to_scope_in_window": 85,
+      "sites_added_to_scope_in_window": 78,
       "sites_not_active": 0
     },
     "KS": {
-      "change_rows": 0,
+      "change_rows": 79,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 125,
-            "file_rows": 125
+            "designations": 127,
+            "file_rows": 127
           },
           "Proposed For Withdrawal": {
             "designations": 9,
@@ -1736,30 +1736,30 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 116,
-            "file_rows": 189
+            "designations": 118,
+            "file_rows": 191
           },
           "Proposed For Withdrawal": {
             "designations": 2,
             "file_rows": 6
           },
           "Withdrawn": {
-            "designations": 86,
-            "file_rows": 107
+            "designations": 84,
+            "file_rows": 105
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 159,
-            "file_rows": 159
+            "designations": 161,
+            "file_rows": 161
           },
           "Proposed For Withdrawal": {
-            "designations": 17,
-            "file_rows": 17
+            "designations": 18,
+            "file_rows": 18
           },
           "Withdrawn": {
-            "designations": 185,
-            "file_rows": 490
+            "designations": 184,
+            "file_rows": 489
           }
         },
         "mua": {
@@ -1781,18 +1781,18 @@
       "designations_with_components_in_other_states": 0,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 1,
-          "updated": 14,
+          "designated": 3,
+          "updated": 16,
           "withdrawn": 0
         },
         "hpsa-mh": {
-          "designated": 5,
-          "updated": 9,
+          "designated": 7,
+          "updated": 11,
           "withdrawn": 0
         },
         "hpsa-pc": {
-          "designated": 12,
-          "updated": 43,
+          "designated": 15,
+          "updated": 47,
           "withdrawn": 0
         },
         "mua": {
@@ -1802,54 +1802,54 @@
         }
       },
       "sites": {
-        "Active": 186
+        "Active": 174
       },
-      "sites_added_to_scope_in_window": 11,
+      "sites_added_to_scope_in_window": 10,
       "sites_not_active": 0
     },
     "KY": {
-      "change_rows": 0,
+      "change_rows": 196,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 257,
-            "file_rows": 432
+            "designations": 266,
+            "file_rows": 441
           },
           "Proposed For Withdrawal": {
             "designations": 6,
             "file_rows": 6
           },
           "Withdrawn": {
-            "designations": 198,
-            "file_rows": 248
+            "designations": 197,
+            "file_rows": 247
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 221,
-            "file_rows": 326
+            "designations": 230,
+            "file_rows": 335
           },
           "Proposed For Withdrawal": {
             "designations": 7,
             "file_rows": 15
           },
           "Withdrawn": {
-            "designations": 191,
-            "file_rows": 356
+            "designations": 190,
+            "file_rows": 355
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 256,
-            "file_rows": 387
+            "designations": 265,
+            "file_rows": 396
           },
           "Proposed For Withdrawal": {
             "designations": 9,
             "file_rows": 11
           },
           "Withdrawn": {
-            "designations": 313,
-            "file_rows": 626
+            "designations": 312,
+            "file_rows": 625
           }
         },
         "mua": {
@@ -1871,18 +1871,18 @@
       "designations_with_components_in_other_states": 0,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 45,
-          "updated": 56,
+          "designated": 53,
+          "updated": 66,
           "withdrawn": 6
         },
         "hpsa-mh": {
-          "designated": 24,
-          "updated": 37,
+          "designated": 32,
+          "updated": 47,
           "withdrawn": 7
         },
         "hpsa-pc": {
-          "designated": 25,
-          "updated": 68,
+          "designated": 33,
+          "updated": 78,
           "withdrawn": 15
         },
         "mua": {
@@ -1892,54 +1892,54 @@
         }
       },
       "sites": {
-        "Active": 673
+        "Active": 640
       },
-      "sites_added_to_scope_in_window": 45,
+      "sites_added_to_scope_in_window": 37,
       "sites_not_active": 0
     },
     "LA": {
-      "change_rows": 0,
+      "change_rows": 180,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 172,
-            "file_rows": 174
+            "designations": 174,
+            "file_rows": 176
           },
           "Proposed For Withdrawal": {
             "designations": 7,
             "file_rows": 8
           },
           "Withdrawn": {
-            "designations": 100,
-            "file_rows": 198
+            "designations": 101,
+            "file_rows": 199
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 174,
-            "file_rows": 264
+            "designations": 176,
+            "file_rows": 266
           },
           "Proposed For Withdrawal": {
             "designations": 6,
             "file_rows": 6
           },
           "Withdrawn": {
-            "designations": 72,
-            "file_rows": 81
+            "designations": 73,
+            "file_rows": 82
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 180,
-            "file_rows": 317
+            "designations": 182,
+            "file_rows": 319
           },
           "Proposed For Withdrawal": {
             "designations": 4,
             "file_rows": 10
           },
           "Withdrawn": {
-            "designations": 214,
-            "file_rows": 956
+            "designations": 215,
+            "file_rows": 957
           }
         },
         "mua": {
@@ -1961,19 +1961,19 @@
       "designations_with_components_in_other_states": 0,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 23,
-          "updated": 33,
-          "withdrawn": 7
+          "designated": 24,
+          "updated": 38,
+          "withdrawn": 8
         },
         "hpsa-mh": {
-          "designated": 10,
-          "updated": 21,
-          "withdrawn": 7
+          "designated": 11,
+          "updated": 26,
+          "withdrawn": 8
         },
         "hpsa-pc": {
-          "designated": 12,
-          "updated": 53,
-          "withdrawn": 24
+          "designated": 13,
+          "updated": 58,
+          "withdrawn": 25
         },
         "mua": {
           "designated": 0,
@@ -1982,13 +1982,13 @@
         }
       },
       "sites": {
-        "Active": 552
+        "Active": 551
       },
-      "sites_added_to_scope_in_window": 38,
+      "sites_added_to_scope_in_window": 47,
       "sites_not_active": 0
     },
     "MA": {
-      "change_rows": 0,
+      "change_rows": 63,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -2072,13 +2072,13 @@
         }
       },
       "sites": {
-        "Active": 296
+        "Active": 260
       },
-      "sites_added_to_scope_in_window": 18,
+      "sites_added_to_scope_in_window": 5,
       "sites_not_active": 0
     },
     "MD": {
-      "change_rows": 0,
+      "change_rows": 23,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -2162,18 +2162,18 @@
         }
       },
       "sites": {
-        "Active": 173
+        "Active": 164
       },
       "sites_added_to_scope_in_window": 3,
       "sites_not_active": 0
     },
     "ME": {
-      "change_rows": 0,
+      "change_rows": 36,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 78,
-            "file_rows": 406
+            "designations": 81,
+            "file_rows": 409
           },
           "Proposed For Withdrawal": {
             "designations": 29,
@@ -2186,8 +2186,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 70,
-            "file_rows": 294
+            "designations": 73,
+            "file_rows": 297
           },
           "Proposed For Withdrawal": {
             "designations": 13,
@@ -2200,8 +2200,8 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 83,
-            "file_rows": 354
+            "designations": 86,
+            "file_rows": 357
           },
           "Proposed For Withdrawal": {
             "designations": 20,
@@ -2231,18 +2231,18 @@
       "designations_with_components_in_other_states": 1,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 24,
-          "updated": 28,
+          "designated": 27,
+          "updated": 31,
           "withdrawn": 0
         },
         "hpsa-mh": {
-          "designated": 17,
-          "updated": 21,
+          "designated": 20,
+          "updated": 24,
           "withdrawn": 0
         },
         "hpsa-pc": {
-          "designated": 17,
-          "updated": 31,
+          "designated": 20,
+          "updated": 34,
           "withdrawn": 0
         },
         "mua": {
@@ -2252,13 +2252,13 @@
         }
       },
       "sites": {
-        "Active": 187
+        "Active": 183
       },
-      "sites_added_to_scope_in_window": 10,
+      "sites_added_to_scope_in_window": 9,
       "sites_not_active": 0
     },
     "MH": {
-      "change_rows": 0,
+      "change_rows": 1,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -2342,54 +2342,54 @@
         }
       },
       "sites": {
-        "Active": 6
+        "Active": 5
       },
       "sites_added_to_scope_in_window": 0,
       "sites_not_active": 0
     },
     "MI": {
-      "change_rows": 0,
+      "change_rows": 169,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 268,
-            "file_rows": 557
+            "designations": 270,
+            "file_rows": 559
           },
           "Proposed For Withdrawal": {
             "designations": 12,
             "file_rows": 359
           },
           "Withdrawn": {
-            "designations": 290,
-            "file_rows": 1069
+            "designations": 291,
+            "file_rows": 1070
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 259,
-            "file_rows": 603
+            "designations": 261,
+            "file_rows": 605
           },
           "Proposed For Withdrawal": {
             "designations": 17,
             "file_rows": 410
           },
           "Withdrawn": {
-            "designations": 239,
-            "file_rows": 830
+            "designations": 240,
+            "file_rows": 831
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 275,
-            "file_rows": 606
+            "designations": 277,
+            "file_rows": 608
           },
           "Proposed For Withdrawal": {
             "designations": 20,
             "file_rows": 439
           },
           "Withdrawn": {
-            "designations": 386,
-            "file_rows": 2038
+            "designations": 387,
+            "file_rows": 2039
           }
         },
         "mua": {
@@ -2411,19 +2411,19 @@
       "designations_with_components_in_other_states": 2,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 27,
-          "updated": 32,
-          "withdrawn": 2
+          "designated": 18,
+          "updated": 23,
+          "withdrawn": 3
         },
         "hpsa-mh": {
-          "designated": 30,
-          "updated": 34,
-          "withdrawn": 2
+          "designated": 21,
+          "updated": 25,
+          "withdrawn": 3
         },
         "hpsa-pc": {
-          "designated": 30,
-          "updated": 108,
-          "withdrawn": 2
+          "designated": 21,
+          "updated": 99,
+          "withdrawn": 3
         },
         "mua": {
           "designated": 4,
@@ -2432,18 +2432,18 @@
         }
       },
       "sites": {
-        "Active": 489
+        "Active": 463
       },
-      "sites_added_to_scope_in_window": 27,
+      "sites_added_to_scope_in_window": 24,
       "sites_not_active": 0
     },
     "MN": {
-      "change_rows": 0,
+      "change_rows": 54,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 193,
-            "file_rows": 516
+            "designations": 192,
+            "file_rows": 515
           },
           "Proposed For Withdrawal": {
             "designations": 37,
@@ -2456,8 +2456,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 144,
-            "file_rows": 414
+            "designations": 143,
+            "file_rows": 413
           },
           "Proposed For Withdrawal": {
             "designations": 9,
@@ -2470,16 +2470,16 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 199,
-            "file_rows": 1084
+            "designations": 198,
+            "file_rows": 1083
           },
           "Proposed For Withdrawal": {
             "designations": 40,
             "file_rows": 695
           },
           "Withdrawn": {
-            "designations": 155,
-            "file_rows": 1867
+            "designations": 154,
+            "file_rows": 1866
           }
         },
         "mua": {
@@ -2512,7 +2512,7 @@
         },
         "hpsa-pc": {
           "designated": 33,
-          "updated": 86,
+          "updated": 85,
           "withdrawn": 16
         },
         "mua": {
@@ -2522,18 +2522,18 @@
         }
       },
       "sites": {
-        "Active": 95
+        "Active": 93
       },
       "sites_added_to_scope_in_window": 7,
       "sites_not_active": 0
     },
     "MO": {
-      "change_rows": 0,
+      "change_rows": 191,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 325,
-            "file_rows": 519
+            "designations": 323,
+            "file_rows": 517
           },
           "Proposed For Withdrawal": {
             "designations": 22,
@@ -2546,8 +2546,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 258,
-            "file_rows": 460
+            "designations": 256,
+            "file_rows": 458
           },
           "Proposed For Withdrawal": {
             "designations": 7,
@@ -2560,8 +2560,8 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 339,
-            "file_rows": 676
+            "designations": 337,
+            "file_rows": 674
           },
           "Proposed For Withdrawal": {
             "designations": 18,
@@ -2591,19 +2591,19 @@
       "designations_with_components_in_other_states": 0,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 46,
-          "updated": 67,
-          "withdrawn": 5
+          "designated": 40,
+          "updated": 60,
+          "withdrawn": 4
         },
         "hpsa-mh": {
-          "designated": 14,
-          "updated": 28,
-          "withdrawn": 5
+          "designated": 8,
+          "updated": 21,
+          "withdrawn": 4
         },
         "hpsa-pc": {
-          "designated": 23,
-          "updated": 84,
-          "withdrawn": 5
+          "designated": 17,
+          "updated": 77,
+          "withdrawn": 4
         },
         "mua": {
           "designated": 0,
@@ -2612,13 +2612,13 @@
         }
       },
       "sites": {
-        "Active": 490
+        "Active": 481
       },
-      "sites_added_to_scope_in_window": 39,
+      "sites_added_to_scope_in_window": 43,
       "sites_not_active": 0
     },
     "MP": {
-      "change_rows": 0,
+      "change_rows": 2,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -2708,48 +2708,48 @@
       "sites_not_active": 0
     },
     "MS": {
-      "change_rows": 0,
+      "change_rows": 96,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 148,
-            "file_rows": 150
+            "designations": 143,
+            "file_rows": 145
           },
           "Proposed For Withdrawal": {
             "designations": 4,
             "file_rows": 4
           },
           "Withdrawn": {
-            "designations": 61,
-            "file_rows": 99
+            "designations": 62,
+            "file_rows": 100
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 85,
-            "file_rows": 154
+            "designations": 80,
+            "file_rows": 149
           },
           "Proposed For Withdrawal": {
             "designations": 2,
             "file_rows": 3
           },
           "Withdrawn": {
-            "designations": 42,
-            "file_rows": 125
+            "designations": 43,
+            "file_rows": 126
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 152,
-            "file_rows": 180
+            "designations": 147,
+            "file_rows": 175
           },
           "Proposed For Withdrawal": {
             "designations": 4,
             "file_rows": 16
           },
           "Withdrawn": {
-            "designations": 94,
-            "file_rows": 217
+            "designations": 95,
+            "file_rows": 218
           }
         },
         "mua": {
@@ -2772,18 +2772,18 @@
       "recent_events": {
         "hpsa-dh": {
           "designated": 3,
-          "updated": 7,
-          "withdrawn": 2
+          "updated": 9,
+          "withdrawn": 4
         },
         "hpsa-mh": {
           "designated": 2,
-          "updated": 4,
-          "withdrawn": 1
+          "updated": 6,
+          "withdrawn": 3
         },
         "hpsa-pc": {
           "designated": 3,
-          "updated": 18,
-          "withdrawn": 6
+          "updated": 20,
+          "withdrawn": 8
         },
         "mua": {
           "designated": 0,
@@ -2792,54 +2792,54 @@
         }
       },
       "sites": {
-        "Active": 331
+        "Active": 334
       },
-      "sites_added_to_scope_in_window": 23,
+      "sites_added_to_scope_in_window": 21,
       "sites_not_active": 0
     },
     "MT": {
-      "change_rows": 0,
+      "change_rows": 37,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 105,
-            "file_rows": 106
+            "designations": 106,
+            "file_rows": 107
           },
           "Proposed For Withdrawal": {
             "designations": 12,
             "file_rows": 12
           },
           "Withdrawn": {
-            "designations": 80,
-            "file_rows": 112
+            "designations": 78,
+            "file_rows": 110
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 109,
-            "file_rows": 133
+            "designations": 110,
+            "file_rows": 134
           },
           "Proposed For Withdrawal": {
             "designations": 6,
             "file_rows": 6
           },
           "Withdrawn": {
-            "designations": 62,
-            "file_rows": 67
+            "designations": 60,
+            "file_rows": 65
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 125,
-            "file_rows": 128
+            "designations": 126,
+            "file_rows": 129
           },
           "Proposed For Withdrawal": {
             "designations": 20,
             "file_rows": 20
           },
           "Withdrawn": {
-            "designations": 123,
-            "file_rows": 173
+            "designations": 121,
+            "file_rows": 171
           }
         },
         "mua": {
@@ -2862,18 +2862,18 @@
       "recent_events": {
         "hpsa-dh": {
           "designated": 4,
-          "updated": 79,
-          "withdrawn": 3
+          "updated": 6,
+          "withdrawn": 1
         },
         "hpsa-mh": {
           "designated": 13,
-          "updated": 89,
-          "withdrawn": 3
+          "updated": 16,
+          "withdrawn": 1
         },
         "hpsa-pc": {
           "designated": 15,
-          "updated": 115,
-          "withdrawn": 8
+          "updated": 44,
+          "withdrawn": 6
         },
         "mua": {
           "designated": 0,
@@ -2882,18 +2882,18 @@
         }
       },
       "sites": {
-        "Active": 143
+        "Active": 130
       },
       "sites_added_to_scope_in_window": 5,
       "sites_not_active": 0
     },
     "NC": {
-      "change_rows": 0,
+      "change_rows": 221,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 200,
-            "file_rows": 528
+            "designations": 202,
+            "file_rows": 536
           },
           "Proposed For Withdrawal": {
             "designations": 15,
@@ -2906,8 +2906,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 207,
-            "file_rows": 557
+            "designations": 209,
+            "file_rows": 565
           },
           "Proposed For Withdrawal": {
             "designations": 17,
@@ -2920,12 +2920,12 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 211,
-            "file_rows": 741
+            "designations": 212,
+            "file_rows": 744
           },
           "Proposed For Withdrawal": {
-            "designations": 18,
-            "file_rows": 116
+            "designations": 19,
+            "file_rows": 121
           },
           "Withdrawn": {
             "designations": 226,
@@ -2951,18 +2951,18 @@
       "designations_with_components_in_other_states": 0,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 12,
-          "updated": 20,
+          "designated": 13,
+          "updated": 23,
           "withdrawn": 4
         },
         "hpsa-mh": {
-          "designated": 15,
-          "updated": 25,
+          "designated": 16,
+          "updated": 28,
           "withdrawn": 7
         },
         "hpsa-pc": {
-          "designated": 28,
-          "updated": 93,
+          "designated": 29,
+          "updated": 96,
           "withdrawn": 32
         },
         "mua": {
@@ -2972,54 +2972,54 @@
         }
       },
       "sites": {
-        "Active": 856
+        "Active": 842
       },
-      "sites_added_to_scope_in_window": 165,
+      "sites_added_to_scope_in_window": 149,
       "sites_not_active": 0
     },
     "ND": {
-      "change_rows": 0,
+      "change_rows": 40,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 69,
-            "file_rows": 99
+            "designations": 68,
+            "file_rows": 98
           },
           "Proposed For Withdrawal": {
             "designations": 3,
             "file_rows": 3
           },
           "Withdrawn": {
-            "designations": 37,
-            "file_rows": 131
+            "designations": 38,
+            "file_rows": 132
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 68,
-            "file_rows": 99
+            "designations": 67,
+            "file_rows": 98
           },
           "Proposed For Withdrawal": {
             "designations": 1,
             "file_rows": 3
           },
           "Withdrawn": {
-            "designations": 52,
-            "file_rows": 67
+            "designations": 53,
+            "file_rows": 68
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 74,
-            "file_rows": 137
+            "designations": 73,
+            "file_rows": 136
           },
           "Proposed For Withdrawal": {
             "designations": 21,
             "file_rows": 116
           },
           "Withdrawn": {
-            "designations": 80,
-            "file_rows": 870
+            "designations": 81,
+            "file_rows": 871
           }
         },
         "mua": {
@@ -3042,18 +3042,18 @@
       "recent_events": {
         "hpsa-dh": {
           "designated": 2,
-          "updated": 9,
-          "withdrawn": 0
+          "updated": 10,
+          "withdrawn": 1
         },
         "hpsa-mh": {
           "designated": 1,
-          "updated": 14,
-          "withdrawn": 10
+          "updated": 15,
+          "withdrawn": 11
         },
         "hpsa-pc": {
           "designated": 4,
-          "updated": 26,
-          "withdrawn": 2
+          "updated": 27,
+          "withdrawn": 3
         },
         "mua": {
           "designated": 0,
@@ -3062,54 +3062,54 @@
         }
       },
       "sites": {
-        "Active": 35
+        "Active": 30
       },
-      "sites_added_to_scope_in_window": 2,
+      "sites_added_to_scope_in_window": 1,
       "sites_not_active": 0
     },
     "NE": {
-      "change_rows": 0,
+      "change_rows": 57,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 100,
-            "file_rows": 100
+            "designations": 101,
+            "file_rows": 101
           },
           "Proposed For Withdrawal": {
             "designations": 15,
             "file_rows": 15
           },
           "Withdrawn": {
-            "designations": 91,
-            "file_rows": 125
+            "designations": 87,
+            "file_rows": 121
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 91,
-            "file_rows": 174
+            "designations": 92,
+            "file_rows": 175
           },
           "Proposed For Withdrawal": {
             "designations": 0,
             "file_rows": 0
           },
           "Withdrawn": {
-            "designations": 74,
-            "file_rows": 99
+            "designations": 70,
+            "file_rows": 95
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 127,
-            "file_rows": 148
+            "designations": 128,
+            "file_rows": 149
           },
           "Proposed For Withdrawal": {
             "designations": 12,
             "file_rows": 13
           },
           "Withdrawn": {
-            "designations": 145,
-            "file_rows": 501
+            "designations": 141,
+            "file_rows": 497
           }
         },
         "mua": {
@@ -3131,18 +3131,18 @@
       "designations_with_components_in_other_states": 1,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 2,
-          "updated": 4,
+          "designated": 4,
+          "updated": 6,
           "withdrawn": 1
         },
         "hpsa-mh": {
-          "designated": 2,
-          "updated": 3,
+          "designated": 4,
+          "updated": 5,
           "withdrawn": 1
         },
         "hpsa-pc": {
-          "designated": 4,
-          "updated": 16,
+          "designated": 6,
+          "updated": 18,
           "withdrawn": 1
         },
         "mua": {
@@ -3152,13 +3152,13 @@
         }
       },
       "sites": {
-        "Active": 94
+        "Active": 87
       },
-      "sites_added_to_scope_in_window": 2,
+      "sites_added_to_scope_in_window": 1,
       "sites_not_active": 0
     },
     "NH": {
-      "change_rows": 0,
+      "change_rows": 23,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -3242,18 +3242,18 @@
         }
       },
       "sites": {
-        "Active": 75
+        "Active": 72
       },
       "sites_added_to_scope_in_window": 4,
       "sites_not_active": 0
     },
     "NJ": {
-      "change_rows": 0,
+      "change_rows": 42,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 39,
-            "file_rows": 39
+            "designations": 36,
+            "file_rows": 36
           },
           "Proposed For Withdrawal": {
             "designations": 1,
@@ -3266,22 +3266,22 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 44,
-            "file_rows": 79
+            "designations": 41,
+            "file_rows": 76
           },
           "Proposed For Withdrawal": {
             "designations": 0,
             "file_rows": 0
           },
           "Withdrawn": {
-            "designations": 30,
-            "file_rows": 144
+            "designations": 29,
+            "file_rows": 143
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 46,
-            "file_rows": 156
+            "designations": 43,
+            "file_rows": 153
           },
           "Proposed For Withdrawal": {
             "designations": 0,
@@ -3332,18 +3332,18 @@
         }
       },
       "sites": {
-        "Active": 163
+        "Active": 150
       },
       "sites_added_to_scope_in_window": 3,
       "sites_not_active": 0
     },
     "NM": {
-      "change_rows": 0,
+      "change_rows": 122,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 103,
-            "file_rows": 120
+            "designations": 100,
+            "file_rows": 117
           },
           "Proposed For Withdrawal": {
             "designations": 7,
@@ -3356,8 +3356,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 96,
-            "file_rows": 120
+            "designations": 93,
+            "file_rows": 117
           },
           "Proposed For Withdrawal": {
             "designations": 4,
@@ -3370,8 +3370,8 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 102,
-            "file_rows": 119
+            "designations": 100,
+            "file_rows": 117
           },
           "Proposed For Withdrawal": {
             "designations": 6,
@@ -3402,17 +3402,17 @@
       "recent_events": {
         "hpsa-dh": {
           "designated": 16,
-          "updated": 21,
+          "updated": 23,
           "withdrawn": 1
         },
         "hpsa-mh": {
           "designated": 12,
-          "updated": 15,
+          "updated": 17,
           "withdrawn": 1
         },
         "hpsa-pc": {
           "designated": 7,
-          "updated": 34,
+          "updated": 36,
           "withdrawn": 1
         },
         "mua": {
@@ -3422,18 +3422,18 @@
         }
       },
       "sites": {
-        "Active": 250
+        "Active": 245
       },
       "sites_added_to_scope_in_window": 19,
       "sites_not_active": 0
     },
     "NV": {
-      "change_rows": 0,
+      "change_rows": 50,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 56,
-            "file_rows": 169
+            "designations": 55,
+            "file_rows": 168
           },
           "Proposed For Withdrawal": {
             "designations": 15,
@@ -3446,8 +3446,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 54,
-            "file_rows": 437
+            "designations": 53,
+            "file_rows": 436
           },
           "Proposed For Withdrawal": {
             "designations": 12,
@@ -3460,8 +3460,8 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 66,
-            "file_rows": 284
+            "designations": 65,
+            "file_rows": 283
           },
           "Proposed For Withdrawal": {
             "designations": 21,
@@ -3512,22 +3512,22 @@
         }
       },
       "sites": {
-        "Active": 80
+        "Active": 74
       },
-      "sites_added_to_scope_in_window": 8,
+      "sites_added_to_scope_in_window": 6,
       "sites_not_active": 0
     },
     "NY": {
-      "change_rows": 0,
+      "change_rows": 291,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 166,
-            "file_rows": 1248
+            "designations": 170,
+            "file_rows": 1313
           },
           "Proposed For Withdrawal": {
-            "designations": 4,
-            "file_rows": 20
+            "designations": 10,
+            "file_rows": 26
           },
           "Withdrawn": {
             "designations": 168,
@@ -3536,12 +3536,12 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 203,
-            "file_rows": 1510
+            "designations": 204,
+            "file_rows": 1532
           },
           "Proposed For Withdrawal": {
-            "designations": 15,
-            "file_rows": 92
+            "designations": 16,
+            "file_rows": 93
           },
           "Withdrawn": {
             "designations": 164,
@@ -3550,12 +3550,12 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 194,
-            "file_rows": 2010
+            "designations": 196,
+            "file_rows": 2073
           },
           "Proposed For Withdrawal": {
-            "designations": 18,
-            "file_rows": 327
+            "designations": 21,
+            "file_rows": 330
           },
           "Withdrawn": {
             "designations": 344,
@@ -3581,18 +3581,18 @@
       "designations_with_components_in_other_states": 2,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 7,
-          "updated": 13,
+          "designated": 16,
+          "updated": 30,
           "withdrawn": 0
         },
         "hpsa-mh": {
-          "designated": 18,
-          "updated": 34,
+          "designated": 19,
+          "updated": 37,
           "withdrawn": 0
         },
         "hpsa-pc": {
-          "designated": 20,
-          "updated": 64,
+          "designated": 24,
+          "updated": 72,
           "withdrawn": 2
         },
         "mua": {
@@ -3602,18 +3602,18 @@
         }
       },
       "sites": {
-        "Active": 890
+        "Active": 861
       },
-      "sites_added_to_scope_in_window": 60,
+      "sites_added_to_scope_in_window": 64,
       "sites_not_active": 0
     },
     "OH": {
-      "change_rows": 0,
+      "change_rows": 206,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 158,
-            "file_rows": 851
+            "designations": 160,
+            "file_rows": 853
           },
           "Proposed For Withdrawal": {
             "designations": 11,
@@ -3626,8 +3626,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 134,
-            "file_rows": 172
+            "designations": 136,
+            "file_rows": 174
           },
           "Proposed For Withdrawal": {
             "designations": 4,
@@ -3640,8 +3640,8 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 209,
-            "file_rows": 1139
+            "designations": 211,
+            "file_rows": 1141
           },
           "Proposed For Withdrawal": {
             "designations": 19,
@@ -3671,18 +3671,18 @@
       "designations_with_components_in_other_states": 2,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 8,
-          "updated": 33,
+          "designated": 10,
+          "updated": 41,
           "withdrawn": 23
         },
         "hpsa-mh": {
-          "designated": 3,
-          "updated": 10,
+          "designated": 5,
+          "updated": 18,
           "withdrawn": 3
         },
         "hpsa-pc": {
-          "designated": 14,
-          "updated": 61,
+          "designated": 16,
+          "updated": 69,
           "withdrawn": 35
         },
         "mua": {
@@ -3692,54 +3692,54 @@
         }
       },
       "sites": {
-        "Active": 692
+        "Active": 652
       },
-      "sites_added_to_scope_in_window": 134,
+      "sites_added_to_scope_in_window": 125,
       "sites_not_active": 0
     },
     "OK": {
-      "change_rows": 0,
+      "change_rows": 70,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 185,
-            "file_rows": 194
+            "designations": 182,
+            "file_rows": 191
           },
           "Proposed For Withdrawal": {
             "designations": 11,
             "file_rows": 25
           },
           "Withdrawn": {
-            "designations": 99,
-            "file_rows": 205
+            "designations": 98,
+            "file_rows": 204
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 135,
-            "file_rows": 197
+            "designations": 132,
+            "file_rows": 194
           },
           "Proposed For Withdrawal": {
             "designations": 4,
             "file_rows": 101
           },
           "Withdrawn": {
-            "designations": 75,
-            "file_rows": 107
+            "designations": 74,
+            "file_rows": 106
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 192,
-            "file_rows": 271
+            "designations": 190,
+            "file_rows": 269
           },
           "Proposed For Withdrawal": {
             "designations": 18,
             "file_rows": 106
           },
           "Withdrawn": {
-            "designations": 176,
-            "file_rows": 319
+            "designations": 175,
+            "file_rows": 318
           }
         },
         "mua": {
@@ -3761,19 +3761,19 @@
       "designations_with_components_in_other_states": 2,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 12,
-          "updated": 28,
-          "withdrawn": 1
+          "designated": 9,
+          "updated": 24,
+          "withdrawn": 0
         },
         "hpsa-mh": {
-          "designated": 13,
-          "updated": 17,
-          "withdrawn": 1
+          "designated": 10,
+          "updated": 13,
+          "withdrawn": 0
         },
         "hpsa-pc": {
-          "designated": 18,
-          "updated": 66,
-          "withdrawn": 1
+          "designated": 15,
+          "updated": 62,
+          "withdrawn": 0
         },
         "mua": {
           "designated": 1,
@@ -3782,13 +3782,13 @@
         }
       },
       "sites": {
-        "Active": 224
+        "Active": 207
       },
-      "sites_added_to_scope_in_window": 16,
+      "sites_added_to_scope_in_window": 17,
       "sites_not_active": 0
     },
     "OR": {
-      "change_rows": 0,
+      "change_rows": 79,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -3851,18 +3851,18 @@
       "designations_with_components_in_other_states": 1,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 16,
-          "updated": 27,
+          "designated": 13,
+          "updated": 24,
           "withdrawn": 3
         },
         "hpsa-mh": {
-          "designated": 14,
-          "updated": 21,
+          "designated": 11,
+          "updated": 18,
           "withdrawn": 2
         },
         "hpsa-pc": {
-          "designated": 23,
-          "updated": 56,
+          "designated": 20,
+          "updated": 53,
           "withdrawn": 5
         },
         "mua": {
@@ -3872,13 +3872,13 @@
         }
       },
       "sites": {
-        "Active": 319
+        "Active": 303
       },
-      "sites_added_to_scope_in_window": 18,
+      "sites_added_to_scope_in_window": 15,
       "sites_not_active": 0
     },
     "PA": {
-      "change_rows": 0,
+      "change_rows": 187,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -3942,38 +3942,38 @@
       "recent_events": {
         "hpsa-dh": {
           "designated": 20,
-          "updated": 38,
+          "updated": 42,
           "withdrawn": 5
         },
         "hpsa-mh": {
-          "designated": 8,
-          "updated": 32,
+          "designated": 7,
+          "updated": 36,
           "withdrawn": 6
         },
         "hpsa-pc": {
           "designated": 16,
-          "updated": 58,
+          "updated": 62,
           "withdrawn": 6
         },
         "mua": {
           "designated": 0,
-          "updated": 2,
+          "updated": 3,
           "withdrawn": 1
         }
       },
       "sites": {
-        "Active": 529
+        "Active": 503
       },
-      "sites_added_to_scope_in_window": 78,
+      "sites_added_to_scope_in_window": 76,
       "sites_not_active": 0
     },
     "PR": {
-      "change_rows": 0,
+      "change_rows": 45,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 100,
-            "file_rows": 100
+            "designations": 98,
+            "file_rows": 98
           },
           "Proposed For Withdrawal": {
             "designations": 0,
@@ -3986,8 +3986,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 75,
-            "file_rows": 75
+            "designations": 73,
+            "file_rows": 73
           },
           "Proposed For Withdrawal": {
             "designations": 0,
@@ -4000,8 +4000,8 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 43,
-            "file_rows": 43
+            "designations": 41,
+            "file_rows": 41
           },
           "Proposed For Withdrawal": {
             "designations": 0,
@@ -4032,17 +4032,17 @@
       "recent_events": {
         "hpsa-dh": {
           "designated": 1,
-          "updated": 7,
+          "updated": 6,
           "withdrawn": 0
         },
         "hpsa-mh": {
           "designated": 1,
-          "updated": 7,
+          "updated": 6,
           "withdrawn": 0
         },
         "hpsa-pc": {
           "designated": 1,
-          "updated": 8,
+          "updated": 7,
           "withdrawn": 0
         },
         "mua": {
@@ -4052,9 +4052,9 @@
         }
       },
       "sites": {
-        "Active": 164
+        "Active": 152
       },
-      "sites_added_to_scope_in_window": 16,
+      "sites_added_to_scope_in_window": 13,
       "sites_not_active": 0
     },
     "PW": {
@@ -4148,7 +4148,7 @@
       "sites_not_active": 0
     },
     "RI": {
-      "change_rows": 0,
+      "change_rows": 16,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -4211,18 +4211,18 @@
       "designations_with_components_in_other_states": 0,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 3,
-          "updated": 4,
+          "designated": 2,
+          "updated": 3,
           "withdrawn": 1
         },
         "hpsa-mh": {
-          "designated": 1,
-          "updated": 2,
+          "designated": 0,
+          "updated": 1,
           "withdrawn": 1
         },
         "hpsa-pc": {
-          "designated": 1,
-          "updated": 10,
+          "designated": 0,
+          "updated": 8,
           "withdrawn": 0
         },
         "mua": {
@@ -4232,13 +4232,13 @@
         }
       },
       "sites": {
-        "Active": 71
+        "Active": 63
       },
-      "sites_added_to_scope_in_window": 8,
+      "sites_added_to_scope_in_window": 3,
       "sites_not_active": 0
     },
     "SC": {
-      "change_rows": 0,
+      "change_rows": 125,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -4246,12 +4246,12 @@
             "file_rows": 112
           },
           "Proposed For Withdrawal": {
-            "designations": 10,
-            "file_rows": 16
+            "designations": 12,
+            "file_rows": 18
           },
           "Withdrawn": {
-            "designations": 60,
-            "file_rows": 102
+            "designations": 61,
+            "file_rows": 103
           }
         },
         "hpsa-mh": {
@@ -4264,8 +4264,8 @@
             "file_rows": 86
           },
           "Withdrawn": {
-            "designations": 49,
-            "file_rows": 116
+            "designations": 50,
+            "file_rows": 117
           }
         },
         "hpsa-pc": {
@@ -4278,8 +4278,8 @@
             "file_rows": 2
           },
           "Withdrawn": {
-            "designations": 150,
-            "file_rows": 463
+            "designations": 151,
+            "file_rows": 464
           }
         },
         "mua": {
@@ -4301,19 +4301,19 @@
       "designations_with_components_in_other_states": 0,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 18,
-          "updated": 26,
-          "withdrawn": 0
+          "designated": 20,
+          "updated": 32,
+          "withdrawn": 1
         },
         "hpsa-mh": {
           "designated": 18,
-          "updated": 47,
-          "withdrawn": 0
+          "updated": 49,
+          "withdrawn": 1
         },
         "hpsa-pc": {
           "designated": 16,
-          "updated": 40,
-          "withdrawn": 14
+          "updated": 41,
+          "withdrawn": 15
         },
         "mua": {
           "designated": 0,
@@ -4322,18 +4322,18 @@
         }
       },
       "sites": {
-        "Active": 347
+        "Active": 302
       },
-      "sites_added_to_scope_in_window": 29,
+      "sites_added_to_scope_in_window": 21,
       "sites_not_active": 0
     },
     "SD": {
-      "change_rows": 0,
+      "change_rows": 70,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 92,
-            "file_rows": 105
+            "designations": 91,
+            "file_rows": 104
           },
           "Proposed For Withdrawal": {
             "designations": 7,
@@ -4346,8 +4346,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 65,
-            "file_rows": 120
+            "designations": 64,
+            "file_rows": 119
           },
           "Proposed For Withdrawal": {
             "designations": 0,
@@ -4360,8 +4360,8 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 99,
-            "file_rows": 115
+            "designations": 98,
+            "file_rows": 114
           },
           "Proposed For Withdrawal": {
             "designations": 11,
@@ -4412,18 +4412,18 @@
         }
       },
       "sites": {
-        "Active": 41
+        "Active": 40
       },
       "sites_added_to_scope_in_window": 0,
       "sites_not_active": 0
     },
     "TN": {
-      "change_rows": 0,
+      "change_rows": 78,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 151,
-            "file_rows": 451
+            "designations": 158,
+            "file_rows": 458
           },
           "Proposed For Withdrawal": {
             "designations": 9,
@@ -4436,8 +4436,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 85,
-            "file_rows": 136
+            "designations": 92,
+            "file_rows": 143
           },
           "Proposed For Withdrawal": {
             "designations": 13,
@@ -4450,8 +4450,8 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 154,
-            "file_rows": 607
+            "designations": 161,
+            "file_rows": 614
           },
           "Proposed For Withdrawal": {
             "designations": 8,
@@ -4481,18 +4481,18 @@
       "designations_with_components_in_other_states": 0,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 17,
-          "updated": 25,
+          "designated": 12,
+          "updated": 20,
           "withdrawn": 6
         },
         "hpsa-mh": {
-          "designated": 15,
-          "updated": 18,
+          "designated": 10,
+          "updated": 13,
           "withdrawn": 2
         },
         "hpsa-pc": {
-          "designated": 20,
-          "updated": 50,
+          "designated": 15,
+          "updated": 45,
           "withdrawn": 15
         },
         "mua": {
@@ -4502,54 +4502,54 @@
         }
       },
       "sites": {
-        "Active": 253
+        "Active": 250
       },
-      "sites_added_to_scope_in_window": 17,
+      "sites_added_to_scope_in_window": 21,
       "sites_not_active": 0
     },
     "TX": {
-      "change_rows": 0,
+      "change_rows": 282,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 401,
-            "file_rows": 1868
+            "designations": 402,
+            "file_rows": 1869
           },
           "Proposed For Withdrawal": {
             "designations": 23,
             "file_rows": 232
           },
           "Withdrawn": {
-            "designations": 361,
-            "file_rows": 925
+            "designations": 359,
+            "file_rows": 923
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 389,
-            "file_rows": 499
+            "designations": 390,
+            "file_rows": 500
           },
           "Proposed For Withdrawal": {
             "designations": 25,
             "file_rows": 167
           },
           "Withdrawn": {
-            "designations": 379,
-            "file_rows": 1350
+            "designations": 377,
+            "file_rows": 1348
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 418,
-            "file_rows": 2309
+            "designations": 419,
+            "file_rows": 2310
           },
           "Proposed For Withdrawal": {
             "designations": 39,
             "file_rows": 351
           },
           "Withdrawn": {
-            "designations": 585,
-            "file_rows": 1964
+            "designations": 583,
+            "file_rows": 1962
           }
         },
         "mua": {
@@ -4571,19 +4571,19 @@
       "designations_with_components_in_other_states": 0,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 157,
-          "updated": 189,
-          "withdrawn": 2
+          "designated": 156,
+          "updated": 191,
+          "withdrawn": 3
         },
         "hpsa-mh": {
-          "designated": 26,
-          "updated": 77,
-          "withdrawn": 2
+          "designated": 25,
+          "updated": 79,
+          "withdrawn": 3
         },
         "hpsa-pc": {
-          "designated": 63,
-          "updated": 147,
-          "withdrawn": 21
+          "designated": 62,
+          "updated": 148,
+          "withdrawn": 22
         },
         "mua": {
           "designated": 3,
@@ -4592,13 +4592,13 @@
         }
       },
       "sites": {
-        "Active": 842
+        "Active": 793
       },
-      "sites_added_to_scope_in_window": 61,
+      "sites_added_to_scope_in_window": 65,
       "sites_not_active": 0
     },
     "UT": {
-      "change_rows": 0,
+      "change_rows": 50,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -4682,18 +4682,18 @@
         }
       },
       "sites": {
-        "Active": 69
+        "Active": 60
       },
-      "sites_added_to_scope_in_window": 4,
+      "sites_added_to_scope_in_window": 2,
       "sites_not_active": 0
     },
     "VA": {
-      "change_rows": 0,
+      "change_rows": 120,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 166,
-            "file_rows": 220
+            "designations": 167,
+            "file_rows": 221
           },
           "Proposed For Withdrawal": {
             "designations": 7,
@@ -4706,8 +4706,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 132,
-            "file_rows": 225
+            "designations": 133,
+            "file_rows": 226
           },
           "Proposed For Withdrawal": {
             "designations": 1,
@@ -4720,8 +4720,8 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 171,
-            "file_rows": 226
+            "designations": 172,
+            "file_rows": 227
           },
           "Proposed For Withdrawal": {
             "designations": 13,
@@ -4751,18 +4751,18 @@
       "designations_with_components_in_other_states": 0,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 34,
-          "updated": 67,
+          "designated": 19,
+          "updated": 53,
           "withdrawn": 18
         },
         "hpsa-mh": {
-          "designated": 25,
-          "updated": 44,
+          "designated": 11,
+          "updated": 31,
           "withdrawn": 4
         },
         "hpsa-pc": {
-          "designated": 35,
-          "updated": 72,
+          "designated": 21,
+          "updated": 59,
           "withdrawn": 16
         },
         "mua": {
@@ -4772,13 +4772,13 @@
         }
       },
       "sites": {
-        "Active": 247
+        "Active": 227
       },
-      "sites_added_to_scope_in_window": 13,
+      "sites_added_to_scope_in_window": 10,
       "sites_not_active": 0
     },
     "VI": {
-      "change_rows": 0,
+      "change_rows": 1,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -4862,13 +4862,13 @@
         }
       },
       "sites": {
-        "Active": 7
+        "Active": 6
       },
       "sites_added_to_scope_in_window": 1,
       "sites_not_active": 0
     },
     "VT": {
-      "change_rows": 0,
+      "change_rows": 18,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -4952,18 +4952,18 @@
         }
       },
       "sites": {
-        "Active": 98
+        "Active": 94
       },
       "sites_added_to_scope_in_window": 2,
       "sites_not_active": 0
     },
     "WA": {
-      "change_rows": 0,
+      "change_rows": 101,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 211,
-            "file_rows": 731
+            "designations": 210,
+            "file_rows": 730
           },
           "Proposed For Withdrawal": {
             "designations": 17,
@@ -4976,8 +4976,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 218,
-            "file_rows": 778
+            "designations": 217,
+            "file_rows": 777
           },
           "Proposed For Withdrawal": {
             "designations": 26,
@@ -5022,18 +5022,18 @@
       "recent_events": {
         "hpsa-dh": {
           "designated": 28,
-          "updated": 36,
-          "withdrawn": 2
+          "updated": 35,
+          "withdrawn": 1
         },
         "hpsa-mh": {
           "designated": 20,
-          "updated": 29,
-          "withdrawn": 2
+          "updated": 28,
+          "withdrawn": 1
         },
         "hpsa-pc": {
           "designated": 25,
-          "updated": 55,
-          "withdrawn": 2
+          "updated": 54,
+          "withdrawn": 1
         },
         "mua": {
           "designated": 0,
@@ -5042,54 +5042,54 @@
         }
       },
       "sites": {
-        "Active": 471
+        "Active": 442
       },
-      "sites_added_to_scope_in_window": 24,
+      "sites_added_to_scope_in_window": 20,
       "sites_not_active": 0
     },
     "WI": {
-      "change_rows": 0,
+      "change_rows": 104,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 145,
-            "file_rows": 492
+            "designations": 147,
+            "file_rows": 494
           },
           "Proposed For Withdrawal": {
             "designations": 18,
             "file_rows": 262
           },
           "Withdrawn": {
-            "designations": 132,
-            "file_rows": 1031
+            "designations": 131,
+            "file_rows": 1030
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 157,
-            "file_rows": 414
+            "designations": 158,
+            "file_rows": 415
           },
           "Proposed For Withdrawal": {
             "designations": 13,
             "file_rows": 119
           },
           "Withdrawn": {
-            "designations": 135,
-            "file_rows": 478
+            "designations": 134,
+            "file_rows": 477
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 157,
-            "file_rows": 525
+            "designations": 160,
+            "file_rows": 552
           },
           "Proposed For Withdrawal": {
             "designations": 16,
             "file_rows": 145
           },
           "Withdrawn": {
-            "designations": 244,
-            "file_rows": 2478
+            "designations": 243,
+            "file_rows": 2477
           }
         },
         "mua": {
@@ -5112,17 +5112,17 @@
       "recent_events": {
         "hpsa-dh": {
           "designated": 5,
-          "updated": 18,
+          "updated": 20,
           "withdrawn": 5
         },
         "hpsa-mh": {
-          "designated": 4,
-          "updated": 26,
+          "designated": 3,
+          "updated": 27,
           "withdrawn": 6
         },
         "hpsa-pc": {
-          "designated": 12,
-          "updated": 38,
+          "designated": 13,
+          "updated": 41,
           "withdrawn": 13
         },
         "mua": {
@@ -5132,18 +5132,18 @@
         }
       },
       "sites": {
-        "Active": 328
+        "Active": 319
       },
-      "sites_added_to_scope_in_window": 102,
+      "sites_added_to_scope_in_window": 101,
       "sites_not_active": 0
     },
     "WV": {
-      "change_rows": 0,
+      "change_rows": 144,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 119,
-            "file_rows": 119
+            "designations": 121,
+            "file_rows": 121
           },
           "Proposed For Withdrawal": {
             "designations": 4,
@@ -5156,8 +5156,8 @@
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 119,
-            "file_rows": 124
+            "designations": 121,
+            "file_rows": 126
           },
           "Proposed For Withdrawal": {
             "designations": 5,
@@ -5170,8 +5170,8 @@
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 123,
-            "file_rows": 123
+            "designations": 125,
+            "file_rows": 125
           },
           "Proposed For Withdrawal": {
             "designations": 3,
@@ -5201,18 +5201,18 @@
       "designations_with_components_in_other_states": 1,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 0,
-          "updated": 2,
+          "designated": 2,
+          "updated": 6,
           "withdrawn": 0
         },
         "hpsa-mh": {
-          "designated": 0,
-          "updated": 2,
+          "designated": 2,
+          "updated": 6,
           "withdrawn": 0
         },
         "hpsa-pc": {
-          "designated": 0,
-          "updated": 20,
+          "designated": 2,
+          "updated": 24,
           "withdrawn": 0
         },
         "mua": {
@@ -5222,13 +5222,13 @@
         }
       },
       "sites": {
-        "Active": 546
+        "Active": 530
       },
-      "sites_added_to_scope_in_window": 36,
+      "sites_added_to_scope_in_window": 29,
       "sites_not_active": 0
     },
     "WY": {
-      "change_rows": 0,
+      "change_rows": 13,
       "designations": {
         "hpsa-dh": {
           "Designated": {
@@ -5291,19 +5291,19 @@
       "designations_with_components_in_other_states": 0,
       "recent_events": {
         "hpsa-dh": {
-          "designated": 2,
-          "updated": 4,
-          "withdrawn": 2
+          "designated": 1,
+          "updated": 2,
+          "withdrawn": 1
         },
         "hpsa-mh": {
-          "designated": 1,
-          "updated": 5,
-          "withdrawn": 4
+          "designated": 0,
+          "updated": 3,
+          "withdrawn": 3
         },
         "hpsa-pc": {
-          "designated": 5,
-          "updated": 17,
-          "withdrawn": 1
+          "designated": 4,
+          "updated": 15,
+          "withdrawn": 0
         },
         "mua": {
           "designated": 0,
@@ -5312,54 +5312,54 @@
         }
       },
       "sites": {
-        "Active": 24
+        "Active": 23
       },
       "sites_added_to_scope_in_window": 0,
       "sites_not_active": 0
     },
     "XX": {
-      "change_rows": 0,
+      "change_rows": 2208,
       "designations": {
         "hpsa-dh": {
           "Designated": {
-            "designations": 2,
-            "file_rows": 2
+            "designations": 73,
+            "file_rows": 73
           },
           "Proposed For Withdrawal": {
             "designations": 0,
             "file_rows": 0
           },
           "Withdrawn": {
-            "designations": 0,
-            "file_rows": 0
+            "designations": 23,
+            "file_rows": 23
           }
         },
         "hpsa-mh": {
           "Designated": {
-            "designations": 0,
-            "file_rows": 0
+            "designations": 76,
+            "file_rows": 76
           },
           "Proposed For Withdrawal": {
             "designations": 0,
             "file_rows": 0
           },
           "Withdrawn": {
-            "designations": 0,
-            "file_rows": 0
+            "designations": 27,
+            "file_rows": 27
           }
         },
         "hpsa-pc": {
           "Designated": {
-            "designations": 5,
-            "file_rows": 5
+            "designations": 74,
+            "file_rows": 74
           },
           "Proposed For Withdrawal": {
             "designations": 0,
             "file_rows": 0
           },
           "Withdrawn": {
-            "designations": 0,
-            "file_rows": 0
+            "designations": 28,
+            "file_rows": 28
           }
         },
         "mua": {
@@ -5382,18 +5382,18 @@
       "recent_events": {
         "hpsa-dh": {
           "designated": 1,
-          "updated": 2,
-          "withdrawn": 0
+          "updated": 27,
+          "withdrawn": 2
         },
         "hpsa-mh": {
-          "designated": 0,
-          "updated": 0,
-          "withdrawn": 0
+          "designated": 1,
+          "updated": 31,
+          "withdrawn": 2
         },
         "hpsa-pc": {
-          "designated": 0,
-          "updated": 1,
-          "withdrawn": 0
+          "designated": 1,
+          "updated": 35,
+          "withdrawn": 2
         },
         "mua": {
           "designated": 0,
@@ -5402,12 +5402,12 @@
         }
       },
       "sites": {
-        "Active": 377
+        "Active": 231
       },
-      "sites_added_to_scope_in_window": 12,
+      "sites_added_to_scope_in_window": 7,
       "sites_not_active": 0
     }
   },
-  "window_end": "2026-11-16",
-  "window_start": "2025-11-16"
+  "window_end": "2026-12-17",
+  "window_start": "2025-12-17"
 }

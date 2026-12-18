@@ -1,74 +1,74 @@
 {
-  "change_rows_so_far": 0,
+  "change_rows_so_far": 8589,
   "file_bytes": {
-    "changes.csv": 60,
-    "proposed.csv": 433480,
-    "proposed.json": 1358743,
-    "recent.csv": 1386524,
-    "recent.json": 4069230,
-    "sites-recent.csv": 383357,
-    "sites-recent.json": 955743,
-    "states.json": 129605,
-    "states/AK.json": 101195,
-    "states/AL.json": 80135,
-    "states/AR.json": 104231,
-    "states/AS.json": 5232,
-    "states/AZ.json": 327129,
-    "states/CA.json": 651470,
-    "states/CO.json": 104093,
-    "states/CT.json": 98405,
-    "states/DC.json": 8411,
-    "states/DE.json": 26516,
-    "states/FL.json": 328591,
-    "states/FM.json": 5726,
-    "states/GA.json": 152320,
-    "states/GU.json": 4366,
-    "states/HI.json": 23944,
-    "states/IA.json": 128316,
-    "states/ID.json": 47988,
-    "states/IL.json": 320210,
-    "states/IN.json": 137358,
-    "states/KS.json": 63494,
-    "states/KY.json": 171681,
-    "states/LA.json": 121398,
-    "states/MA.json": 63949,
-    "states/MD.json": 88197,
-    "states/ME.json": 106392,
-    "states/MH.json": 3843,
-    "states/MI.json": 176440,
-    "states/MN.json": 181838,
-    "states/MO.json": 178146,
-    "states/MP.json": 6240,
-    "states/MS.json": 42901,
-    "states/MT.json": 183622,
-    "states/NC.json": 230300,
-    "states/ND.json": 49680,
-    "states/NE.json": 36098,
-    "states/NH.json": 21363,
-    "states/NJ.json": 16756,
-    "states/NM.json": 73790,
-    "states/NV.json": 67551,
-    "states/NY.json": 131580,
-    "states/OH.json": 179906,
-    "states/OK.json": 109377,
-    "states/OR.json": 120496,
-    "states/PA.json": 153430,
-    "states/PR.json": 24490,
-    "states/PW.json": 5215,
-    "states/RI.json": 21734,
-    "states/SC.json": 115128,
-    "states/SD.json": 41546,
-    "states/TN.json": 105851,
-    "states/TX.json": 407785,
-    "states/UT.json": 33177,
-    "states/VA.json": 218317,
-    "states/VI.json": 4363,
-    "states/VT.json": 19722,
-    "states/WA.json": 156548,
-    "states/WI.json": 146040,
-    "states/WV.json": 40729,
-    "states/WY.json": 27666,
-    "states/XX.json": 11745
+    "changes.csv": 1124130,
+    "proposed.csv": 435872,
+    "proposed.json": 1366702,
+    "recent.csv": 1379522,
+    "recent.json": 4062249,
+    "sites-recent.csv": 354083,
+    "sites-recent.json": 882683,
+    "states.json": 130054,
+    "states/AK.json": 179087,
+    "states/AL.json": 93585,
+    "states/AR.json": 174901,
+    "states/AS.json": 6123,
+    "states/AZ.json": 400933,
+    "states/CA.json": 988916,
+    "states/CO.json": 134556,
+    "states/CT.json": 123861,
+    "states/DC.json": 13370,
+    "states/DE.json": 29480,
+    "states/FL.json": 427827,
+    "states/FM.json": 6971,
+    "states/GA.json": 188016,
+    "states/GU.json": 6551,
+    "states/HI.json": 51858,
+    "states/IA.json": 170676,
+    "states/ID.json": 75563,
+    "states/IL.json": 347635,
+    "states/IN.json": 213372,
+    "states/KS.json": 97579,
+    "states/KY.json": 259017,
+    "states/LA.json": 194915,
+    "states/MA.json": 78268,
+    "states/MD.json": 96271,
+    "states/ME.json": 126254,
+    "states/MH.json": 4757,
+    "states/MI.json": 208655,
+    "states/MN.json": 200776,
+    "states/MO.json": 226664,
+    "states/MP.json": 7442,
+    "states/MS.json": 82947,
+    "states/MT.json": 91555,
+    "states/NC.json": 300394,
+    "states/ND.json": 65340,
+    "states/NE.json": 65217,
+    "states/NH.json": 29436,
+    "states/NJ.json": 34743,
+    "states/NM.json": 120032,
+    "states/NV.json": 84147,
+    "states/NY.json": 252532,
+    "states/OH.json": 257369,
+    "states/OK.json": 126300,
+    "states/OR.json": 137521,
+    "states/PA.json": 221063,
+    "states/PR.json": 38868,
+    "states/PW.json": 5805,
+    "states/RI.json": 21575,
+    "states/SC.json": 160616,
+    "states/SD.json": 65072,
+    "states/TN.json": 119879,
+    "states/TX.json": 509043,
+    "states/UT.json": 48818,
+    "states/VA.json": 219828,
+    "states/VI.json": 5308,
+    "states/VT.json": 26196,
+    "states/WA.json": 186668,
+    "states/WI.json": 184787,
+    "states/WV.json": 92868,
+    "states/WY.json": 26630,
+    "states/XX.json": 852331
   },
   "ids_holding_more_than_one_designation": {
     "BCD_HPSA_FCT_DET_DH.csv": [
@@ -95,44 +95,44 @@
     "designations": {
       "hpsa-dh": {
         "Designated": {
-          "designations": 7244,
-          "file_rows": 17082
+          "designations": 7338,
+          "file_rows": 17395
         },
         "Proposed For Withdrawal": {
-          "designations": 804,
-          "file_rows": 7281
+          "designations": 811,
+          "file_rows": 7285
         },
         "Withdrawn": {
-          "designations": 5379,
-          "file_rows": 23282
+          "designations": 5395,
+          "file_rows": 23298
         }
       },
       "hpsa-mh": {
         "Designated": {
-          "designations": 6566,
-          "file_rows": 15313
+          "designations": 6649,
+          "file_rows": 15764
         },
         "Proposed For Withdrawal": {
-          "designations": 620,
-          "file_rows": 8267
+          "designations": 621,
+          "file_rows": 8268
         },
         "Withdrawn": {
-          "designations": 4403,
-          "file_rows": 18633
+          "designations": 4420,
+          "file_rows": 18650
         }
       },
       "hpsa-pc": {
         "Designated": {
-          "designations": 7890,
-          "file_rows": 22217
+          "designations": 7966,
+          "file_rows": 22406
         },
         "Proposed For Withdrawal": {
-          "designations": 1015,
-          "file_rows": 9976
+          "designations": 1021,
+          "file_rows": 10028
         },
         "Withdrawn": {
-          "designations": 9020,
-          "file_rows": 48840
+          "designations": 9035,
+          "file_rows": 48855
         }
       },
       "mua": {
@@ -152,68 +152,68 @@
     },
     "recent_events": {
       "hpsa-dh": {
-        "designated": 900,
-        "updated": 1513,
-        "withdrawn": 133
+        "designated": 905,
+        "updated": 1526,
+        "withdrawn": 140
       },
       "hpsa-mh": {
-        "designated": 634,
-        "updated": 1301,
-        "withdrawn": 138
+        "designated": 626,
+        "updated": 1290,
+        "withdrawn": 145
       },
       "hpsa-pc": {
-        "designated": 896,
-        "updated": 2701,
-        "withdrawn": 362
+        "designated": 885,
+        "updated": 2689,
+        "withdrawn": 369
       },
       "mua": {
         "designated": 38,
-        "updated": 189,
+        "updated": 190,
         "withdrawn": 51
       }
     },
     "sites": {
-      "Active": 19616
+      "Active": 18434
     }
   },
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. A designation HRSA's file gives no state is counted under XX, as the file has it. 'no_state_given' lists those designations; 'last_state_given' is the state an earlier copy gave one under the same ID, and 'last_state_given_in_copy_of' the day of that copy. A state file lists the designations whose last state given is that state; they are not in its counts.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },
-  "snapshot_day": "2026-11-16",
+  "snapshot_day": "2026-12-17",
   "snapshot_file_bytes": {
-    "hpsa.csv": 14035206,
-    "mua.csv": 1244838,
-    "sites.csv": 7130438,
-    "snapshot.json": 29022
+    "hpsa.csv": 14100511,
+    "mua.csv": 1244895,
+    "sites.csv": 6463911,
+    "snapshot.json": 54835
   },
   "sources": [
     {
       "file": "BCD_HPSA_FCT_DET_DH.csv",
-      "retrieved_utc": "2026-11-16T14:42:38Z",
-      "sha256": "ea96f0656f97d67bfff88008ebc64032fd7ec9ca170f61a04093bcc7942c8aa4"
+      "retrieved_utc": "2026-12-17T17:19:36Z",
+      "sha256": "0d714bdd462b788c1bdfd5a2978825fcd3e2c5929b67b63bc2b4208d6cfa4070"
     },
     {
       "file": "BCD_HPSA_FCT_DET_MH.csv",
-      "retrieved_utc": "2026-11-16T14:42:40Z",
-      "sha256": "e024aa5d9168a60dabd11be3cc5c9b2b5aa1159f30f1fa6e2238779db8cf568c"
+      "retrieved_utc": "2026-12-17T17:19:41Z",
+      "sha256": "81382c2ad07496496716dc082f6eab321f98cb62efff8e30f2f22c958e1cf9c4"
     },
     {
       "file": "BCD_HPSA_FCT_DET_PC.csv",
-      "retrieved_utc": "2026-11-16T14:42:40Z",
-      "sha256": "6b314f265bf4ad4ea4b535b9927e3ac3835242f6fc5ef54a723af50304026000"
+      "retrieved_utc": "2026-12-17T17:19:30Z",
+      "sha256": "9dad59b24c0abc0c6ebf55d89674c0b9984b0c91e2e34a5cb03be1705f015c74"
     },
     {
       "file": "Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-      "retrieved_utc": "2026-11-16T14:42:42Z",
-      "sha256": "cc3c2e44a98193cc1c129af215700617150ba3f5dda2fcb758216a5d59aa7fed"
+      "retrieved_utc": "2026-12-17T17:19:48Z",
+      "sha256": "e0c1baf6975abcfd65d929c2d37f2a3d26dab6cc7f7369e7e4da850d5ff4b006"
     },
     {
       "file": "MUA_DET.csv",
-      "retrieved_utc": "2026-11-16T14:42:43Z",
-      "sha256": "0f761155695999f9671200daf13ed0298e9f1aea00266c6f82cd869d6e0bd0f6"
+      "retrieved_utc": "2026-12-17T17:19:43Z",
+      "sha256": "e145afc52995ac0210f0a6e125a827b05acdbc415b09dc0d2c1e8933c9cbc2e0"
     }
   ],
   "states": [
@@ -278,6 +278,6 @@
     "WY",
     "XX"
   ],
-  "window_end": "2026-11-16",
-  "window_start": "2025-11-16"
+  "window_end": "2026-12-17",
+  "window_start": "2025-12-17"
 }

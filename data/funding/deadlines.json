@@ -1,38 +1,5 @@
 [
   {
-    "date": "2026-09-28",
-    "estimated": false,
-    "kind": "comments close",
-    "note": "Comments on this ICR should be received no later than September 28, 2026.",
-    "source": "federal register",
-    "source_id": "2026-15221",
-    "status": "Notice",
-    "title": "Agency Information Collection Activities: Proposed Collection: Public Comment Request; Information Collection Request Title: Applicant Organizational National Provider Identifiers and Centers for Medicare & Medicaid Services Certification Numbers Form",
-    "url": "https://www.federalregister.gov/documents/2026/07/28/2026-15221/agency-information-collection-activities-proposed-collection-public-comment-request-information"
-  },
-  {
-    "date": "2026-09-28",
-    "estimated": false,
-    "kind": "comments close",
-    "note": "Comments on this ICR should be received no later than September 28, 2026.",
-    "source": "federal register",
-    "source_id": "2026-15419",
-    "status": "Notice",
-    "title": "Agency Information Collection Activities: Proposed Collection: Public Comment Request; Information Collection Request Title: Health Center Program Forms-OMB No. 0915-0285-Revision",
-    "url": "https://www.federalregister.gov/documents/2026/07/30/2026-15419/agency-information-collection-activities-proposed-collection-public-comment-request-information"
-  },
-  {
-    "date": "2026-10-14",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363532",
-    "status": "forecasted",
-    "title": "Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center",
-    "url": "https://www.grants.gov/search-results-detail/363532"
-  },
-  {
     "date": "2026-10-19",
     "estimated": false,
     "kind": "comments close",
@@ -66,61 +33,6 @@
     "url": "https://www.grants.gov/search-results-detail/363413"
   },
   {
-    "date": "2026-10-31",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363160",
-    "status": "forecasted",
-    "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards",
-    "url": "https://www.grants.gov/search-results-detail/363160"
-  },
-  {
-    "date": "2026-10-31",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363275",
-    "status": "forecasted",
-    "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions",
-    "url": "https://www.grants.gov/search-results-detail/363275"
-  },
-  {
-    "date": "2026-11-02",
-    "estimated": true,
-    "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
-    "source": "grants.gov",
-    "source_id": "363159",
-    "status": "forecasted",
-    "title": "AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF)",
-    "url": "https://www.grants.gov/search-results-detail/363159"
-  },
-  {
-    "date": "2026-11-06",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363533",
-    "status": "forecasted",
-    "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
-    "url": "https://www.grants.gov/search-results-detail/363533"
-  },
-  {
-    "date": "2026-11-06",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363693",
-    "status": "forecasted",
-    "title": "Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks)",
-    "url": "https://www.grants.gov/search-results-detail/363693"
-  },
-  {
     "date": "2026-11-09",
     "estimated": false,
     "kind": "comments close",
@@ -130,17 +42,6 @@
     "status": "Notice",
     "title": "Agency Information Collection Activities: Submission to OMB for Review and Approval; Public Comment Request; Applicant Organizational National Provider Identifiers and Centers for Medicare & Medicaid Services Certification Numbers Form",
     "url": "https://www.federalregister.gov/documents/2026/10/09/2026-20731/agency-information-collection-activities-submission-to-omb-for-review-and-approval-public-comment"
-  },
-  {
-    "date": "2026-11-13",
-    "estimated": true,
-    "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
-    "source": "grants.gov",
-    "source_id": "363532",
-    "status": "forecasted",
-    "title": "Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center",
-    "url": "https://www.grants.gov/search-results-detail/363532"
   },
   {
     "date": "2026-11-16",
@@ -154,17 +55,6 @@
     "url": "https://www.grants.gov/search-results-detail/363324"
   },
   {
-    "date": "2026-11-17",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363523",
-    "status": "forecasted",
-    "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",
-    "url": "https://www.grants.gov/search-results-detail/363523"
-  },
-  {
     "date": "2026-11-19",
     "estimated": false,
     "kind": "comments close",
@@ -174,28 +64,6 @@
     "status": "Notice",
     "title": "Agency Information Collection Activities: Submission to OMB for Review and Approval; Public Comment Request; Health Center Program Forms-OMB No. 0915-0285-Revision",
     "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21385/agency-information-collection-activities-submission-to-omb-for-review-and-approval-public-comment"
-  },
-  {
-    "date": "2026-11-20",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363410",
-    "status": "forecasted",
-    "title": "Leadership Education in Adolescent Health (LEAH)",
-    "url": "https://www.grants.gov/search-results-detail/363410"
-  },
-  {
-    "date": "2026-11-20",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363411",
-    "status": "forecasted",
-    "title": "Maternal and Child Health (MCH) Nutrition Training Program",
-    "url": "https://www.grants.gov/search-results-detail/363411"
   },
   {
     "date": "2026-11-21",
@@ -220,28 +88,6 @@
     "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21673/agency-information-collection-activities-submission-to-omb-for-review-and-approval-public-comment"
   },
   {
-    "date": "2026-11-30",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363419",
-    "status": "forecasted",
-    "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-    "url": "https://www.grants.gov/search-results-detail/363419"
-  },
-  {
-    "date": "2026-11-30",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363420",
-    "status": "forecasted",
-    "title": "Fiscal Year (FY) Service Area Competition (SAC)",
-    "url": "https://www.grants.gov/search-results-detail/363420"
-  },
-  {
     "date": "2026-12-02",
     "estimated": true,
     "kind": "notice expected",
@@ -251,17 +97,6 @@
     "status": "forecasted",
     "title": "Centers of Excellence (COE)",
     "url": "https://www.grants.gov/search-results-detail/363272"
-  },
-  {
-    "date": "2026-12-02",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363392",
-    "status": "forecasted",
-    "title": "Fiscal Year 2027 Regional Nutrition Hubs",
-    "url": "https://www.grants.gov/search-results-detail/363392"
   },
   {
     "date": "2026-12-04",
@@ -275,59 +110,15 @@
     "url": "https://www.grants.gov/search-results-detail/363415"
   },
   {
-    "date": "2026-12-09",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363421",
-    "status": "forecasted",
-    "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-    "url": "https://www.grants.gov/search-results-detail/363421"
-  },
-  {
-    "date": "2026-12-09",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363777",
-    "status": "forecasted",
-    "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-    "url": "https://www.grants.gov/search-results-detail/363777"
-  },
-  {
-    "date": "2026-12-10",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363450",
-    "status": "forecasted",
-    "title": "Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) Cooperative Agreements",
-    "url": "https://www.grants.gov/search-results-detail/363450"
-  },
-  {
-    "date": "2026-12-11",
-    "estimated": false,
-    "kind": "application due",
-    "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
-    "source": "grants.gov",
-    "source_id": "363111",
-    "status": "posted",
-    "title": "Teaching Health Center Graduate Medical Education (THCGME) Program",
-    "url": "https://www.grants.gov/search-results-detail/363111"
-  },
-  {
     "date": "2026-12-18",
     "estimated": true,
     "kind": "notice expected",
     "note": "HRSA labels this date as estimated.",
     "source": "grants.gov",
-    "source_id": "363412",
+    "source_id": "363392",
     "status": "forecasted",
-    "title": "Maternal and Child Health Encounters Networks (MCHEK)",
-    "url": "https://www.grants.gov/search-results-detail/363412"
+    "title": "Fiscal Year 2027 Regional Nutrition Hubs",
+    "url": "https://www.grants.gov/search-results-detail/363392"
   },
   {
     "date": "2026-12-18",
@@ -341,28 +132,6 @@
     "url": "https://www.grants.gov/search-results-detail/363508"
   },
   {
-    "date": "2026-12-18",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363516",
-    "status": "forecasted",
-    "title": "Maternal, Infant, and Early Childhood Home Visiting Program (MIECHV)",
-    "url": "https://www.grants.gov/search-results-detail/363516"
-  },
-  {
-    "date": "2026-12-18",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363694",
-    "status": "forecasted",
-    "title": "Children and Youth with Special Health Care Needs Research Network",
-    "url": "https://www.grants.gov/search-results-detail/363694"
-  },
-  {
     "date": "2026-12-19",
     "estimated": true,
     "kind": "application due",
@@ -374,59 +143,37 @@
     "url": "https://www.grants.gov/search-results-detail/363413"
   },
   {
-    "date": "2026-12-22",
-    "estimated": true,
-    "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
-    "source": "grants.gov",
-    "source_id": "363693",
-    "status": "forecasted",
-    "title": "Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks)",
-    "url": "https://www.grants.gov/search-results-detail/363693"
-  },
-  {
     "date": "2026-12-30",
-    "estimated": true,
+    "estimated": false,
     "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
     "source": "grants.gov",
     "source_id": "363419",
-    "status": "forecasted",
+    "status": "posted",
     "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
     "url": "https://www.grants.gov/search-results-detail/363419"
   },
   {
     "date": "2026-12-30",
-    "estimated": true,
+    "estimated": false,
     "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
     "source": "grants.gov",
     "source_id": "363420",
-    "status": "forecasted",
-    "title": "Fiscal Year (FY) Service Area Competition (SAC)",
+    "status": "posted",
+    "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
     "url": "https://www.grants.gov/search-results-detail/363420"
   },
   {
-    "date": "2026-12-31",
-    "estimated": true,
+    "date": "2026-12-30",
+    "estimated": false,
     "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
     "source": "grants.gov",
-    "source_id": "363160",
-    "status": "forecasted",
-    "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards",
-    "url": "https://www.grants.gov/search-results-detail/363160"
-  },
-  {
-    "date": "2026-12-31",
-    "estimated": true,
-    "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
-    "source": "grants.gov",
-    "source_id": "363275",
-    "status": "forecasted",
-    "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions",
-    "url": "https://www.grants.gov/search-results-detail/363275"
+    "source_id": "364299",
+    "status": "posted",
+    "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
+    "url": "https://www.grants.gov/search-results-detail/364299"
   },
   {
     "date": "2027-01-01",
@@ -484,13 +231,24 @@
     "url": "https://www.grants.gov/search-results-detail/363113"
   },
   {
-    "date": "2027-01-08",
+    "date": "2027-01-05",
     "estimated": true,
+    "kind": "notice expected",
+    "note": "HRSA labels this date as estimated.",
+    "source": "grants.gov",
+    "source_id": "363516",
+    "status": "forecasted",
+    "title": "Maternal, Infant, and Early Childhood Home Visiting Program (MIECHV)",
+    "url": "https://www.grants.gov/search-results-detail/363516"
+  },
+  {
+    "date": "2027-01-08",
+    "estimated": false,
     "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
     "source": "grants.gov",
     "source_id": "363421",
-    "status": "forecasted",
+    "status": "posted",
     "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
     "url": "https://www.grants.gov/search-results-detail/363421"
   },
@@ -507,12 +265,12 @@
   },
   {
     "date": "2027-01-08",
-    "estimated": true,
+    "estimated": false,
     "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
     "source": "grants.gov",
     "source_id": "363777",
-    "status": "forecasted",
+    "status": "posted",
     "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
     "url": "https://www.grants.gov/search-results-detail/363777"
   },
@@ -526,17 +284,6 @@
     "status": "forecasted",
     "title": "Health Workforce Research Center (HWRC)",
     "url": "https://www.grants.gov/search-results-detail/363112"
-  },
-  {
-    "date": "2027-01-11",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363686",
-    "status": "forecasted",
-    "title": "Rural Communities Opioid Response Program - Overdose Response",
-    "url": "https://www.grants.gov/search-results-detail/363686"
   },
   {
     "date": "2027-01-14",
@@ -572,17 +319,6 @@
     "url": "https://www.grants.gov/search-results-detail/363166"
   },
   {
-    "date": "2027-01-15",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363407",
-    "status": "forecasted",
-    "title": "Alliance for Innovation on Maternal Health (AIM) Capacity Program",
-    "url": "https://www.grants.gov/search-results-detail/363407"
-  },
-  {
     "date": "2027-01-18",
     "estimated": true,
     "kind": "application due",
@@ -592,6 +328,17 @@
     "status": "forecasted",
     "title": "Ryan White HIV/AIDS Program (RWHAP) Integrated HIV/AIDS Planning Resource Allocation Cooperative Agreement",
     "url": "https://www.grants.gov/search-results-detail/363167"
+  },
+  {
+    "date": "2027-01-18",
+    "estimated": true,
+    "kind": "notice expected",
+    "note": "HRSA labels this date as estimated.",
+    "source": "grants.gov",
+    "source_id": "363450",
+    "status": "forecasted",
+    "title": "Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) Cooperative Agreements",
+    "url": "https://www.grants.gov/search-results-detail/363450"
   },
   {
     "date": "2027-01-19",
@@ -610,43 +357,10 @@
     "kind": "application due",
     "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
     "source": "grants.gov",
-    "source_id": "363410",
-    "status": "forecasted",
-    "title": "Leadership Education in Adolescent Health (LEAH)",
-    "url": "https://www.grants.gov/search-results-detail/363410"
-  },
-  {
-    "date": "2027-01-20",
-    "estimated": true,
-    "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
-    "source": "grants.gov",
-    "source_id": "363411",
-    "status": "forecasted",
-    "title": "Maternal and Child Health (MCH) Nutrition Training Program",
-    "url": "https://www.grants.gov/search-results-detail/363411"
-  },
-  {
-    "date": "2027-01-20",
-    "estimated": true,
-    "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
-    "source": "grants.gov",
     "source_id": "363414",
     "status": "forecasted",
     "title": "Ryan White HIV/AIDS Program Part B AIDS Drug Assistance Program Training and Technical Assistance",
     "url": "https://www.grants.gov/search-results-detail/363414"
-  },
-  {
-    "date": "2027-01-20",
-    "estimated": true,
-    "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
-    "source": "grants.gov",
-    "source_id": "363533",
-    "status": "forecasted",
-    "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
-    "url": "https://www.grants.gov/search-results-detail/363533"
   },
   {
     "date": "2027-01-21",
@@ -671,17 +385,6 @@
     "url": "https://www.grants.gov/search-results-detail/363512"
   },
   {
-    "date": "2027-01-22",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363687",
-    "status": "forecasted",
-    "title": "Rural Communities Opioid Response Program - Child and Adolescent Behavioral Health",
-    "url": "https://www.grants.gov/search-results-detail/363687"
-  },
-  {
     "date": "2027-01-23",
     "estimated": true,
     "kind": "notice expected",
@@ -693,15 +396,26 @@
     "url": "https://www.grants.gov/search-results-detail/363581"
   },
   {
-    "date": "2027-01-23",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
+    "date": "2027-01-25",
+    "estimated": false,
+    "kind": "application due",
+    "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
     "source": "grants.gov",
-    "source_id": "363600",
-    "status": "forecasted",
-    "title": "Rural Communities Opioid Response Program - Evaluation",
-    "url": "https://www.grants.gov/search-results-detail/363600"
+    "source_id": "363159",
+    "status": "posted",
+    "title": "AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF)",
+    "url": "https://www.grants.gov/search-results-detail/363159"
+  },
+  {
+    "date": "2027-01-26",
+    "estimated": false,
+    "kind": "application due",
+    "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "source": "grants.gov",
+    "source_id": "363532",
+    "status": "posted",
+    "title": "Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center",
+    "url": "https://www.grants.gov/search-results-detail/363532"
   },
   {
     "date": "2027-01-26",
@@ -724,17 +438,6 @@
     "status": "forecasted",
     "title": "Native Hawaiian Health Care Improvement Act Program",
     "url": "https://www.grants.gov/search-results-detail/363781"
-  },
-  {
-    "date": "2027-02-01",
-    "estimated": true,
-    "kind": "award expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363532",
-    "status": "forecasted",
-    "title": "Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center",
-    "url": "https://www.grants.gov/search-results-detail/363532"
   },
   {
     "date": "2027-02-01",
@@ -792,18 +495,62 @@
     "url": "https://www.grants.gov/search-results-detail/363113"
   },
   {
-    "date": "2027-02-05",
-    "estimated": true,
-    "kind": "notice expected",
-    "note": "HRSA labels this date as estimated.",
+    "date": "2027-02-08",
+    "estimated": false,
+    "kind": "application due",
+    "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
     "source": "grants.gov",
-    "source_id": "363601",
-    "status": "forecasted",
-    "title": "Rural Communities Opioid Response Program - Community Systems Development",
-    "url": "https://www.grants.gov/search-results-detail/363601"
+    "source_id": "363160",
+    "status": "posted",
+    "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards",
+    "url": "https://www.grants.gov/search-results-detail/363160"
   },
   {
-    "date": "2027-02-11",
+    "date": "2027-02-08",
+    "estimated": false,
+    "kind": "application due",
+    "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "source": "grants.gov",
+    "source_id": "363275",
+    "status": "posted",
+    "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions",
+    "url": "https://www.grants.gov/search-results-detail/363275"
+  },
+  {
+    "date": "2027-02-08",
+    "estimated": false,
+    "kind": "comments close",
+    "note": "Comments on this ICR should be received no later than February 8, 2027.",
+    "source": "federal register",
+    "source_id": "2026-24949",
+    "status": "Notice",
+    "title": "Agency Information Collection Activities: Proposed Collection: Public Comment Request; Information Collection Request Title: Health Resources and Services Administration Uniform Data System; OMB No. 0915-0193-Revision",
+    "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24949/agency-information-collection-activities-proposed-collection-public-comment-request-information"
+  },
+  {
+    "date": "2027-02-15",
+    "estimated": false,
+    "kind": "application due",
+    "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "source": "grants.gov",
+    "source_id": "363533",
+    "status": "posted",
+    "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
+    "url": "https://www.grants.gov/search-results-detail/363533"
+  },
+  {
+    "date": "2027-02-16",
+    "estimated": false,
+    "kind": "application due",
+    "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "source": "grants.gov",
+    "source_id": "363523",
+    "status": "posted",
+    "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",
+    "url": "https://www.grants.gov/search-results-detail/363523"
+  },
+  {
+    "date": "2027-02-18",
     "estimated": true,
     "kind": "application due",
     "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
@@ -812,17 +559,6 @@
     "status": "forecasted",
     "title": "Fiscal Year 2027 Regional Nutrition Hubs",
     "url": "https://www.grants.gov/search-results-detail/363392"
-  },
-  {
-    "date": "2027-02-11",
-    "estimated": true,
-    "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
-    "source": "grants.gov",
-    "source_id": "363450",
-    "status": "forecasted",
-    "title": "Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) Cooperative Agreements",
-    "url": "https://www.grants.gov/search-results-detail/363450"
   },
   {
     "date": "2027-02-19",
@@ -836,18 +572,18 @@
     "url": "https://www.grants.gov/search-results-detail/363582"
   },
   {
-    "date": "2027-02-23",
+    "date": "2027-03-01",
     "estimated": true,
-    "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "kind": "notice expected",
+    "note": "HRSA labels this date as estimated.",
     "source": "grants.gov",
-    "source_id": "363523",
+    "source_id": "363407",
     "status": "forecasted",
-    "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",
-    "url": "https://www.grants.gov/search-results-detail/363523"
+    "title": "Alliance for Innovation on Maternal Health (AIM) Capacity Program",
+    "url": "https://www.grants.gov/search-results-detail/363407"
   },
   {
-    "date": "2027-03-04",
+    "date": "2027-03-01",
     "estimated": true,
     "kind": "notice expected",
     "note": "HRSA labels this date as estimated.",
@@ -856,6 +592,94 @@
     "status": "forecasted",
     "title": "Fetal, Infant, and Child Death Review Program",
     "url": "https://www.grants.gov/search-results-detail/363409"
+  },
+  {
+    "date": "2027-03-01",
+    "estimated": true,
+    "kind": "notice expected",
+    "note": "HRSA labels this date as estimated.",
+    "source": "grants.gov",
+    "source_id": "363410",
+    "status": "forecasted",
+    "title": "Leadership Education in Adolescent Health (LEAH)",
+    "url": "https://www.grants.gov/search-results-detail/363410"
+  },
+  {
+    "date": "2027-03-01",
+    "estimated": true,
+    "kind": "notice expected",
+    "note": "HRSA labels this date as estimated.",
+    "source": "grants.gov",
+    "source_id": "363411",
+    "status": "forecasted",
+    "title": "Maternal and Child Health (MCH) Nutrition Training Program",
+    "url": "https://www.grants.gov/search-results-detail/363411"
+  },
+  {
+    "date": "2027-03-01",
+    "estimated": true,
+    "kind": "notice expected",
+    "note": "HRSA labels this date as estimated.",
+    "source": "grants.gov",
+    "source_id": "363412",
+    "status": "forecasted",
+    "title": "Maternal and Child Health Encounters Networks (MCHEK)",
+    "url": "https://www.grants.gov/search-results-detail/363412"
+  },
+  {
+    "date": "2027-03-01",
+    "estimated": true,
+    "kind": "notice expected",
+    "note": "HRSA labels this date as estimated.",
+    "source": "grants.gov",
+    "source_id": "363600",
+    "status": "forecasted",
+    "title": "Rural Communities Opioid Response Program - Evaluation",
+    "url": "https://www.grants.gov/search-results-detail/363600"
+  },
+  {
+    "date": "2027-03-01",
+    "estimated": true,
+    "kind": "notice expected",
+    "note": "HRSA labels this date as estimated.",
+    "source": "grants.gov",
+    "source_id": "363686",
+    "status": "forecasted",
+    "title": "Rural Communities Opioid Response Program - Overdose Response",
+    "url": "https://www.grants.gov/search-results-detail/363686"
+  },
+  {
+    "date": "2027-03-01",
+    "estimated": true,
+    "kind": "notice expected",
+    "note": "HRSA labels this date as estimated.",
+    "source": "grants.gov",
+    "source_id": "363693",
+    "status": "forecasted",
+    "title": "Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks)",
+    "url": "https://www.grants.gov/search-results-detail/363693"
+  },
+  {
+    "date": "2027-03-01",
+    "estimated": true,
+    "kind": "notice expected",
+    "note": "HRSA labels this date as estimated.",
+    "source": "grants.gov",
+    "source_id": "363694",
+    "status": "forecasted",
+    "title": "Children and Youth with Special Health Care Needs Research Network",
+    "url": "https://www.grants.gov/search-results-detail/363694"
+  },
+  {
+    "date": "2027-03-01",
+    "estimated": true,
+    "kind": "notice expected",
+    "note": "HRSA labels this date as estimated.",
+    "source": "grants.gov",
+    "source_id": "364392",
+    "status": "forecasted",
+    "title": "Pediatric Emergency Care Applied Research Network (PECARN)",
+    "url": "https://www.grants.gov/search-results-detail/364392"
   },
   {
     "date": "2027-03-09",
@@ -869,17 +693,6 @@
     "url": "https://www.grants.gov/search-results-detail/363112"
   },
   {
-    "date": "2027-03-10",
-    "estimated": true,
-    "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
-    "source": "grants.gov",
-    "source_id": "363686",
-    "status": "forecasted",
-    "title": "Rural Communities Opioid Response Program - Overdose Response",
-    "url": "https://www.grants.gov/search-results-detail/363686"
-  },
-  {
     "date": "2027-03-15",
     "estimated": true,
     "kind": "application due",
@@ -889,6 +702,17 @@
     "status": "forecasted",
     "title": "Ryan White HIV/AIDS Program Part B States/Territories Supplemental Grant Program",
     "url": "https://www.grants.gov/search-results-detail/363163"
+  },
+  {
+    "date": "2027-03-15",
+    "estimated": true,
+    "kind": "notice expected",
+    "note": "HRSA labels this date as estimated.",
+    "source": "grants.gov",
+    "source_id": "363687",
+    "status": "forecasted",
+    "title": "Rural Communities Opioid Response Program - Child, Adolescent, and Family Behavioral Health",
+    "url": "https://www.grants.gov/search-results-detail/363687"
   },
   {
     "date": "2027-03-16",
@@ -913,26 +737,15 @@
     "url": "https://www.grants.gov/search-results-detail/363580"
   },
   {
-    "date": "2027-03-17",
-    "estimated": true,
-    "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
-    "source": "grants.gov",
-    "source_id": "363407",
-    "status": "forecasted",
-    "title": "Alliance for Innovation on Maternal Health (AIM) Capacity Program",
-    "url": "https://www.grants.gov/search-results-detail/363407"
-  },
-  {
     "date": "2027-03-18",
     "estimated": true,
     "kind": "application due",
     "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
     "source": "grants.gov",
-    "source_id": "363412",
+    "source_id": "363450",
     "status": "forecasted",
-    "title": "Maternal and Child Health Encounters Networks (MCHEK)",
-    "url": "https://www.grants.gov/search-results-detail/363412"
+    "title": "Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) Cooperative Agreements",
+    "url": "https://www.grants.gov/search-results-detail/363450"
   },
   {
     "date": "2027-03-18",
@@ -944,28 +757,6 @@
     "status": "forecasted",
     "title": "Rural Residency Planning and Development Program",
     "url": "https://www.grants.gov/search-results-detail/363508"
-  },
-  {
-    "date": "2027-03-18",
-    "estimated": true,
-    "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
-    "source": "grants.gov",
-    "source_id": "363516",
-    "status": "forecasted",
-    "title": "Maternal, Infant, and Early Childhood Home Visiting Program (MIECHV)",
-    "url": "https://www.grants.gov/search-results-detail/363516"
-  },
-  {
-    "date": "2027-03-18",
-    "estimated": true,
-    "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
-    "source": "grants.gov",
-    "source_id": "363694",
-    "status": "forecasted",
-    "title": "Children and Youth with Special Health Care Needs Research Network",
-    "url": "https://www.grants.gov/search-results-detail/363694"
   },
   {
     "date": "2027-03-20",
@@ -990,28 +781,6 @@
     "url": "https://www.grants.gov/search-results-detail/363581"
   },
   {
-    "date": "2027-03-23",
-    "estimated": true,
-    "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
-    "source": "grants.gov",
-    "source_id": "363600",
-    "status": "forecasted",
-    "title": "Rural Communities Opioid Response Program - Evaluation",
-    "url": "https://www.grants.gov/search-results-detail/363600"
-  },
-  {
-    "date": "2027-03-23",
-    "estimated": true,
-    "kind": "application due",
-    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
-    "source": "grants.gov",
-    "source_id": "363687",
-    "status": "forecasted",
-    "title": "Rural Communities Opioid Response Program - Child and Adolescent Behavioral Health",
-    "url": "https://www.grants.gov/search-results-detail/363687"
-  },
-  {
     "date": "2027-03-27",
     "estimated": true,
     "kind": "application due",
@@ -1021,6 +790,17 @@
     "status": "forecasted",
     "title": "Appalachian Region Healthcare Support Program",
     "url": "https://www.grants.gov/search-results-detail/363697"
+  },
+  {
+    "date": "2027-03-29",
+    "estimated": true,
+    "kind": "notice expected",
+    "note": "HRSA labels this date as estimated.",
+    "source": "grants.gov",
+    "source_id": "363601",
+    "status": "forecasted",
+    "title": "Rural Communities Opioid Response Program - Behavioral Health Network Advancement",
+    "url": "https://www.grants.gov/search-results-detail/363601"
   },
   {
     "date": "2027-03-29",
@@ -1056,48 +836,15 @@
     "url": "https://www.grants.gov/search-results-detail/363113"
   },
   {
-    "date": "2027-04-01",
-    "estimated": true,
-    "kind": "award expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363159",
-    "status": "forecasted",
-    "title": "AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF)",
-    "url": "https://www.grants.gov/search-results-detail/363159"
-  },
-  {
-    "date": "2027-04-01",
-    "estimated": true,
-    "kind": "award expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363160",
-    "status": "forecasted",
-    "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards",
-    "url": "https://www.grants.gov/search-results-detail/363160"
-  },
-  {
-    "date": "2027-04-01",
-    "estimated": true,
-    "kind": "award expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363275",
-    "status": "forecasted",
-    "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions",
-    "url": "https://www.grants.gov/search-results-detail/363275"
-  },
-  {
-    "date": "2027-04-06",
+    "date": "2027-04-05",
     "estimated": true,
     "kind": "application due",
     "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
     "source": "grants.gov",
-    "source_id": "363601",
+    "source_id": "363516",
     "status": "forecasted",
-    "title": "Rural Communities Opioid Response Program - Community Systems Development",
-    "url": "https://www.grants.gov/search-results-detail/363601"
+    "title": "Maternal, Infant, and Early Childhood Home Visiting Program (MIECHV)",
+    "url": "https://www.grants.gov/search-results-detail/363516"
   },
   {
     "date": "2027-04-12",
@@ -1144,6 +891,116 @@
     "url": "https://www.grants.gov/search-results-detail/363512"
   },
   {
+    "date": "2027-04-30",
+    "estimated": true,
+    "kind": "application due",
+    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "source": "grants.gov",
+    "source_id": "363407",
+    "status": "forecasted",
+    "title": "Alliance for Innovation on Maternal Health (AIM) Capacity Program",
+    "url": "https://www.grants.gov/search-results-detail/363407"
+  },
+  {
+    "date": "2027-04-30",
+    "estimated": true,
+    "kind": "application due",
+    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "source": "grants.gov",
+    "source_id": "363409",
+    "status": "forecasted",
+    "title": "Fetal, Infant, and Child Death Review Program",
+    "url": "https://www.grants.gov/search-results-detail/363409"
+  },
+  {
+    "date": "2027-04-30",
+    "estimated": true,
+    "kind": "application due",
+    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "source": "grants.gov",
+    "source_id": "363410",
+    "status": "forecasted",
+    "title": "Leadership Education in Adolescent Health (LEAH)",
+    "url": "https://www.grants.gov/search-results-detail/363410"
+  },
+  {
+    "date": "2027-04-30",
+    "estimated": true,
+    "kind": "application due",
+    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "source": "grants.gov",
+    "source_id": "363411",
+    "status": "forecasted",
+    "title": "Maternal and Child Health (MCH) Nutrition Training Program",
+    "url": "https://www.grants.gov/search-results-detail/363411"
+  },
+  {
+    "date": "2027-04-30",
+    "estimated": true,
+    "kind": "application due",
+    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "source": "grants.gov",
+    "source_id": "363412",
+    "status": "forecasted",
+    "title": "Maternal and Child Health Encounters Networks (MCHEK)",
+    "url": "https://www.grants.gov/search-results-detail/363412"
+  },
+  {
+    "date": "2027-04-30",
+    "estimated": true,
+    "kind": "application due",
+    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "source": "grants.gov",
+    "source_id": "363600",
+    "status": "forecasted",
+    "title": "Rural Communities Opioid Response Program - Evaluation",
+    "url": "https://www.grants.gov/search-results-detail/363600"
+  },
+  {
+    "date": "2027-04-30",
+    "estimated": true,
+    "kind": "application due",
+    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "source": "grants.gov",
+    "source_id": "363686",
+    "status": "forecasted",
+    "title": "Rural Communities Opioid Response Program - Overdose Response",
+    "url": "https://www.grants.gov/search-results-detail/363686"
+  },
+  {
+    "date": "2027-04-30",
+    "estimated": true,
+    "kind": "application due",
+    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "source": "grants.gov",
+    "source_id": "363693",
+    "status": "forecasted",
+    "title": "Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks)",
+    "url": "https://www.grants.gov/search-results-detail/363693"
+  },
+  {
+    "date": "2027-04-30",
+    "estimated": true,
+    "kind": "application due",
+    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "source": "grants.gov",
+    "source_id": "363694",
+    "status": "forecasted",
+    "title": "Children and Youth with Special Health Care Needs Research Network",
+    "url": "https://www.grants.gov/search-results-detail/363694"
+  },
+  {
+    "date": "2027-04-30",
+    "estimated": true,
+    "kind": "application due",
+    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "source": "grants.gov",
+    "source_id": "364392",
+    "status": "forecasted",
+    "title": "Pediatric Emergency Care Applied Research Network (PECARN)",
+    "url": "https://www.grants.gov/search-results-detail/364392"
+  },
+  {
     "date": "2027-05-01",
     "estimated": true,
     "kind": "application due",
@@ -1153,17 +1010,6 @@
     "status": "forecasted",
     "title": "Telehealth Nutrition Services Network Grant Program",
     "url": "https://www.grants.gov/search-results-detail/363277"
-  },
-  {
-    "date": "2027-05-02",
-    "estimated": true,
-    "kind": "award expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363693",
-    "status": "forecasted",
-    "title": "Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks)",
-    "url": "https://www.grants.gov/search-results-detail/363693"
   },
   {
     "date": "2027-05-03",
@@ -1188,6 +1034,28 @@
     "url": "https://www.grants.gov/search-results-detail/363413"
   },
   {
+    "date": "2027-05-03",
+    "estimated": true,
+    "kind": "award expected",
+    "note": "HRSA labels this date as estimated.",
+    "source": "grants.gov",
+    "source_id": "363693",
+    "status": "forecasted",
+    "title": "Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks)",
+    "url": "https://www.grants.gov/search-results-detail/363693"
+  },
+  {
+    "date": "2027-05-14",
+    "estimated": true,
+    "kind": "application due",
+    "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+    "source": "grants.gov",
+    "source_id": "363687",
+    "status": "forecasted",
+    "title": "Rural Communities Opioid Response Program - Child, Adolescent, and Family Behavioral Health",
+    "url": "https://www.grants.gov/search-results-detail/363687"
+  },
+  {
     "date": "2027-05-25",
     "estimated": true,
     "kind": "application due",
@@ -1204,21 +1072,21 @@
     "kind": "application due",
     "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
     "source": "grants.gov",
-    "source_id": "364232",
+    "source_id": "363601",
     "status": "forecasted",
-    "title": "The National Rural Health Information Technology Assessment Program",
-    "url": "https://www.grants.gov/search-results-detail/364232"
+    "title": "Rural Communities Opioid Response Program - Behavioral Health Network Advancement",
+    "url": "https://www.grants.gov/search-results-detail/363601"
   },
   {
-    "date": "2027-06-01",
+    "date": "2027-05-28",
     "estimated": true,
     "kind": "application due",
     "note": "HRSA labels this date as estimated. Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
     "source": "grants.gov",
-    "source_id": "363409",
+    "source_id": "364232",
     "status": "forecasted",
-    "title": "Fetal, Infant, and Child Death Review Program",
-    "url": "https://www.grants.gov/search-results-detail/363409"
+    "title": "The National Rural Health Information Technology Assessment Program",
+    "url": "https://www.grants.gov/search-results-detail/364232"
   },
   {
     "date": "2027-06-01",
@@ -1281,17 +1149,6 @@
     "kind": "award expected",
     "note": "HRSA labels this date as estimated.",
     "source": "grants.gov",
-    "source_id": "363533",
-    "status": "forecasted",
-    "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
-    "url": "https://www.grants.gov/search-results-detail/363533"
-  },
-  {
-    "date": "2027-06-01",
-    "estimated": true,
-    "kind": "award expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
     "source_id": "363580",
     "status": "forecasted",
     "title": "Rural Health Network Development Program",
@@ -1347,28 +1204,6 @@
     "kind": "award expected",
     "note": "HRSA labels this date as estimated.",
     "source": "grants.gov",
-    "source_id": "363419",
-    "status": "forecasted",
-    "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-    "url": "https://www.grants.gov/search-results-detail/363419"
-  },
-  {
-    "date": "2027-07-01",
-    "estimated": true,
-    "kind": "award expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363420",
-    "status": "forecasted",
-    "title": "Fiscal Year (FY) Service Area Competition (SAC)",
-    "url": "https://www.grants.gov/search-results-detail/363420"
-  },
-  {
-    "date": "2027-07-01",
-    "estimated": true,
-    "kind": "award expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
     "source_id": "363450",
     "status": "forecasted",
     "title": "Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) Cooperative Agreements",
@@ -1395,17 +1230,6 @@
     "status": "forecasted",
     "title": "Rural Health Value Program",
     "url": "https://www.grants.gov/search-results-detail/363509"
-  },
-  {
-    "date": "2027-07-02",
-    "estimated": true,
-    "kind": "award expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363523",
-    "status": "forecasted",
-    "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",
-    "url": "https://www.grants.gov/search-results-detail/363523"
   },
   {
     "date": "2027-07-30",
@@ -1457,17 +1281,6 @@
     "kind": "award expected",
     "note": "HRSA labels this date as estimated.",
     "source": "grants.gov",
-    "source_id": "363421",
-    "status": "forecasted",
-    "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-    "url": "https://www.grants.gov/search-results-detail/363421"
-  },
-  {
-    "date": "2027-08-01",
-    "estimated": true,
-    "kind": "award expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
     "source_id": "363577",
     "status": "forecasted",
     "title": "Radiation Exposure Screening and Education Program",
@@ -1492,7 +1305,7 @@
     "source": "grants.gov",
     "source_id": "363601",
     "status": "forecasted",
-    "title": "Rural Communities Opioid Response Program - Community Systems Development",
+    "title": "Rural Communities Opioid Response Program - Behavioral Health Network Advancement",
     "url": "https://www.grants.gov/search-results-detail/363601"
   },
   {
@@ -1514,19 +1327,8 @@
     "source": "grants.gov",
     "source_id": "363687",
     "status": "forecasted",
-    "title": "Rural Communities Opioid Response Program - Child and Adolescent Behavioral Health",
+    "title": "Rural Communities Opioid Response Program - Child, Adolescent, and Family Behavioral Health",
     "url": "https://www.grants.gov/search-results-detail/363687"
-  },
-  {
-    "date": "2027-08-01",
-    "estimated": true,
-    "kind": "award expected",
-    "note": "HRSA labels this date as estimated.",
-    "source": "grants.gov",
-    "source_id": "363777",
-    "status": "forecasted",
-    "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-    "url": "https://www.grants.gov/search-results-detail/363777"
   },
   {
     "date": "2027-08-01",
@@ -1571,6 +1373,17 @@
     "status": "forecasted",
     "title": "Children and Youth with Special Health Care Needs Research Network",
     "url": "https://www.grants.gov/search-results-detail/363694"
+  },
+  {
+    "date": "2027-08-02",
+    "estimated": true,
+    "kind": "award expected",
+    "note": "HRSA labels this date as estimated.",
+    "source": "grants.gov",
+    "source_id": "364392",
+    "status": "forecasted",
+    "title": "Pediatric Emergency Care Applied Research Network (PECARN)",
+    "url": "https://www.grants.gov/search-results-detail/364392"
   },
   {
     "date": "2027-08-30",

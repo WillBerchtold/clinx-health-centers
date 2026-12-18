@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-from healthcenters.areas import build, changes, fields, snapshot
+from healthcenters.areas import build, changes, fields, snapshot, vocabulary
 from healthcenters.areas.cli import _shrunk
 from healthcenters.areas.read import (
     ShapeError,
@@ -67,6 +67,25 @@ def day_one() -> tuple[list[dict[str, str]], list[dict[str, str]], list[dict[str
         site_row(**{"BPHC Assigned Number": "BPS-H80-000003", "Site Name": "Third Site"}),
         site_row(**{"BPHC Assigned Number": "BPS-H80-000004", "Site Name": "Fourth Site"}),
         site_row(**{"BPHC Assigned Number": "BPS-H80-000005", "Site Name": "Fifth Site"}),
+        site_row(**{"BPHC Assigned Number": "BPS-H80-000008", "Site Name": "Eighth Site"}),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000009",
+                "Site Name": "Ninth Site",
+                "Site Address": "",
+                "Site City": "",
+                "Site State Abbreviation": "XX",
+                "Site Postal Code": "",
+            }
+        ),
+        site_row(**{"BPHC Assigned Number": "BPS-H80-000010", "Site Name": "Tenth Site"}),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000007",
+                "Site Name": "Office",
+                "Health Center Type Description": "Administrative",
+            }
+        ),
     ]
     return pc, mua, sites
 
@@ -124,6 +143,24 @@ def day_two() -> tuple[list[dict[str, str]], list[dict[str, str]], list[dict[str
                 "BPHC Assigned Number": "BPS-H80-000006",
                 "Site Name": "Sixth Site",
                 "Site Added to Scope this Date": "12/15/2025",
+            }
+        ),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000008",
+                "Site Name": "Eighth Site",
+                "Site Address": "1 Invented Road, Suite 4",
+            }
+        ),
+        site_row(**{"BPHC Assigned Number": "BPS-H80-000009", "Site Name": "Ninth Site"}),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000010",
+                "Site Name": "Tenth Site",
+                "Site Address": "",
+                "Site City": "",
+                "Site State Abbreviation": "XX",
+                "Site Postal Code": "",
             }
         ),
     ]
@@ -277,7 +314,7 @@ def test_a_snapshot_is_the_same_bytes_every_time_and_has_no_secrets(tmp_path: Pa
         assert secret not in joined
     info = json.loads(first["snapshot.json"])
     assert info["day"] == DAY1
-    assert info["rows_out"] == {"hpsa.csv": 9, "mua.csv": 2, "sites.csv": 5}
+    assert info["rows_out"] == {"hpsa.csv": 9, "mua.csv": 2, "sites.csv": 9}
     assert {s["file"] for s in info["sources"]} == {
         *fields.HPSA_SOURCES.values(),
         fields.MUA_SOURCE,
@@ -335,10 +372,18 @@ def test_the_first_snapshot_writes_no_changes_and_the_second_writes_every_kind(
         ("hpsa", "PC/1000000008", "added"): ("status", "", "Designated"),
         ("mua", "00900", "score changed"): ("imu_score", "55.10", "50.00"),
         ("sites", "BPS-H80-000002", "site status changed"): ("site_status", "Active", "Inactive"),
-        ("sites", "BPS-H80-000003", "site moved"): None,
+        ("sites", "BPS-H80-000003", "address changed"): None,
+        ("sites", "BPS-H80-000008", "address written differently"): None,
+        ("sites", "BPS-H80-000009", "address added"): None,
+        ("sites", "BPS-H80-000010", "address no longer given"): None,
         ("sites", "BPS-H80-000004", "site no longer listed"): ("site_status", "Active", ""),
         ("sites", "BPS-H80-000005", "field changed"): ("hours_per_week", "40.00", "32.00"),
         ("sites", "BPS-H80-000006", "site added"): ("site_status", "", "Active"),
+        ("sites", "BPS-H80-000007", "site kind no longer listed by HRSA"): (
+            "site_role",
+            "Administrative",
+            "",
+        ),
     }
     by = {(r["file"], r["key"], r["kind"]): r for r in rows}
     for key, change in expected.items():
@@ -347,7 +392,7 @@ def test_the_first_snapshot_writes_no_changes_and_the_second_writes_every_kind(
             assert (by[key]["field"], by[key]["before"], by[key]["after"]) == change
     assert by[("hpsa", "PC/1000000005", "area redrawn")]["before"].startswith("1 components")
     assert by[("hpsa", "PC/1000000005", "area redrawn")]["after"].startswith("2 components")
-    moved = by[("sites", "BPS-H80-000003", "site moved")]
+    moved = by[("sites", "BPS-H80-000003", "address changed")]
     assert "1 Invented Road" in moved["before"]
     assert "2 Invented Road" in moved["after"]
     assert {r["from_day"] for r in rows} == {DAY1}
@@ -417,6 +462,280 @@ def test_an_id_that_gains_a_second_designation_is_not_reported_as_added_and_remo
     )
     added = [r for r in rows if r["kind"] == "added"]
     assert [r["key"] for r in added] == ["PC/1000000002~2025-05-05~geographic-hpsa"]
+
+
+def _steady_sites() -> list[dict[str, str]]:
+    """Sites that stay the same, so a test never trips the guard against a shrunken file."""
+    return [
+        site_row(**{"BPHC Assigned Number": f"BPS-H80-00010{n}", "Site Name": f"Steady {n}"})
+        for n in range(6)
+    ]
+
+
+def test_labels_and_addresses_that_hrsa_only_wrote_differently_are_not_changes(
+    tmp_path: Path,
+) -> None:
+    """HRSA's December 2026 files renamed labels and restyled addresses under the same codes."""
+    facility = {
+        "Designation Type": "Rural Health Clinic",
+        "Common County Name": "Not Determined",
+        "HPSA Address": "8540 Alondra Blvd STE B2",
+        "HPSA City": "St Ignatius",
+        "HPSA Postal Code": "00001-1203",
+    }
+    shared = {"HPSA Designation Date": "10/08/2008", "HPSA Status": "Withdrawn"}
+    pc1 = [
+        comp("1000000001", "99001"),
+        comp("1000000002", "99002", **{"Designation Type": "High Needs Geographic HPSA"}),
+        comp("1000000003", "99003", **facility),
+        comp("1000000004", "99004", **shared),
+        comp("1000000004", "99005"),
+        comp("1000000005", "99006", **facility),
+    ]
+    renamed = {"Designation Type": "HPSA Geographic"}
+    pc2 = [
+        comp("1000000001", "99001", **renamed),
+        comp("1000000002", "99002", **{"Designation Type": "HPSA Geographic High Needs"}),
+        comp(
+            "1000000003",
+            "99003",
+            **{
+                **facility,
+                "Common County Name": "",
+                "HPSA Address": "8540 ALONDRA BLVD, Suite B 2",
+                "HPSA City": "Saint Ignatius",
+                "HPSA Postal Code": "00001-1255",
+            },
+        ),
+        comp("1000000004", "99004", **{**shared, **renamed}),
+        comp("1000000004", "99005", **renamed),
+        # A real change: the facility's address is gone and its state is unknown.
+        comp(
+            "1000000005",
+            "99006",
+            **{
+                **facility,
+                "HPSA Address": "",
+                "HPSA City": "",
+                "HPSA Postal Code": "",
+                "Primary State Abbreviation": "XX",
+            },
+        ),
+    ]
+    sites1 = [
+        site_row(
+            **{
+                "Health Center Service Delivery Site Location Setting Description": "School",
+                "Health Center Location Type Description": "Mobile Van",
+                "Site Address": "1532 San Bernardino Ave, Ste B7",
+            }
+        ),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000002",
+                "Health Center Type Description": "Administrative",
+            }
+        ),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000003",
+                "Health Center Type Description": "Administrative/Service Delivery Site",
+                "Health Center Service Delivery Site Location Setting Description": (
+                    "All Other Clinic Types"
+                ),
+            }
+        ),
+    ]
+    sites2 = [
+        site_row(
+            **{
+                "Health Center Type Description": "Service Site",
+                "Health Center Service Delivery Site Location Setting Description": (
+                    "Co-located with School"
+                ),
+                "Health Center Location Type Description": "Mobile",
+                "Site Address": "1532 San Bernardino Ave, Suite B7",
+                "Site Postal Code": "00001-0002",
+            }
+        ),
+        site_row(
+            **{
+                "BPHC Assigned Number": "BPS-H80-000003",
+                "Health Center Type Description": "Service Site",
+                "Health Center Service Delivery Site Location Setting Description": "Freestanding",
+            }
+        ),
+    ]
+    _, mua, _ = day_one()
+    write_day(tmp_path, DAY1, pc=pc1, mua=mua, sites=sites1 + _steady_sites())
+    assert run(tmp_path, "snapshot") == 0
+    write_day(tmp_path, DAY2, pc=pc2, mua=mua, sites=sites2 + _steady_sites())
+    assert run(tmp_path, "snapshot") == 0
+    rows = read_csv(tmp_path / "data" / "areas" / "changes.csv")
+    gone = [r for r in rows if r["file"] == "sites"]
+    assert [(r["key"], r["kind"]) for r in gone] == [
+        ("BPS-H80-000002", "site kind no longer listed by HRSA")
+    ]
+    rows = [r for r in rows if r["file"] != "sites"]
+    assert {r["key"] for r in rows} == {"PC/1000000005"}
+    assert {r["field"] for r in rows} == {
+        "address",
+        "city",
+        "postal_code",
+        "primary_state",
+    }
+    # The snapshot keeps HRSA's new wording as published.
+    new = snapshot.load(tmp_path / "snapshots" / "areas" / "latest")
+    assert {r["designation_type"] for r in new.hpsa if r["id"] == "1000000001"} == {
+        "HPSA Geographic"
+    }
+    assert {r["site_role"] for r in new.sites if "Steady" not in r["site_name"]} == {"Service Site"}
+
+
+def test_a_site_of_a_role_that_is_still_published_is_reported_when_it_goes(
+    tmp_path: Path,
+) -> None:
+    admin = {"Health Center Type Description": "Administrative"}
+    sites1 = [site_row(), site_row(**{"BPHC Assigned Number": "BPS-H80-000002", **admin})]
+    sites2 = [site_row(**admin)]
+    pc, mua, _ = day_one()
+    write_day(tmp_path, DAY1, pc=pc, mua=mua, sites=sites1 + _steady_sites())
+    assert run(tmp_path, "snapshot") == 0
+    write_day(tmp_path, DAY2, pc=pc, mua=mua, sites=sites2 + _steady_sites())
+    assert run(tmp_path, "snapshot") == 0
+    rows = read_csv(tmp_path / "data" / "areas" / "changes.csv")
+    gone = [r["key"] for r in rows if r["kind"] == "site no longer listed"]
+    assert gone == ["BPS-H80-000002"]
+
+
+def test_street_and_zip_styles_are_compared_as_one() -> None:
+    assert vocabulary.street("1111 N China Lake Blvd, #190") == vocabulary.street(
+        "1111 N China Lake Blvd STE 190"
+    )
+    assert vocabulary.street("1129 W Fourth St") == vocabulary.street("1129 W 4th Street")
+    assert vocabulary.street("1401 Dekalb Pike") != vocabulary.street("1401 Dekalb St")
+    assert vocabulary.same("postal_code", "49801-3650", "49801-3639")
+    assert not vocabulary.same("postal_code", "49801", "")
+    assert not vocabulary.same("designation_type", "HPSA Geographic", "Geographic HPSA")
+    assert not vocabulary.same("site_role", "Administrative", "Service Site")
+
+
+def test_an_address_written_differently_is_told_from_one_that_changed() -> None:
+    def site(address: str, city: str = "Sacramento", postal: str = "95825-2231") -> dict[str, str]:
+        return {"address": address, "city": city, "state": "CA", "postal_code": postal}
+
+    written = [
+        ("1442 Ethan Way", "1442 Ethan Way, Suite 100"),
+        ("100 N 3rd St FL 2", "100 N 3rd St"),
+        ("2065 NE Tucson Way, Apt 120", "2065 NE Tucson Way, Apartment 120"),
+        ("2365 Springs Road Northeast", "2365 Springs Rd NE"),
+        ("1500 N Mt Olive St", "1500 N Mount Olive St"),
+    ]
+    for before, after in written:
+        assert vocabulary.same_building(site(before), site(after, postal="95825-2232")), before
+    changed = [
+        ("200 Horizon Cir", "200 Horizon Way"),
+        ("100 E School Dr", "100 W School Dr"),
+        ("", "15 Reed Dr"),
+        ("2666 West Ln STE 700", ""),
+    ]
+    for before, after in changed:
+        assert not vocabulary.same_building(site(before), site(after)), before
+    assert not vocabulary.same_building(site("1 Main St"), site("1 Main St", postal="95826"))
+    assert not vocabulary.same_building(site("1 Main St"), site("1 Main St", city="Davis"))
+
+
+def _lost_state(ident: str, area: str) -> dict[str, str]:
+    """A facility designation whose address, and so every state column, HRSA no longer gives."""
+    return comp(
+        ident,
+        area,
+        "",
+        **{"Primary State Abbreviation": "XX", "State Abbreviation": "XX"},
+    )
+
+
+def test_a_designation_with_no_state_is_counted_as_hrsa_files_it(tmp_path: Path) -> None:
+    pc1 = [
+        comp("1000000001", "99001"),
+        comp(
+            "1000000002",
+            "99002",
+            "Beta County, YY",
+            **{"Primary State Abbreviation": "YY", "State Abbreviation": "YY"},
+        ),
+    ]
+    pc2 = [
+        _lost_state("1000000001", "99001"),
+        comp(
+            "1000000002",
+            "99002",
+            "Beta County, YY",
+            **{"Primary State Abbreviation": "YY", "State Abbreviation": "YY"},
+        ),
+        _lost_state("1000000003", "99003"),
+    ]
+    _, mua, sites = day_one()
+    write_day(tmp_path, DAY1, pc=pc1, mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 0
+    write_day(tmp_path, DAY2, pc=pc2, mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 0
+    snap = snapshot.load(tmp_path / "snapshots" / "areas" / "latest")
+    # The snapshot keeps HRSA's XX; snapshot.json keeps the state the earlier copy gave it.
+    assert {r["key"]: r["primary_state"] for r in snap.hpsa}["PC/1000000001"] == "XX"
+    assert snapshot.last_states(snap) == {"PC/1000000001": {"state": "ZZ", "last_published": DAY1}}
+    assert run(tmp_path, "build") == 0
+    data = tmp_path / "data" / "areas"
+    zz = json.loads((data / "states" / "ZZ.json").read_text())
+    xx = json.loads((data / "states" / "XX.json").read_text())
+    pc = "hpsa-pc"
+    # Both are counted under XX, as HRSA's file has them, and neither in ZZ.
+    assert zz["counts"]["designations"][pc]["Designated"]["designations"] == 0
+    assert xx["counts"]["designations"][pc]["Designated"]["designations"] == 2
+    index = json.loads((data / "index.json").read_text())
+    assert index["national_counts"]["designations"][pc]["Designated"]["designations"] == 3
+    # Neither is withdrawn or no longer listed; the change says what HRSA published, under XX.
+    assert not [r for r in zz["changes"] if r["key"] == "PC/1000000001"]
+    moved = [r for r in xx["changes"] if r["key"] == "PC/1000000001"]
+    assert ("primary_state", "ZZ", "XX") in {(r["field"], r["before"], r["after"]) for r in moved}
+    assert {r["kind"] for r in moved} == {"field changed"}
+    # The last state given is a column of its own: ZZ's file lists the one it last held, and
+    # XX's file lists both, the one never given a state with an empty last state.
+    assert zz["no_state_given_columns"] == list(build.NO_STATE_COLUMNS)
+    assert [
+        (r["key"], r["last_state_given"], r["last_state_given_in_copy_of"])
+        for r in zz["no_state_given"]
+    ] == [("PC/1000000001", "ZZ", DAY1)]
+    assert {r["key"]: r["last_state_given"] for r in xx["no_state_given"]} == {
+        "PC/1000000001": "ZZ",
+        "PC/1000000003": "",
+    }
+    assert run(tmp_path, "check") == 0
+    # A month later it is still without a state: the last state given and its day stay.
+    day3 = "2026-01-03"
+    write_day(tmp_path, day3, pc=pc2, mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 0
+    later = snapshot.load(tmp_path / "snapshots" / "areas" / "latest")
+    assert snapshot.last_states(later)["PC/1000000001"] == {
+        "state": "ZZ",
+        "last_published": DAY1,
+    }
+    # Running again on the same download changes nothing.
+    before = tree_bytes(tmp_path)
+    assert run(tmp_path, "snapshot", "--day", day3) == 0
+    assert tree_bytes(tmp_path) == before
+
+
+def test_a_state_comes_back_when_hrsa_gives_it_again(tmp_path: Path) -> None:
+    _, mua, sites = day_one()
+    write_day(tmp_path, DAY1, pc=[comp("1000000001", "99001")], mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 0
+    write_day(tmp_path, DAY2, pc=[_lost_state("1000000001", "99001")], mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 0
+    write_day(tmp_path, "2026-01-03", pc=[comp("1000000001", "99001")], mua=mua, sites=sites)
+    assert run(tmp_path, "snapshot") == 0
+    snap = snapshot.load(tmp_path / "snapshots" / "areas" / "latest")
+    assert snapshot.last_states(snap) == {}
 
 
 # ---- the day-one tables ---------------------------------------------------------------------
@@ -559,15 +878,19 @@ def test_one_file_per_state_holds_everything_for_that_state(tmp_path: Path) -> N
     zz = json.loads((data / "states" / "ZZ.json").read_text())
     assert zz["state"] == "ZZ"
     assert zz["counts"]["designations"]["hpsa-pc"]["Withdrawn"]["designations"] == 1
-    assert {r["kind"] for r in zz["changes"]} == set(changes.KINDS)
-    assert len(zz["changes"]) == len(read_csv(data / "changes.csv"))
+    # A site whose address HRSA no longer gives has no state in its file (XX), and its change is
+    # filed there, as the file has it.
+    xx = json.loads((data / "states" / "XX.json").read_text())
+    assert {r["kind"] for r in xx["changes"]} == {"address no longer given"}
+    assert {r["kind"] for r in zz["changes"]} == set(changes.KINDS) - {"address no longer given"}
+    assert len(zz["changes"]) + len(xx["changes"]) == len(read_csv(data / "changes.csv"))
     assert zz["recent_columns"] == list(build.RECENT_COLUMNS)
     index = json.loads((data / "index.json").read_text())
     assert index["snapshot_day"] == DAY2
-    assert index["states"] == ["ZZ"]
+    assert index["states"] == ["XX", "ZZ"]
     assert index["file_bytes"]["changes.csv"] == (data / "changes.csv").stat().st_size
     assert index["file_bytes"]["states/ZZ.json"] == (data / "states" / "ZZ.json").stat().st_size
-    assert index["change_rows_so_far"] == len(zz["changes"])
+    assert index["change_rows_so_far"] == len(zz["changes"]) + len(xx["changes"])
 
 
 def test_the_tables_do_not_depend_on_the_clock(tmp_path: Path) -> None:
@@ -634,5 +957,5 @@ def test_changes_command_compares_two_folders(
     assert run(tmp_path, "changes", str(tmp_path / "one"), str(tmp_path / "two")) == 0
     out = capsys.readouterr().out
     assert "hpsa: withdrawn: 1" in out
-    assert "sites: site moved: 1" in out
+    assert "sites: address changed: 1" in out
     assert "(555)" not in out

@@ -4,6 +4,13 @@ Each change is one row: ``from_day, to_day, file, key, state, name, kind, field,
 after``. A row says what changed and never why. The kinds are fixed strings (see ``KINDS``).
 The rows are appended to ``data/areas/changes.csv`` by the ``snapshot`` command, before the
 newer snapshot replaces ``latest``.
+
+A value that HRSA only wrote differently (a renamed label, an address in another style, a ZIP+4
+suffix) is not a change; ``vocabulary.same`` decides that.
+
+A site that is missing from a newer file was not closed as far as the file says: the only sign of
+a closure is ``site status changed``. A missing site is ``site no longer listed``, or, when HRSA
+stopped publishing every site of its kind (role), ``site kind no longer listed by HRSA``.
 """
 
 from __future__ import annotations
@@ -12,7 +19,7 @@ from collections import Counter
 from collections.abc import Iterable
 from pathlib import Path
 
-from healthcenters.areas import fields
+from healthcenters.areas import fields, vocabulary
 from healthcenters.areas.snapshot import Snapshot
 from healthcenters.common import csv_bytes, read_csv, write_if_changed
 
@@ -32,8 +39,12 @@ DESIGNATION_KINDS = (
 SITE_KINDS = (
     "site added",
     "site no longer listed",
+    "site kind no longer listed by HRSA",
     "site status changed",
-    "site moved",
+    "address added",
+    "address no longer given",
+    "address written differently",
+    "address changed",
     "field changed",
 )
 KINDS = (*DESIGNATION_KINDS, *SITE_KINDS[:-1])
@@ -54,30 +65,46 @@ def _pair_moved_keys(old: dict[str, Row], new: dict[str, Row]) -> dict[str, str]
     """Match designations whose key changed because HRSA reused an ID for another designation.
 
     When an ID gains a second designation, the first one's key gains a ``~date~type`` suffix.
-    The two are the same designation if the ID, the discipline, the designation date and the
-    type are the same, and each of them is the only such one on its side.
+    The same happens when HRSA renames the type, which is part of the suffix. The two are the
+    same designation if the ID, the discipline and the designation date are the same, the types
+    are the same or one is HRSA's new name for the other, and each of them is the only such one
+    on its side.
     """
 
-    def token(row: Row) -> tuple[str, str, str, str]:
-        return (
-            row["id"],
-            row.get("discipline", ""),
-            row["designation_date_iso"],
-            row["designation_type"],
+    def token(row: Row) -> tuple[str, str, str]:
+        return (row["id"], row.get("discipline", ""), row["designation_date_iso"])
+
+    def kin(old_key: str, new_key: str) -> bool:
+        return vocabulary.same(
+            "designation_type", old[old_key]["designation_type"], new[new_key]["designation_type"]
         )
 
-    gone = {k: token(old[k]) for k in old.keys() - new.keys()}
-    came = {k: token(new[k]) for k in new.keys() - old.keys()}
-    gone_n = Counter(gone.values())
-    came_n = Counter(came.values())
-    by_token = {v: k for k, v in came.items() if came_n[v] == 1}
-    return {k: by_token[v] for k, v in gone.items() if gone_n[v] == 1 and v in by_token}
+    gone: dict[tuple[str, str, str], list[str]] = {}
+    came: dict[tuple[str, str, str], list[str]] = {}
+    for k in sorted(old.keys() - new.keys()):
+        gone.setdefault(token(old[k]), []).append(k)
+    for k in sorted(new.keys() - old.keys()):
+        came.setdefault(token(new[k]), []).append(k)
+    pairs: dict[str, str] = {}
+    for tok, old_keys in gone.items():
+        for old_key in old_keys:
+            matches = [k for k in came.get(tok, []) if kin(old_key, k)]
+            if len(matches) != 1:
+                continue
+            back = [k for k in old_keys if kin(k, matches[0])]
+            if back == [old_key]:
+                pairs[old_key] = matches[0]
+    return pairs
 
 
 def designation_changes(
     file: str, old_rows: list[Row], new_rows: list[Row], frm: str, to: str
 ) -> list[list[str]]:
-    """Compare two lists of designations (``hpsa`` or ``mua``)."""
+    """Compare two lists of designations (``hpsa`` or ``mua``).
+
+    A change row is filed under the state HRSA's newer file gives the designation (``XX`` where it
+    gives none), or under the older file's state for a designation no longer listed.
+    """
     old = {r["key"]: r for r in old_rows}
     new = {r["key"]: r for r in new_rows}
     moved = _pair_moved_keys(old, new)
@@ -97,7 +124,7 @@ def designation_changes(
         before, after = old[old_key], new[new_key]
         columns = [c for c in after if not _skip(c) and c in before]
         for column in columns:
-            if before[column] == after[column] or column in AREA_FIELDS:
+            if column in AREA_FIELDS or vocabulary.same(column, before[column], after[column]):
                 continue
             if column == "status":
                 kind = {
@@ -137,21 +164,44 @@ def site_changes(old_rows: list[Row], new_rows: list[Row], frm: str, to: str) ->
 
     for key in sorted(new.keys() - old.keys()):
         emit(new[key], "site added", "site_status", "", new[key]["site_status"])
+    roles_now = {r["site_role"] for r in new_rows}
     for key in sorted(old.keys() - new.keys()):
+        role = old[key]["site_role"]
+        if role in vocabulary.RETIRED_SITE_ROLES and role not in roles_now:
+            emit(old[key], "site kind no longer listed by HRSA", "site_role", role, "")
+            continue
         emit(old[key], "site no longer listed", "site_status", old[key]["site_status"], "")
     for key in sorted(old.keys() & new.keys()):
         before, after = old[key], new[key]
-        moved = any(before[c] != after[c] for c in ADDRESS_FIELDS)
-        if moved:
-            emit(after, "site moved", "address", _address(before), _address(after))
+        if not all(vocabulary.same(c, before[c], after[c]) for c in ADDRESS_FIELDS):
+            emit(after, _address_kind(before, after), "address", _address(before), _address(after))
         for column in after:
-            if _skip(column) or before[column] == after[column]:
+            if _skip(column) or vocabulary.same(column, before[column], after[column]):
                 continue
             if column in ADDRESS_FIELDS:
                 continue
             kind = "site status changed" if column == "site_status" else "field changed"
             emit(after, kind, column, before[column], after[column])
     return out
+
+
+def _address_kind(before: Row, after: Row) -> str:
+    """Name the change of a site's address. The file does not say why, so no kind says a site moved.
+
+    An address that HRSA's file gives where it gave none (no street, city or postal code) is
+    ``address added``; one it no longer gives is ``address no longer given``.
+    """
+    if _no_address(before):
+        return "address added"
+    if _no_address(after):
+        return "address no longer given"
+    if vocabulary.same_building(before, after):
+        return "address written differently"
+    return "address changed"
+
+
+def _no_address(row: Row) -> bool:
+    return not any(row[c].strip() for c in ("address", "city", "postal_code"))
 
 
 def _address(row: Row) -> str:

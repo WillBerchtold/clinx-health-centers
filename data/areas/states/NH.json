@@ -1,5 +1,282 @@
 {
-  "changes": [],
+  "changes": [
+    {
+      "after": "1 Success Rd",
+      "before": "Success Loop Rd",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6338488975",
+      "kind": "field changed",
+      "name": "FCI - Berlin",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "12/30/2013",
+      "before": "02/22/2019",
+      "field": "designation_date_as_published",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6338488975",
+      "kind": "field changed",
+      "name": "FCI - Berlin",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Unknown=1",
+      "before": "Rural=1",
+      "field": "rural_status_components",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6339993304",
+      "kind": "field changed",
+      "name": "State Correctional Institution - Laconia",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Unknown=1",
+      "before": "Rural=1",
+      "field": "rural_status_components",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6339993309",
+      "kind": "field changed",
+      "name": "North New Hampshire State Correctional Facility",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Strafford County, NH",
+      "before": "Not Determined",
+      "field": "counties",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6339993318",
+      "kind": "field changed",
+      "name": "GREATER SEACOAST COMMUNITY HEALTH",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Non-Rural=1",
+      "before": "Unknown=1",
+      "field": "rural_status_components",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6339993318",
+      "kind": "field changed",
+      "name": "GREATER SEACOAST COMMUNITY HEALTH",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Alexandria",
+      "before": "Bristol",
+      "field": "city",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/633999332B",
+      "kind": "field changed",
+      "name": "Mid-State Health Center-Bristol",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "1 Success Rd",
+      "before": "Success Loop Rd",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7338216616",
+      "kind": "field changed",
+      "name": "FCI - Berlin",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "12/30/2013",
+      "before": "02/22/2019",
+      "field": "designation_date_as_published",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7338216616",
+      "kind": "field changed",
+      "name": "FCI - Berlin",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Strafford County, NH",
+      "before": "Not Determined",
+      "field": "counties",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7339993313",
+      "kind": "field changed",
+      "name": "GREATER SEACOAST COMMUNITY HEALTH",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Non-Rural=1",
+      "before": "Unknown=1",
+      "field": "rural_status_components",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7339993313",
+      "kind": "field changed",
+      "name": "GREATER SEACOAST COMMUNITY HEALTH",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Alexandria",
+      "before": "Bristol",
+      "field": "city",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7339993325",
+      "kind": "field changed",
+      "name": "Mid-State Health Center-Bristol",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "631.0",
+      "before": "630.0",
+      "field": "designation_population",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "PC/1333501640",
+      "kind": "field changed",
+      "name": "Northern New Hampshire State Correctional Facility",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-000138",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "Lamprey Health Care - Administration II",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-001019",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "City of Manchester - Public Health Department- HCH Program",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-005139",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "HCH Program at CMC Community Health Services Division",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-006314",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "FAMILIES IN TRANSITION-FIT",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-017687",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "ACHS - Littleton II",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-027071",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "Harbor Homes, Inc. Headquarters",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "201 Jack Lovering Dr, Manchester, NH 03109-4922",
+      "before": "201 Jack Lovering Dr RM 261, Manchester, NH 03109-4922",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-031612",
+      "kind": "address written differently",
+      "name": "Amoskeag Health at McLaughlin Middle School",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Active",
+      "before": "",
+      "field": "site_status",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-032895",
+      "kind": "site added",
+      "name": "1269 Cafe",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Active",
+      "before": "",
+      "field": "site_status",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-042992",
+      "kind": "site added",
+      "name": "Spaulding High School",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Active",
+      "before": "",
+      "field": "site_status",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-042993",
+      "kind": "site added",
+      "name": "Rochester Middle School",
+      "state": "NH",
+      "to_day": "2026-12-17"
+    }
+  ],
   "changes_columns": [
     "from_day",
     "to_day",
@@ -13,7 +290,7 @@
     "after"
   ],
   "counts": {
-    "change_rows": 0,
+    "change_rows": 23,
     "designations": {
       "hpsa-dh": {
         "Designated": {
@@ -97,14 +374,27 @@
       }
     },
     "sites": {
-      "Active": 75
+      "Active": 72
     },
     "sites_added_to_scope_in_window": 4,
     "sites_not_active": 0
   },
+  "no_state_given": [],
+  "no_state_given_columns": [
+    "file",
+    "discipline",
+    "key",
+    "id",
+    "name",
+    "designation_type",
+    "status",
+    "score",
+    "last_state_given",
+    "last_state_given_in_copy_of"
+  ],
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. A designation HRSA's file gives no state is counted under XX, as the file has it. 'no_state_given' lists those designations; 'last_state_given' is the state an earlier copy gave one under the same ID, and 'last_state_given_in_copy_of' the day of that copy. A state file lists the designations whose last state given is that state; they are not in its counts.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },
@@ -147,7 +437,7 @@
       "counties": "Belknap County, NH;Carroll County, NH;Grafton County, NH;Merrimack County, NH",
       "designation_date_as_published": "02/02/2022",
       "designation_date_iso": "2022-02-02",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "file": "hpsa",
       "id": "7338168562",
@@ -198,7 +488,7 @@
       "counties": "Cheshire County, NH;Hillsborough County, NH;Merrimack County, NH;Sullivan County, NH",
       "designation_date_as_published": "02/20/2007",
       "designation_date_iso": "2007-02-20",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1334217517",
@@ -232,7 +522,7 @@
       "counties": "Belknap County, NH;Carroll County, NH;Strafford County, NH",
       "designation_date_as_published": "09/08/2021",
       "designation_date_iso": "2021-09-08",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1336859647",
@@ -667,6 +957,36 @@
   ],
   "sites_recent": [
     {
+      "added_to_scope_as_published": "10/13/2026",
+      "added_to_scope_iso": "2026-10-13",
+      "address": "130 Wakefield St",
+      "city": "Rochester",
+      "county": "Strafford County",
+      "health_center_name": "GREATER SEACOAST COMMUNITY HEALTH",
+      "health_center_number": "H80CS04210",
+      "key": "BPS-H80-042992",
+      "postal_code": "03867-1399",
+      "reason": "added to scope in the last 365 days",
+      "site_name": "Spaulding High School",
+      "site_status": "Active",
+      "state": "NH"
+    },
+    {
+      "added_to_scope_as_published": "10/13/2026",
+      "added_to_scope_iso": "2026-10-13",
+      "address": "47 Brock St",
+      "city": "Rochester",
+      "county": "Strafford County",
+      "health_center_name": "GREATER SEACOAST COMMUNITY HEALTH",
+      "health_center_number": "H80CS04210",
+      "key": "BPS-H80-042993",
+      "postal_code": "03867-4436",
+      "reason": "added to scope in the last 365 days",
+      "site_name": "Rochester Middle School",
+      "site_status": "Active",
+      "state": "NH"
+    },
+    {
       "added_to_scope_as_published": "06/18/2026",
       "added_to_scope_iso": "2026-06-18",
       "address": "306 Kimball St",
@@ -695,36 +1015,6 @@
       "site_name": "Mobile Van 1",
       "site_status": "Active",
       "state": "NH"
-    },
-    {
-      "added_to_scope_as_published": "12/01/2025",
-      "added_to_scope_iso": "2025-12-01",
-      "address": "37 Blanchard St",
-      "city": "Nashua",
-      "county": "Hillsborough County",
-      "health_center_name": "HARBOR HOMES, INC.",
-      "health_center_number": "H80CS12867",
-      "key": "BPS-H80-040976",
-      "postal_code": "03060-4396",
-      "reason": "added to scope in the last 365 days",
-      "site_name": "Fairgrounds Elementary School",
-      "site_status": "Active",
-      "state": "NH"
-    },
-    {
-      "added_to_scope_as_published": "12/01/2025",
-      "added_to_scope_iso": "2025-12-01",
-      "address": "56 Mont Vernon St",
-      "city": "Milford",
-      "county": "Hillsborough County",
-      "health_center_name": "HARBOR HOMES, INC.",
-      "health_center_number": "H80CS12867",
-      "key": "BPS-H80-040977",
-      "postal_code": "03055-4116",
-      "reason": "added to scope in the last 365 days",
-      "site_name": "Boys and Girls Club of Souhegan Valley",
-      "site_status": "Active",
-      "state": "NH"
     }
   ],
   "sites_recent_columns": [
@@ -742,8 +1032,8 @@
     "postal_code",
     "county"
   ],
-  "snapshot_day": "2026-11-16",
+  "snapshot_day": "2026-12-17",
   "state": "NH",
-  "window_end": "2026-11-16",
-  "window_start": "2025-11-16"
+  "window_end": "2026-12-17",
+  "window_start": "2025-12-17"
 }

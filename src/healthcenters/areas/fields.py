@@ -35,6 +35,8 @@ STATUS_PROPOSED = "Proposed For Withdrawal"
 STATUS_WITHDRAWN = "Withdrawn"
 DESIGNATION_STATUSES = (STATUS_DESIGNATED, STATUS_PROPOSED, STATUS_WITHDRAWN)
 SITE_ACTIVE = "Active"
+# The code HRSA writes where a row names no state.
+NO_STATE = "XX"
 
 UNNAMED_COLUMN = "(unnamed trailing column)"
 

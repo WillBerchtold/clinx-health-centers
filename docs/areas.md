@@ -14,7 +14,8 @@ HRSA publishes all five files at `https://data.hrsa.gov/DataDownload/DD_Files/` 
 them daily. The repository's source list records "Usage limitations: None" for each, as HRSA
 lists them on its data download page. Each download is saved under `raw/areas/<day>/` (kept out
 of git) and recorded in `sources/manifest.csv` with its address, the time it was retrieved, its
-size and its SHA-256.
+size and its SHA-256. The five files of 17 December 2026 were saved from HRSA's data download page in a
+browser, because HRSA refused the downloader that day; their manifest rows give the time each file was saved.
 
 | File | What it is |
 | --- | --- |
@@ -227,14 +228,46 @@ Kinds for designations (`hpsa`, `mua`):
 | `area redrawn` | The component count or fingerprint changed (the `before` and `after` show both) |
 | `field changed` | Any other kept column changed, one row for each column |
 
-Kinds for sites: `site added`, `site no longer listed`, `site status changed`, `site moved` (the
-street address, city, state or postal code changed; the two addresses are written out in
-`before` and `after`) and `field changed`.
+Kinds for sites: `site added`, `site no longer listed`, `site kind no longer listed by HRSA`,
+`site status changed`, `address added`, `address no longer given`, `address written
+differently`, `address changed` and `field changed`. When the street address, city, state or
+postal code changed, the two addresses are written out in `before` and `after`. The change is
+`address added` when HRSA's file gives an address where the copy before gave none (no street,
+city or postal code), and `address no longer given` the other way round. It is `address written
+differently` when the two agree once the unit part (suite, apartment, room, floor, building) is
+left out and both are written in one style, with the same city, state and five-digit ZIP Code;
+otherwise it is `address changed`. HRSA's file does not say why an address changed, so no kind
+says that a site moved.
 
 A change of status also changes dates in HRSA's file, and those appear as `field changed` rows
 beside the status row. ISO date columns are not compared on their own because they only restate
 the published date. If an area is redrawn, its `counties`, `states` and component summaries can
 also appear as `field changed`.
+
+A value HRSA only wrote another way is not a change (`src/healthcenters/areas/vocabulary.py`):
+a label HRSA renamed under the same code (in December 2026, "Geographic HPSA" became "HPSA
+Geographic", "Service Delivery Site" became "Service Site", "Mobile Van" became "Mobile", and the
+site file moved to a new list of location settings), a street address in another style
+(capitals, "Suite" or "STE", "Mount" or "Mt", "#", punctuation), a ZIP+4 suffix, and a county given as "Not
+Determined" instead of left blank. Each rename is written out by hand after checking HRSA's code
+column. The snapshot keeps HRSA's values as published, so the tables use HRSA's current wording.
+
+A site missing from a newer file was not closed as far as the file says; the only sign of a
+closure is `site status changed`. A missing site is `site no longer listed`, or `site kind no
+longer listed by HRSA` when HRSA stopped publishing every site of its kind. HRSA's file of 17
+December 2026 no longer lists administrative-only sites; its file of 16 November 2026 did.
+
+A designation that HRSA's file gives no state (`XX`) is counted under `XX`, as the file has it,
+and never in an earlier state. HRSA's file of 17 December 2026 dropped the address of 293 facility
+designations that its file of 16 November 2026 placed in a state, and with it every state column
+of their rows; no other column of the file names the state. The two digits after the discipline
+digit of a ten-character HPSA ID are a state FIPS code, but on the 16 November 2026 file that
+reproduces the known state for 41,433 of 41,447 designations, not all, so it is not used.
+`snapshot.json` keeps, as a fact about the earlier copy, the state that copy gave each of them
+under the same ID (`last_states_given`, with the day of the copy). The state files list them
+under `no_state_given`, with that state in the column `last_state_given`: the file of `XX` lists
+every designation with no state, and a state's file those whose last state given is that state,
+which are not in its counts. Their change rows are filed under `XX`.
 
 ## The day-one tables: `data/areas/`
 
@@ -315,7 +348,10 @@ For each state code (60 appear, including `XX`):
 
 A state file also holds the rows of `recent`, `proposed`, `sites_recent` and `changes` for the
 state, each with its columns listed beside it (`recent_columns`, and so on). A state's recent,
-proposed and site rows are those whose `state` column is that state.
+proposed and site rows are those whose `state` column is that state. `no_state_given` lists
+designations HRSA's file gives no state (`file`, `discipline`, `key`, `id`, `name`,
+`designation_type`, `status`, `score`, `last_state_given`, `last_state_given_in_copy_of`): every
+one in the file of `XX`, and in a state's file those whose last state given is that state.
 
 ### `index.json`
 

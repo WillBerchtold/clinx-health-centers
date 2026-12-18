@@ -1,5 +1,162 @@
 {
-  "changes": [],
+  "changes": [
+    {
+      "after": "Goshen County, WY",
+      "before": "Not Determined",
+      "field": "counties",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6564171614",
+      "kind": "field changed",
+      "name": "Wyoming Medium Correctional Institution",
+      "state": "WY",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "1279.0",
+      "before": "1278.0",
+      "field": "designation_population",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6564171614",
+      "kind": "field changed",
+      "name": "Wyoming Medium Correctional Institution",
+      "state": "WY",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Rural=1",
+      "before": "Unknown=1",
+      "field": "rural_status_components",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6564171614",
+      "kind": "field changed",
+      "name": "Wyoming Medium Correctional Institution",
+      "state": "WY",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "511 N 12 St",
+      "before": "511 N 12th St E",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6565177533",
+      "kind": "field changed",
+      "name": "WIND RIVER CARES - RIVERTON",
+      "state": "WY",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "107 N Main St",
+      "before": "107 S Main St",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6566585380",
+      "kind": "field changed",
+      "name": "BRIDGER VALLEY MEDICAL GROUP",
+      "state": "WY",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "PO BOX 786",
+      "before": "925 W Birch St",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6569995601",
+      "kind": "field changed",
+      "name": "GLENROCK HEALTH CENTER",
+      "state": "WY",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "511 N 12 St",
+      "before": "511 N 12th St E",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7561051872",
+      "kind": "field changed",
+      "name": "WIND RIVER CARES - RIVERTON",
+      "state": "WY",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Goshen County, WY",
+      "before": "Not Determined",
+      "field": "counties",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7562839591",
+      "kind": "field changed",
+      "name": "Wyoming Medium Correctional Institution",
+      "state": "WY",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "1279.0",
+      "before": "1278.0",
+      "field": "designation_population",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7562839591",
+      "kind": "field changed",
+      "name": "Wyoming Medium Correctional Institution",
+      "state": "WY",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Rural=1",
+      "before": "Unknown=1",
+      "field": "rural_status_components",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7562839591",
+      "kind": "field changed",
+      "name": "Wyoming Medium Correctional Institution",
+      "state": "WY",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "PO BOX 786",
+      "before": "925 W Birch St",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7566749808",
+      "kind": "field changed",
+      "name": "GLENROCK HEALTH CENTER",
+      "state": "WY",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "107 N Main St",
+      "before": "107 S Main St",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7566989518",
+      "kind": "field changed",
+      "name": "BRIDGER VALLEY MEDICAL GROUP",
+      "state": "WY",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-035683",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "Community Action Partnership of Natrona County",
+      "state": "WY",
+      "to_day": "2026-12-17"
+    }
+  ],
   "changes_columns": [
     "from_day",
     "to_day",
@@ -13,7 +170,7 @@
     "after"
   ],
   "counts": {
-    "change_rows": 0,
+    "change_rows": 13,
     "designations": {
       "hpsa-dh": {
         "Designated": {
@@ -76,19 +233,19 @@
     "designations_with_components_in_other_states": 0,
     "recent_events": {
       "hpsa-dh": {
-        "designated": 2,
-        "updated": 4,
-        "withdrawn": 2
+        "designated": 1,
+        "updated": 2,
+        "withdrawn": 1
       },
       "hpsa-mh": {
-        "designated": 1,
-        "updated": 5,
-        "withdrawn": 4
+        "designated": 0,
+        "updated": 3,
+        "withdrawn": 3
       },
       "hpsa-pc": {
-        "designated": 5,
-        "updated": 17,
-        "withdrawn": 1
+        "designated": 4,
+        "updated": 15,
+        "withdrawn": 0
       },
       "mua": {
         "designated": 0,
@@ -97,14 +254,27 @@
       }
     },
     "sites": {
-      "Active": 24
+      "Active": 23
     },
     "sites_added_to_scope_in_window": 0,
     "sites_not_active": 0
   },
+  "no_state_given": [],
+  "no_state_given_columns": [
+    "file",
+    "discipline",
+    "key",
+    "id",
+    "name",
+    "designation_type",
+    "status",
+    "score",
+    "last_state_given",
+    "last_state_given_in_copy_of"
+  ],
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. A designation HRSA's file gives no state is counted under XX, as the file has it. 'no_state_given' lists those designations; 'last_state_given' is the state an earlier copy gave one under the same ID, and 'last_state_given_in_copy_of' the day of that copy. A state file lists the designations whose last state given is that state; they are not in its counts.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },
@@ -113,7 +283,7 @@
       "counties": "Natrona County, WY",
       "designation_date_as_published": "12/09/2015",
       "designation_date_iso": "2015-12-09",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "DH",
       "file": "hpsa",
       "id": "6569912819",
@@ -147,7 +317,7 @@
       "counties": "Laramie County, WY",
       "designation_date_as_published": "05/01/1995",
       "designation_date_iso": "1995-05-01",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1563118211",
@@ -181,7 +351,7 @@
       "counties": "Sheridan County, WY",
       "designation_date_as_published": "11/18/2010",
       "designation_date_iso": "2010-11-18",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1564436920",
@@ -198,7 +368,7 @@
       "counties": "Converse County, WY",
       "designation_date_as_published": "03/12/2014",
       "designation_date_iso": "2014-03-12",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1564705202",
@@ -215,7 +385,7 @@
       "counties": "Campbell County, WY",
       "designation_date_as_published": "01/05/1981",
       "designation_date_iso": "1981-01-05",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1566007984",
@@ -232,7 +402,7 @@
       "counties": "Uinta County, WY",
       "designation_date_as_published": "01/15/2009",
       "designation_date_iso": "2009-01-15",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1568444714",
@@ -394,7 +564,7 @@
     },
     {
       "counties": "Sheridan County, WY",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "DH",
       "event": "updated",
       "event_date_as_published": "07/01/2026",
@@ -410,7 +580,7 @@
     },
     {
       "counties": "Sheridan County, WY",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "DH",
       "event": "withdrawn",
       "event_date_as_published": "07/01/2026",
@@ -426,7 +596,7 @@
     },
     {
       "counties": "Albany County, WY;Carbon County, WY;Goshen County, WY;Laramie County, WY;Platte County, WY",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "updated",
       "event_date_as_published": "07/01/2026",
@@ -442,7 +612,7 @@
     },
     {
       "counties": "Albany County, WY;Carbon County, WY;Goshen County, WY;Laramie County, WY;Platte County, WY",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "withdrawn",
       "event_date_as_published": "07/01/2026",
@@ -458,7 +628,7 @@
     },
     {
       "counties": "Converse County, WY;Fremont County, WY;Natrona County, WY;Niobrara County, WY",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "updated",
       "event_date_as_published": "07/01/2026",
@@ -474,7 +644,7 @@
     },
     {
       "counties": "Converse County, WY;Fremont County, WY;Natrona County, WY;Niobrara County, WY",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "withdrawn",
       "event_date_as_published": "07/01/2026",
@@ -490,7 +660,7 @@
     },
     {
       "counties": "Campbell County, WY;Crook County, WY;Johnson County, WY;Sheridan County, WY;Weston County, WY",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "updated",
       "event_date_as_published": "07/01/2026",
@@ -506,7 +676,7 @@
     },
     {
       "counties": "Campbell County, WY;Crook County, WY;Johnson County, WY;Sheridan County, WY;Weston County, WY",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "withdrawn",
       "event_date_as_published": "07/01/2026",
@@ -522,7 +692,7 @@
     },
     {
       "counties": "Converse County, WY",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "updated",
       "event_date_as_published": "04/14/2026",
@@ -570,7 +740,7 @@
     },
     {
       "counties": "Converse County, WY",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "designated",
       "event_date_as_published": "04/14/2026",
@@ -586,7 +756,7 @@
     },
     {
       "counties": "Converse County, WY",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "updated",
       "event_date_as_published": "04/14/2026",
@@ -602,7 +772,7 @@
     },
     {
       "counties": "Sheridan County, WY",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "designated",
       "event_date_as_published": "04/07/2026",
@@ -618,7 +788,7 @@
     },
     {
       "counties": "Sheridan County, WY",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "updated",
       "event_date_as_published": "04/07/2026",
@@ -666,7 +836,7 @@
     },
     {
       "counties": "Campbell County, WY",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "designated",
       "event_date_as_published": "02/04/2026",
@@ -682,7 +852,7 @@
     },
     {
       "counties": "Campbell County, WY",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "updated",
       "event_date_as_published": "02/04/2026",
@@ -698,7 +868,7 @@
     },
     {
       "counties": "Park County, WY",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "updated",
       "event_date_as_published": "02/04/2026",
@@ -714,7 +884,7 @@
     },
     {
       "counties": "Natrona County, WY",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "updated",
       "event_date_as_published": "02/04/2026",
@@ -727,198 +897,6 @@
       "state": "WY",
       "states": "WY",
       "status": "Designated"
-    },
-    {
-      "counties": "Big Horn County, WY",
-      "designation_type": "Rural Health Clinic",
-      "discipline": "DH",
-      "event": "designated",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "6563763342",
-      "key": "DH/6563763342",
-      "name": "NORTH BIG HORN HOSPITAL CLINIC",
-      "score": "15",
-      "state": "WY",
-      "states": "WY",
-      "status": "Designated"
-    },
-    {
-      "counties": "Big Horn County, WY",
-      "designation_type": "Rural Health Clinic",
-      "discipline": "DH",
-      "event": "updated",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "6563763342",
-      "key": "DH/6563763342",
-      "name": "NORTH BIG HORN HOSPITAL CLINIC",
-      "score": "15",
-      "state": "WY",
-      "states": "WY",
-      "status": "Designated"
-    },
-    {
-      "counties": "Fremont County, WY",
-      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
-      "discipline": "DH",
-      "event": "updated",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "6565958942",
-      "key": "DH/6565958942",
-      "name": "Fort Washakie Health Center",
-      "score": "19",
-      "state": "WY",
-      "states": "WY",
-      "status": "Withdrawn"
-    },
-    {
-      "counties": "Fremont County, WY",
-      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
-      "discipline": "DH",
-      "event": "withdrawn",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "6565958942",
-      "key": "DH/6565958942",
-      "name": "Fort Washakie Health Center",
-      "score": "19",
-      "state": "WY",
-      "states": "WY",
-      "status": "Withdrawn"
-    },
-    {
-      "counties": "Big Horn County, WY",
-      "designation_type": "Rural Health Clinic",
-      "discipline": "MH",
-      "event": "designated",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "7564793386",
-      "key": "MH/7564793386",
-      "name": "NORTH BIG HORN HOSPITAL CLINIC",
-      "score": "15",
-      "state": "WY",
-      "states": "WY",
-      "status": "Designated"
-    },
-    {
-      "counties": "Big Horn County, WY",
-      "designation_type": "Rural Health Clinic",
-      "discipline": "MH",
-      "event": "updated",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "7564793386",
-      "key": "MH/7564793386",
-      "name": "NORTH BIG HORN HOSPITAL CLINIC",
-      "score": "15",
-      "state": "WY",
-      "states": "WY",
-      "status": "Designated"
-    },
-    {
-      "counties": "Fremont County, WY",
-      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
-      "discipline": "MH",
-      "event": "updated",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "7565146363",
-      "key": "MH/7565146363",
-      "name": "Fort Washakie Health Center",
-      "score": "15",
-      "state": "WY",
-      "states": "WY",
-      "status": "Withdrawn"
-    },
-    {
-      "counties": "Fremont County, WY",
-      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
-      "discipline": "MH",
-      "event": "withdrawn",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "7565146363",
-      "key": "MH/7565146363",
-      "name": "Fort Washakie Health Center",
-      "score": "15",
-      "state": "WY",
-      "states": "WY",
-      "status": "Withdrawn"
-    },
-    {
-      "counties": "Big Horn County, WY",
-      "designation_type": "Rural Health Clinic",
-      "discipline": "PC",
-      "event": "designated",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "1564959111",
-      "key": "PC/1564959111",
-      "name": "NORTH BIG HORN HOSPITAL CLINIC",
-      "score": "15",
-      "state": "WY",
-      "states": "WY",
-      "status": "Designated"
-    },
-    {
-      "counties": "Big Horn County, WY",
-      "designation_type": "Rural Health Clinic",
-      "discipline": "PC",
-      "event": "updated",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "1564959111",
-      "key": "PC/1564959111",
-      "name": "NORTH BIG HORN HOSPITAL CLINIC",
-      "score": "15",
-      "state": "WY",
-      "states": "WY",
-      "status": "Designated"
-    },
-    {
-      "counties": "Fremont County, WY",
-      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
-      "discipline": "PC",
-      "event": "updated",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "1569566592",
-      "key": "PC/1569566592",
-      "name": "Fort Washakie Health Center",
-      "score": "19",
-      "state": "WY",
-      "states": "WY",
-      "status": "Withdrawn"
-    },
-    {
-      "counties": "Fremont County, WY",
-      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
-      "discipline": "PC",
-      "event": "withdrawn",
-      "event_date_as_published": "11/24/2025",
-      "event_date_iso": "2025-11-24",
-      "file": "hpsa",
-      "id": "1569566592",
-      "key": "PC/1569566592",
-      "name": "Fort Washakie Health Center",
-      "score": "19",
-      "state": "WY",
-      "states": "WY",
-      "status": "Withdrawn"
     }
   ],
   "recent_columns": [
@@ -953,8 +931,8 @@
     "postal_code",
     "county"
   ],
-  "snapshot_day": "2026-11-16",
+  "snapshot_day": "2026-12-17",
   "state": "WY",
-  "window_end": "2026-11-16",
-  "window_start": "2025-11-16"
+  "window_end": "2026-12-17",
+  "window_start": "2025-12-17"
 }

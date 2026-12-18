@@ -1,5 +1,486 @@
 {
-  "changes": [],
+  "changes": [
+    {
+      "after": "1223 S 12th St, Suite 1",
+      "before": "1223 S 12th St",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6381277131",
+      "kind": "field changed",
+      "name": "Bridging the Dental Gap",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "1058 College Dr",
+      "before": "College Dr",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6382066164",
+      "kind": "field changed",
+      "name": "ELBOWOODS MEMORIAL HEALTH CTR",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "215 Main St SE",
+      "before": "215 Main St",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6383536225",
+      "kind": "field changed",
+      "name": "HEART OF AMERICA JOHNSON CLINIC - DUNSEITH",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "301 Mountain St E",
+      "before": "301 Mountain St E STE 2",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6386131811",
+      "kind": "field changed",
+      "name": "CLINICARE",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "511 Elm Ave W",
+      "before": "511 E Elm Ave",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6388080570",
+      "kind": "field changed",
+      "name": "LINTON MEDICAL CENTER",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "203 Main St S",
+      "before": "203 Main Ave",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6388465481",
+      "kind": "field changed",
+      "name": "AMC ZEELAND CLINIC",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "12/08/2026",
+      "before": "08/14/2025",
+      "field": "last_update_date_as_published",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6388797367",
+      "kind": "field changed",
+      "name": "SANFORD HEALTH LAMOURE CLINIC",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "12/08/2026",
+      "before": "",
+      "field": "withdrawn_date_as_published",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6388797367",
+      "kind": "field changed",
+      "name": "SANFORD HEALTH LAMOURE CLINIC",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Withdrawn",
+      "before": "Designated",
+      "field": "status",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6388797367",
+      "kind": "withdrawn",
+      "name": "SANFORD HEALTH LAMOURE CLINIC",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "RAY MALL",
+      "before": "24 Railroad Ave",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6389625854",
+      "kind": "field changed",
+      "name": "TIOGA MEDICAL CENTER-RAY RHC",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Unknown=1",
+      "before": "Rural=1",
+      "field": "rural_status_components",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6389993804",
+      "kind": "field changed",
+      "name": "Family Health Care Center",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "203 Main St S",
+      "before": "203 Main Ave",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7382828542",
+      "kind": "field changed",
+      "name": "AMC ZEELAND CLINIC",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "301 Mountain St E",
+      "before": "301 Mountain St E STE 2",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7382894927",
+      "kind": "field changed",
+      "name": "CLINICARE",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "09/17/2015",
+      "before": "12/29/2017",
+      "field": "designation_date_as_published",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7383474917",
+      "kind": "field changed",
+      "name": "Southeast Human Service Center",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "511 Elm Ave W",
+      "before": "511 E Elm Ave",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7383681020",
+      "kind": "field changed",
+      "name": "LINTON MEDICAL CENTER",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "12/08/2026",
+      "before": "08/14/2025",
+      "field": "last_update_date_as_published",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7383972287",
+      "kind": "field changed",
+      "name": "SANFORD HEALTH LAMOURE CLINIC",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "12/08/2026",
+      "before": "",
+      "field": "withdrawn_date_as_published",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7383972287",
+      "kind": "field changed",
+      "name": "SANFORD HEALTH LAMOURE CLINIC",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Withdrawn",
+      "before": "Designated",
+      "field": "status",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7383972287",
+      "kind": "withdrawn",
+      "name": "SANFORD HEALTH LAMOURE CLINIC",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "151 S 4th St, Suite 401",
+      "before": "151 S 4th St",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7384777385",
+      "kind": "field changed",
+      "name": "Northeast Human Service Center",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "1015 S Broadway, Suite 18",
+      "before": "1015 S Broadway",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7384836279",
+      "kind": "field changed",
+      "name": "North Central Human Service Center",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Non-Rural=1",
+      "before": "Rural=1",
+      "field": "rural_status_components",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7384836279",
+      "kind": "field changed",
+      "name": "North Central Human Service Center",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "215 Main St SE",
+      "before": "215 Main St",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7385607955",
+      "kind": "field changed",
+      "name": "HEART OF AMERICA JOHNSON CLINIC - DUNSEITH",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "1058 College Dr",
+      "before": "College Dr",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7387792682",
+      "kind": "field changed",
+      "name": "ELBOWOODS MEMORIAL HEALTH CTR",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "RAY MALL",
+      "before": "24 Railroad Ave",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7389207736",
+      "kind": "field changed",
+      "name": "TIOGA MEDICAL CENTER-RAY RHC",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "2627 9th Ave SW",
+      "before": "2627 9th St N",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7389993807",
+      "kind": "field changed",
+      "name": "Southeast Human Services Center",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "58103",
+      "before": "58102-1317",
+      "field": "postal_code",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7389993807",
+      "kind": "field changed",
+      "name": "Southeast Human Services Center",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Unknown=1",
+      "before": "Rural=1",
+      "field": "rural_status_components",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7389993808",
+      "kind": "field changed",
+      "name": "Family Health Care Center",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "215 Main St SE",
+      "before": "215 Main St",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "PC/1386248377",
+      "kind": "field changed",
+      "name": "HEART OF AMERICA JOHNSON CLINIC - DUNSEITH",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "12/08/2026",
+      "before": "08/14/2025",
+      "field": "last_update_date_as_published",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "PC/1387788794",
+      "kind": "field changed",
+      "name": "SANFORD HEALTH LAMOURE CLINIC",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "12/08/2026",
+      "before": "",
+      "field": "withdrawn_date_as_published",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "PC/1387788794",
+      "kind": "field changed",
+      "name": "SANFORD HEALTH LAMOURE CLINIC",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Withdrawn",
+      "before": "Designated",
+      "field": "status",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "PC/1387788794",
+      "kind": "withdrawn",
+      "name": "SANFORD HEALTH LAMOURE CLINIC",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "301 Mountain St E",
+      "before": "301 Mountain St E STE 2",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "PC/1389993854",
+      "kind": "field changed",
+      "name": "CLINICARE",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-012433",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "Coal Country Community Health Center - Administrative Office",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-017637",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "Spectra Health Admin Office",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "1113 11th St, Grafton, ND 58237",
+      "before": "1113 W 11th St, Grafton, ND 58237-2139",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-029405",
+      "kind": "address changed",
+      "name": "Community Health Service Inc. - Grafton",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "128 Foussard Ave NE, Saint John, ND 58369-4003",
+      "before": "128 Foussard Ave SE, Saint John, ND 58369",
+      "field": "address",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-033122",
+      "kind": "address changed",
+      "name": "St. John Health Center",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "40.00",
+      "before": "32.00",
+      "field": "hours_per_week",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-033122",
+      "kind": "field changed",
+      "name": "St. John Health Center",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-036769",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "Information Technology Office",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-037151",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "Central Billing Office",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-043193",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "CASS COUNTY JAIL",
+      "state": "ND",
+      "to_day": "2026-12-17"
+    }
+  ],
   "changes_columns": [
     "from_day",
     "to_day",
@@ -13,48 +494,48 @@
     "after"
   ],
   "counts": {
-    "change_rows": 0,
+    "change_rows": 40,
     "designations": {
       "hpsa-dh": {
         "Designated": {
-          "designations": 69,
-          "file_rows": 99
+          "designations": 68,
+          "file_rows": 98
         },
         "Proposed For Withdrawal": {
           "designations": 3,
           "file_rows": 3
         },
         "Withdrawn": {
-          "designations": 37,
-          "file_rows": 131
+          "designations": 38,
+          "file_rows": 132
         }
       },
       "hpsa-mh": {
         "Designated": {
-          "designations": 68,
-          "file_rows": 99
+          "designations": 67,
+          "file_rows": 98
         },
         "Proposed For Withdrawal": {
           "designations": 1,
           "file_rows": 3
         },
         "Withdrawn": {
-          "designations": 52,
-          "file_rows": 67
+          "designations": 53,
+          "file_rows": 68
         }
       },
       "hpsa-pc": {
         "Designated": {
-          "designations": 74,
-          "file_rows": 137
+          "designations": 73,
+          "file_rows": 136
         },
         "Proposed For Withdrawal": {
           "designations": 21,
           "file_rows": 116
         },
         "Withdrawn": {
-          "designations": 80,
-          "file_rows": 870
+          "designations": 81,
+          "file_rows": 871
         }
       },
       "mua": {
@@ -77,18 +558,18 @@
     "recent_events": {
       "hpsa-dh": {
         "designated": 2,
-        "updated": 9,
-        "withdrawn": 0
+        "updated": 10,
+        "withdrawn": 1
       },
       "hpsa-mh": {
         "designated": 1,
-        "updated": 14,
-        "withdrawn": 10
+        "updated": 15,
+        "withdrawn": 11
       },
       "hpsa-pc": {
         "designated": 4,
-        "updated": 26,
-        "withdrawn": 2
+        "updated": 27,
+        "withdrawn": 3
       },
       "mua": {
         "designated": 0,
@@ -97,14 +578,27 @@
       }
     },
     "sites": {
-      "Active": 35
+      "Active": 30
     },
-    "sites_added_to_scope_in_window": 2,
+    "sites_added_to_scope_in_window": 1,
     "sites_not_active": 0
   },
+  "no_state_given": [],
+  "no_state_given_columns": [
+    "file",
+    "discipline",
+    "key",
+    "id",
+    "name",
+    "designation_type",
+    "status",
+    "score",
+    "last_state_given",
+    "last_state_given_in_copy_of"
+  ],
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. A designation HRSA's file gives no state is counted under XX, as the file has it. 'no_state_given' lists those designations; 'last_state_given' is the state an earlier copy gave one under the same ID, and 'last_state_given_in_copy_of' the day of that copy. A state file lists the designations whose last state given is that state; they are not in its counts.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },
@@ -113,7 +607,7 @@
       "counties": "Nelson County, ND",
       "designation_date_as_published": "11/27/2023",
       "designation_date_iso": "2023-11-27",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "DH",
       "file": "hpsa",
       "id": "6381474118",
@@ -147,7 +641,7 @@
       "counties": "Benson County, ND",
       "designation_date_as_published": "08/29/1978",
       "designation_date_iso": "1978-08-29",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "DH",
       "file": "hpsa",
       "id": "6388928710",
@@ -164,7 +658,7 @@
       "counties": "Divide County, ND;McKenzie County, ND;Williams County, ND",
       "designation_date_as_published": "12/23/2019",
       "designation_date_iso": "2019-12-23",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "file": "hpsa",
       "id": "7385711209",
@@ -181,7 +675,7 @@
       "counties": "Emmons County, ND",
       "designation_date_as_published": "07/10/1979",
       "designation_date_iso": "1979-07-10",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1381106795",
@@ -198,7 +692,7 @@
       "counties": "Ward County, ND",
       "designation_date_as_published": "06/05/2017",
       "designation_date_iso": "2017-06-05",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1381769637",
@@ -215,7 +709,7 @@
       "counties": "Mountrail County, ND",
       "designation_date_as_published": "02/19/2020",
       "designation_date_iso": "2020-02-19",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1381971647",
@@ -232,7 +726,7 @@
       "counties": "Eddy County, ND;Foster County, ND",
       "designation_date_as_published": "04/10/2006",
       "designation_date_iso": "2006-04-10",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1382165053",
@@ -249,7 +743,7 @@
       "counties": "Sargent County, ND",
       "designation_date_as_published": "09/28/1990",
       "designation_date_iso": "1990-09-28",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1382229057",
@@ -266,7 +760,7 @@
       "counties": "Mercer County, ND",
       "designation_date_as_published": "03/25/2014",
       "designation_date_iso": "2014-03-25",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1382881288",
@@ -283,7 +777,7 @@
       "counties": "Richland County, ND",
       "designation_date_as_published": "03/18/2020",
       "designation_date_iso": "2020-03-18",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1383390840",
@@ -300,7 +794,7 @@
       "counties": "Ransom County, ND",
       "designation_date_as_published": "04/12/2011",
       "designation_date_iso": "2011-04-12",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1383694208",
@@ -317,7 +811,7 @@
       "counties": "McKenzie County, ND",
       "designation_date_as_published": "04/18/2018",
       "designation_date_iso": "2018-04-18",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1383916424",
@@ -334,7 +828,7 @@
       "counties": "Sheridan County, ND",
       "designation_date_as_published": "02/18/1988",
       "designation_date_iso": "1988-02-18",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1383988748",
@@ -351,7 +845,7 @@
       "counties": "Nelson County, ND",
       "designation_date_as_published": "11/27/2013",
       "designation_date_iso": "2013-11-27",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1384122668",
@@ -368,7 +862,7 @@
       "counties": "Cavalier County, ND",
       "designation_date_as_published": "05/11/1990",
       "designation_date_iso": "1990-05-11",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1384261693",
@@ -385,7 +879,7 @@
       "counties": "Steele County, ND",
       "designation_date_as_published": "03/07/2025",
       "designation_date_iso": "2025-03-07",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1385207028",
@@ -402,7 +896,7 @@
       "counties": "McLean County, ND",
       "designation_date_as_published": "04/10/1987",
       "designation_date_iso": "1987-04-10",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1385822203",
@@ -419,7 +913,7 @@
       "counties": "Wells County, ND",
       "designation_date_as_published": "09/20/2017",
       "designation_date_iso": "2017-09-20",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1387972500",
@@ -436,7 +930,7 @@
       "counties": "Morton County, ND;Stark County, ND",
       "designation_date_as_published": "09/09/2021",
       "designation_date_iso": "2021-09-09",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1388088918",
@@ -453,7 +947,7 @@
       "counties": "Williams County, ND",
       "designation_date_as_published": "09/11/1998",
       "designation_date_iso": "1998-09-11",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1388209883",
@@ -470,7 +964,7 @@
       "counties": "Grand Forks County, ND;Steele County, ND;Traill County, ND",
       "designation_date_as_published": "04/29/2002",
       "designation_date_iso": "2002-04-29",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1388682679",
@@ -504,7 +998,7 @@
       "counties": "Dunn County, ND",
       "designation_date_as_published": "05/20/1978",
       "designation_date_iso": "1978-05-20",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "file": "hpsa",
       "id": "1389962709",
@@ -554,8 +1048,104 @@
   ],
   "recent": [
     {
+      "counties": "LaMoure County, ND",
+      "designation_type": "Rural Health Clinic",
+      "discipline": "DH",
+      "event": "updated",
+      "event_date_as_published": "12/08/2026",
+      "event_date_iso": "2026-12-08",
+      "file": "hpsa",
+      "id": "6388797367",
+      "key": "DH/6388797367",
+      "name": "SANFORD HEALTH LAMOURE CLINIC",
+      "score": "15",
+      "state": "ND",
+      "states": "ND",
+      "status": "Withdrawn"
+    },
+    {
+      "counties": "LaMoure County, ND",
+      "designation_type": "Rural Health Clinic",
+      "discipline": "DH",
+      "event": "withdrawn",
+      "event_date_as_published": "12/08/2026",
+      "event_date_iso": "2026-12-08",
+      "file": "hpsa",
+      "id": "6388797367",
+      "key": "DH/6388797367",
+      "name": "SANFORD HEALTH LAMOURE CLINIC",
+      "score": "15",
+      "state": "ND",
+      "states": "ND",
+      "status": "Withdrawn"
+    },
+    {
+      "counties": "LaMoure County, ND",
+      "designation_type": "Rural Health Clinic",
+      "discipline": "MH",
+      "event": "updated",
+      "event_date_as_published": "12/08/2026",
+      "event_date_iso": "2026-12-08",
+      "file": "hpsa",
+      "id": "7383972287",
+      "key": "MH/7383972287",
+      "name": "SANFORD HEALTH LAMOURE CLINIC",
+      "score": "14",
+      "state": "ND",
+      "states": "ND",
+      "status": "Withdrawn"
+    },
+    {
+      "counties": "LaMoure County, ND",
+      "designation_type": "Rural Health Clinic",
+      "discipline": "MH",
+      "event": "withdrawn",
+      "event_date_as_published": "12/08/2026",
+      "event_date_iso": "2026-12-08",
+      "file": "hpsa",
+      "id": "7383972287",
+      "key": "MH/7383972287",
+      "name": "SANFORD HEALTH LAMOURE CLINIC",
+      "score": "14",
+      "state": "ND",
+      "states": "ND",
+      "status": "Withdrawn"
+    },
+    {
+      "counties": "LaMoure County, ND",
+      "designation_type": "Rural Health Clinic",
+      "discipline": "PC",
+      "event": "updated",
+      "event_date_as_published": "12/08/2026",
+      "event_date_iso": "2026-12-08",
+      "file": "hpsa",
+      "id": "1387788794",
+      "key": "PC/1387788794",
+      "name": "SANFORD HEALTH LAMOURE CLINIC",
+      "score": "15",
+      "state": "ND",
+      "states": "ND",
+      "status": "Withdrawn"
+    },
+    {
+      "counties": "LaMoure County, ND",
+      "designation_type": "Rural Health Clinic",
+      "discipline": "PC",
+      "event": "withdrawn",
+      "event_date_as_published": "12/08/2026",
+      "event_date_iso": "2026-12-08",
+      "file": "hpsa",
+      "id": "1387788794",
+      "key": "PC/1387788794",
+      "name": "SANFORD HEALTH LAMOURE CLINIC",
+      "score": "15",
+      "state": "ND",
+      "states": "ND",
+      "status": "Withdrawn"
+    },
+    {
       "counties": "Ransom County, ND",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "designated",
       "event_date_as_published": "08/26/2026",
@@ -571,7 +1161,7 @@
     },
     {
       "counties": "Ransom County, ND",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "updated",
       "event_date_as_published": "08/26/2026",
@@ -587,7 +1177,7 @@
     },
     {
       "counties": "Benson County, ND",
-      "designation_type": "Indian Health Service, Tribal Health, and Urban Indian Health Organizations",
+      "designation_type": "Indian Health Service Facility",
       "discipline": "PC",
       "event": "updated",
       "event_date_as_published": "08/22/2026",
@@ -923,7 +1513,7 @@
     },
     {
       "counties": "Sioux County, ND",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "updated",
       "event_date_as_published": "07/01/2026",
@@ -939,7 +1529,7 @@
     },
     {
       "counties": "Sioux County, ND",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "withdrawn",
       "event_date_as_published": "07/01/2026",
@@ -955,7 +1545,7 @@
     },
     {
       "counties": "Mercer County, ND",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "updated",
       "event_date_as_published": "07/01/2026",
@@ -971,7 +1561,7 @@
     },
     {
       "counties": "Mercer County, ND",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "withdrawn",
       "event_date_as_published": "07/01/2026",
@@ -1019,7 +1609,7 @@
     },
     {
       "counties": "McLean County, ND",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "updated",
       "event_date_as_published": "07/01/2026",
@@ -1035,7 +1625,7 @@
     },
     {
       "counties": "McLean County, ND",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "withdrawn",
       "event_date_as_published": "07/01/2026",
@@ -1051,7 +1641,7 @@
     },
     {
       "counties": "Oliver County, ND",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "updated",
       "event_date_as_published": "07/01/2026",
@@ -1067,7 +1657,7 @@
     },
     {
       "counties": "Oliver County, ND",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "withdrawn",
       "event_date_as_published": "07/01/2026",
@@ -1115,7 +1705,7 @@
     },
     {
       "counties": "Emmons County, ND",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "updated",
       "event_date_as_published": "07/01/2026",
@@ -1131,7 +1721,7 @@
     },
     {
       "counties": "Emmons County, ND",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "withdrawn",
       "event_date_as_published": "07/01/2026",
@@ -1147,7 +1737,7 @@
     },
     {
       "counties": "Kidder County, ND",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "updated",
       "event_date_as_published": "07/01/2026",
@@ -1163,7 +1753,7 @@
     },
     {
       "counties": "Kidder County, ND",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "withdrawn",
       "event_date_as_published": "07/01/2026",
@@ -1179,7 +1769,7 @@
     },
     {
       "counties": "Grant County, ND",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "updated",
       "event_date_as_published": "07/01/2026",
@@ -1195,7 +1785,7 @@
     },
     {
       "counties": "Grant County, ND",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "withdrawn",
       "event_date_as_published": "07/01/2026",
@@ -1211,7 +1801,7 @@
     },
     {
       "counties": "Sheridan County, ND",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "updated",
       "event_date_as_published": "07/01/2026",
@@ -1227,7 +1817,7 @@
     },
     {
       "counties": "Sheridan County, ND",
-      "designation_type": "High Needs Geographic HPSA",
+      "designation_type": "HPSA Geographic High Needs",
       "discipline": "MH",
       "event": "withdrawn",
       "event_date_as_published": "07/01/2026",
@@ -1243,7 +1833,7 @@
     },
     {
       "counties": "Steele County, ND",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "updated",
       "event_date_as_published": "07/01/2026",
@@ -1259,7 +1849,7 @@
     },
     {
       "counties": "Steele County, ND",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "withdrawn",
       "event_date_as_published": "07/01/2026",
@@ -1339,7 +1929,7 @@
     },
     {
       "counties": "McIntosh County, ND",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "DH",
       "event": "updated",
       "event_date_as_published": "04/10/2026",
@@ -1355,7 +1945,7 @@
     },
     {
       "counties": "Golden Valley County, ND",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "DH",
       "event": "updated",
       "event_date_as_published": "04/10/2026",
@@ -1371,7 +1961,7 @@
     },
     {
       "counties": "Eddy County, ND",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "designated",
       "event_date_as_published": "04/08/2026",
@@ -1387,7 +1977,7 @@
     },
     {
       "counties": "Eddy County, ND",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "updated",
       "event_date_as_published": "04/08/2026",
@@ -1451,7 +2041,7 @@
     },
     {
       "counties": "Mountrail County, ND",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "updated",
       "event_date_as_published": "02/20/2026",
@@ -1467,7 +2057,7 @@
     },
     {
       "counties": "Mercer County, ND",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "updated",
       "event_date_as_published": "02/20/2026",
@@ -1483,7 +2073,7 @@
     },
     {
       "counties": "McKenzie County, ND",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "updated",
       "event_date_as_published": "02/20/2026",
@@ -1531,7 +2121,7 @@
     },
     {
       "counties": "McLean County, ND",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "updated",
       "event_date_as_published": "02/20/2026",
@@ -1547,7 +2137,7 @@
     },
     {
       "counties": "Dunn County, ND",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "PC",
       "event": "updated",
       "event_date_as_published": "02/20/2026",
@@ -1563,7 +2153,7 @@
     },
     {
       "counties": "Nelson County, ND",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "DH",
       "event": "updated",
       "event_date_as_published": "02/09/2026",
@@ -1579,7 +2169,7 @@
     },
     {
       "counties": "Benson County, ND;Eddy County, ND;Nelson County, ND;Ramsey County, ND;Wells County, ND",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "DH",
       "event": "designated",
       "event_date_as_published": "02/09/2026",
@@ -1595,7 +2185,7 @@
     },
     {
       "counties": "Benson County, ND;Eddy County, ND;Nelson County, ND;Ramsey County, ND;Wells County, ND",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "DH",
       "event": "updated",
       "event_date_as_published": "02/09/2026",
@@ -1611,7 +2201,7 @@
     },
     {
       "counties": "Benson County, ND",
-      "designation_type": "Geographic HPSA",
+      "designation_type": "HPSA Geographic",
       "discipline": "DH",
       "event": "updated",
       "event_date_as_published": "02/09/2026",
@@ -1660,21 +2250,6 @@
   ],
   "sites_recent": [
     {
-      "added_to_scope_as_published": "10/22/2026",
-      "added_to_scope_iso": "2026-10-22",
-      "address": "450 34th St S",
-      "city": "Fargo",
-      "county": "Cass County",
-      "health_center_name": "FAMILY HEALTHCARE CENTER",
-      "health_center_number": "H80CS00317",
-      "key": "BPS-H80-043193",
-      "postal_code": "58103-2229",
-      "reason": "added to scope in the last 365 days",
-      "site_name": "CASS COUNTY JAIL",
-      "site_status": "Active",
-      "state": "ND"
-    },
-    {
       "added_to_scope_as_published": "06/02/2026",
       "added_to_scope_iso": "2026-06-02",
       "address": "2001 1st Ave N",
@@ -1705,8 +2280,8 @@
     "postal_code",
     "county"
   ],
-  "snapshot_day": "2026-11-16",
+  "snapshot_day": "2026-12-17",
   "state": "ND",
-  "window_end": "2026-11-16",
-  "window_start": "2025-11-16"
+  "window_end": "2026-12-17",
+  "window_start": "2025-12-17"
 }

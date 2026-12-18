@@ -78,6 +78,9 @@ def _snapshot(args: argparse.Namespace) -> int:
         if day < old.day:
             print(f"refused: the snapshot kept is from {old.day}, which is newer than {day}")
             return 1
+        recorded = snapshot.record_last_states(old, new)
+        if recorded:
+            print(f"{recorded:,} designation(s) with no state in HRSA's file had one before")
         if day > old.day:
             shrunk = _shrunk(old, new)
             if shrunk and not args.force:
@@ -193,6 +196,15 @@ def _check_snapshot(root: Path, snap: snapshot.Snapshot) -> list[str]:
     }
     if out != sizes:
         problems.append(f"snapshot.json row counts {out} do not match the tables {sizes}")
+    rows = {r["key"]: r for r in [*snap.hpsa, *snap.mua]}
+    for key, item in snapshot.last_states(snap).items():
+        row = rows.get(key)
+        if row is None or row["primary_state"] != fields.NO_STATE:
+            problems.append(
+                f"snapshot.json gives a last state for {key}, which has a state or none"
+            )
+        elif not re.fullmatch(r"[A-Z]{2}", item.get("state", "")) or item["state"] == "XX":
+            problems.append(f"snapshot.json gives no usable last state for {key}")
     for name, content in snap.files().items():
         if (_latest(root) / name).read_bytes() != content:
             problems.append(f"snapshot file is not in its standard form: {name}")

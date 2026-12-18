@@ -1,5 +1,546 @@
 {
-  "changes": [],
+  "changes": [
+    {
+      "after": "652 Carr 28",
+      "before": "PR-28",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6723162972",
+      "kind": "field changed",
+      "name": "MDC - Guaynabo",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Guaynabo",
+      "before": "Pueblo Viejo",
+      "field": "city",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6723162972",
+      "kind": "field changed",
+      "name": "MDC - Guaynabo",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "07/30/2002",
+      "before": "02/13/2019",
+      "field": "designation_date_as_published",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6723162972",
+      "kind": "field changed",
+      "name": "MDC - Guaynabo",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "5 Avenida Central",
+      "before": "Avenida Central Juanita",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6723793880",
+      "kind": "field changed",
+      "name": "Centro de Detencion Bayamon (1072)",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Toa Alta",
+      "before": "Juan Sánchez",
+      "field": "city",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6723793880",
+      "kind": "field changed",
+      "name": "Centro de Detencion Bayamon (1072)",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Toa Alta Municipio, PR",
+      "before": "Bayamon Municipio, PR",
+      "field": "counties",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6723793880",
+      "kind": "field changed",
+      "name": "Centro de Detencion Bayamon (1072)",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "00953",
+      "before": "00961",
+      "field": "postal_code",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6723793880",
+      "kind": "field changed",
+      "name": "Centro de Detencion Bayamon (1072)",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "00957-4341",
+      "before": "00961",
+      "field": "postal_code",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6726420781",
+      "kind": "field changed",
+      "name": "COMMUNITY HEALTH FOUNDATION OF PUERTO RICO INC",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Rural=1",
+      "before": "Non-Rural=1",
+      "field": "rural_status_components",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6729997277",
+      "kind": "field changed",
+      "name": "PRYMED MEDICAL CARE INC.",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Toa Alta",
+      "before": "Contorno",
+      "field": "city",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6729997285",
+      "kind": "field changed",
+      "name": "Toa Alta Comprehensive Urban/Rural Advanced Health",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "17 Calle Santa Cruz",
+      "before": "Marginal Santa Cruz C-17 URB Santa Cruz",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6729997289",
+      "kind": "field changed",
+      "name": "Community Health Foundation Of Puerto Rico Inc.",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Bayamon",
+      "before": "Hato Tejas",
+      "field": "city",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "DH/6729997289",
+      "kind": "field changed",
+      "name": "Community Health Foundation Of Puerto Rico Inc.",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Rural=1",
+      "before": "Non-Rural=1",
+      "field": "rural_status_components",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7721063641",
+      "kind": "field changed",
+      "name": "institucion correccional sabana hoyos",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "5 Avenida Central",
+      "before": "Avenida Central Juanita",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7721632448",
+      "kind": "field changed",
+      "name": "Centro de Detencion Bayamon (1072)",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Toa Alta",
+      "before": "Juan Sánchez",
+      "field": "city",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7721632448",
+      "kind": "field changed",
+      "name": "Centro de Detencion Bayamon (1072)",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Toa Alta Municipio, PR",
+      "before": "Bayamon Municipio, PR",
+      "field": "counties",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7721632448",
+      "kind": "field changed",
+      "name": "Centro de Detencion Bayamon (1072)",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "00953",
+      "before": "00961",
+      "field": "postal_code",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7721632448",
+      "kind": "field changed",
+      "name": "Centro de Detencion Bayamon (1072)",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Rural=1",
+      "before": "Non-Rural=1",
+      "field": "rural_status_components",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7723005099",
+      "kind": "field changed",
+      "name": "Anexo Sabana Hoyos 384",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "00957-4341",
+      "before": "00961",
+      "field": "postal_code",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7723325447",
+      "kind": "field changed",
+      "name": "COMMUNITY HEALTH FOUNDATION OF PUERTO RICO INC",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Bayamón",
+      "before": "Juan Sánchez",
+      "field": "city",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7724374453",
+      "kind": "field changed",
+      "name": "Institucion Correccional Bayamon 308/448",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "11/18/2009",
+      "before": "02/13/2019",
+      "field": "designation_date_as_published",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7724418662",
+      "kind": "field changed",
+      "name": "MDC - Guaynabo",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Ponce",
+      "before": "Machuelo Arriba",
+      "field": "city",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7725378977",
+      "kind": "field changed",
+      "name": "Institucion Correccional Ponce 500",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Ponce",
+      "before": "Machuelo Arriba",
+      "field": "city",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7726410083",
+      "kind": "field changed",
+      "name": "Institucion Correccional Ponce",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "5 Avenida Central",
+      "before": "Avenida Central Juanita",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7726587784",
+      "kind": "field changed",
+      "name": "CF-Institucion Bayamon (501)",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Toa Alta",
+      "before": "Juan Sánchez",
+      "field": "city",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7726587784",
+      "kind": "field changed",
+      "name": "CF-Institucion Bayamon (501)",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Toa Alta Municipio, PR",
+      "before": "Bayamon Municipio, PR",
+      "field": "counties",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7726587784",
+      "kind": "field changed",
+      "name": "CF-Institucion Bayamon (501)",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "00953",
+      "before": "00961",
+      "field": "postal_code",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7726587784",
+      "kind": "field changed",
+      "name": "CF-Institucion Bayamon (501)",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Ponce",
+      "before": "Machuelo Arriba",
+      "field": "city",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7726828397",
+      "kind": "field changed",
+      "name": "Institucion Adultos Ponce",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Rural=1",
+      "before": "Non-Rural=1",
+      "field": "rural_status_components",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7729997238",
+      "kind": "field changed",
+      "name": "PRYMED MEDICAL CARE INC.",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Toa Alta",
+      "before": "Contorno",
+      "field": "city",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/7729997245",
+      "kind": "field changed",
+      "name": "Toa Alta Comprehensive Urban/Rural Advanced Health",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "17 Calle Santa Cruz",
+      "before": "Marginal Santa Cruz C-17 URB Santa Cruz",
+      "field": "address",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/772999724B",
+      "kind": "field changed",
+      "name": "Community Health Foundation Of Puerto Rico Inc.",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Bayamon",
+      "before": "Hato Tejas",
+      "field": "city",
+      "file": "hpsa",
+      "from_day": "2026-11-16",
+      "key": "MH/772999724B",
+      "kind": "field changed",
+      "name": "Community Health Foundation Of Puerto Rico Inc.",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "85.00",
+      "before": "82.50",
+      "field": "hours_per_week",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-000821",
+      "kind": "field changed",
+      "name": "Centro de Salud Integral en Comerio",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-002356",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "MEDX Medical Experience by Miigrant Mobile Base and Warehouse",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-015080",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "CCB Pharmacy",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-017229",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "MEDX Medical Experience by Migrant Billing Department",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-027176",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "Centro Servicios Primarios de Salud de Patillas Inc- Administrative offices",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "42.50",
+      "before": "47.50",
+      "field": "hours_per_week",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-038579",
+      "kind": "field changed",
+      "name": "Centro de Salud Integral Bayamon 2",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-039653",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "CSM Admin Office Hatillo",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "45.00",
+      "before": "42.50",
+      "field": "hours_per_week",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-040582",
+      "kind": "field changed",
+      "name": "Centro de Salud Integral en Dorado",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-040624",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "SALUD INTEGRAL EN LA MONTANA",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-042091",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "CHSI - Administrative Office",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "Active",
+      "before": "",
+      "field": "site_status",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-042897",
+      "kind": "site added",
+      "name": "Mobile Oral Health Clinic",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-H80-042925",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "COSSMA Admin",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    },
+    {
+      "after": "",
+      "before": "Administrative",
+      "field": "site_role",
+      "file": "sites",
+      "from_day": "2026-11-16",
+      "key": "BPS-LAL-041255",
+      "kind": "site kind no longer listed by HRSA",
+      "name": "CDT GMSP Administration Building",
+      "state": "PR",
+      "to_day": "2026-12-17"
+    }
+  ],
   "changes_columns": [
     "from_day",
     "to_day",
@@ -13,12 +554,12 @@
     "after"
   ],
   "counts": {
-    "change_rows": 0,
+    "change_rows": 45,
     "designations": {
       "hpsa-dh": {
         "Designated": {
-          "designations": 100,
-          "file_rows": 100
+          "designations": 98,
+          "file_rows": 98
         },
         "Proposed For Withdrawal": {
           "designations": 0,
@@ -31,8 +572,8 @@
       },
       "hpsa-mh": {
         "Designated": {
-          "designations": 75,
-          "file_rows": 75
+          "designations": 73,
+          "file_rows": 73
         },
         "Proposed For Withdrawal": {
           "designations": 0,
@@ -45,8 +586,8 @@
       },
       "hpsa-pc": {
         "Designated": {
-          "designations": 43,
-          "file_rows": 43
+          "designations": 41,
+          "file_rows": 41
         },
         "Proposed For Withdrawal": {
           "designations": 0,
@@ -77,17 +618,17 @@
     "recent_events": {
       "hpsa-dh": {
         "designated": 1,
-        "updated": 7,
+        "updated": 6,
         "withdrawn": 0
       },
       "hpsa-mh": {
         "designated": 1,
-        "updated": 7,
+        "updated": 6,
         "withdrawn": 0
       },
       "hpsa-pc": {
         "designated": 1,
-        "updated": 8,
+        "updated": 7,
         "withdrawn": 0
       },
       "mua": {
@@ -97,14 +638,100 @@
       }
     },
     "sites": {
-      "Active": 164
+      "Active": 152
     },
-    "sites_added_to_scope_in_window": 16,
+    "sites_added_to_scope_in_window": 13,
     "sites_not_active": 0
   },
+  "no_state_given": [
+    {
+      "designation_type": "Federally Qualified Health Center",
+      "discipline": "DH",
+      "file": "hpsa",
+      "id": "6729997269",
+      "key": "DH/6729997269",
+      "last_state_given": "PR",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
+      "score": "17",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Federally Qualified Health Center",
+      "discipline": "DH",
+      "file": "hpsa",
+      "id": "6729997288",
+      "key": "DH/6729997288",
+      "last_state_given": "PR",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "Sanos Corp",
+      "score": "23",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Federally Qualified Health Center",
+      "discipline": "MH",
+      "file": "hpsa",
+      "id": "7729997229",
+      "key": "MH/7729997229",
+      "last_state_given": "PR",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
+      "score": "21",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Federally Qualified Health Center",
+      "discipline": "MH",
+      "file": "hpsa",
+      "id": "772999724A",
+      "key": "MH/772999724A",
+      "last_state_given": "PR",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "Sanos Corp",
+      "score": "18",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Federally Qualified Health Center",
+      "discipline": "PC",
+      "file": "hpsa",
+      "id": "172999721A",
+      "key": "PC/172999721A",
+      "last_state_given": "PR",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "CENTRO DE SALUD FAMILIAR DR. JULIO PALMIERI FERRI, INC",
+      "score": "12",
+      "status": "Designated"
+    },
+    {
+      "designation_type": "Federally Qualified Health Center",
+      "discipline": "PC",
+      "file": "hpsa",
+      "id": "17299972A4",
+      "key": "PC/17299972A4",
+      "last_state_given": "PR",
+      "last_state_given_in_copy_of": "2026-11-16",
+      "name": "Sanos Corp",
+      "score": "13",
+      "status": "Designated"
+    }
+  ],
+  "no_state_given_columns": [
+    "file",
+    "discipline",
+    "key",
+    "id",
+    "name",
+    "designation_type",
+    "status",
+    "score",
+    "last_state_given",
+    "last_state_given_in_copy_of"
+  ],
   "notes": {
     "counts": "Counts of rows in HRSA's files on the snapshot's day. 'designations' counts each designation once; 'file_rows' counts the component rows HRSA publishes for those designations (a county, county subdivision or census tract each).",
-    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row.",
+    "state": "A designation is placed in the state HRSA gives as its primary state. Components in other states are shown in the 'states' column of a row. A designation HRSA's file gives no state is counted under XX, as the file has it. 'no_state_given' lists those designations; 'last_state_given' is the state an earlier copy gave one under the same ID, and 'last_state_given_in_copy_of' the day of that copy. A state file lists the designations whose last state given is that state; they are not in its counts.",
     "updated": "'updated' means only that HRSA's 'last update date' for the designation falls in the window. The file does not say what was updated.",
     "window": "The window is the 365 days up to and including the snapshot's day, counted from the snapshot's day and never from the clock."
   },
@@ -320,22 +947,6 @@
       "status": "Designated"
     },
     {
-      "counties": "Caguas Municipio, PR",
-      "designation_type": "Federally Qualified Health Center",
-      "discipline": "DH",
-      "event": "updated",
-      "event_date_as_published": "03/30/2026",
-      "event_date_iso": "2026-03-30",
-      "file": "hpsa",
-      "id": "6729997288",
-      "key": "DH/6729997288",
-      "name": "Sanos Corp",
-      "score": "23",
-      "state": "PR",
-      "states": "PR",
-      "status": "Designated"
-    },
-    {
       "counties": "Cidra Municipio, PR",
       "designation_type": "Federally Qualified Health Center",
       "discipline": "MH",
@@ -411,22 +1022,6 @@
       "key": "MH/7729997247",
       "name": "Hpm Foundation, Inc",
       "score": "15",
-      "state": "PR",
-      "states": "PR",
-      "status": "Designated"
-    },
-    {
-      "counties": "Caguas Municipio, PR",
-      "designation_type": "Federally Qualified Health Center",
-      "discipline": "MH",
-      "event": "updated",
-      "event_date_as_published": "03/30/2026",
-      "event_date_iso": "2026-03-30",
-      "file": "hpsa",
-      "id": "772999724A",
-      "key": "MH/772999724A",
-      "name": "Sanos Corp",
-      "score": "18",
       "state": "PR",
       "states": "PR",
       "status": "Designated"
@@ -510,22 +1105,6 @@
       "state": "PR",
       "states": "PR",
       "status": "Designated"
-    },
-    {
-      "counties": "Caguas Municipio, PR",
-      "designation_type": "Federally Qualified Health Center",
-      "discipline": "PC",
-      "event": "updated",
-      "event_date_as_published": "03/30/2026",
-      "event_date_iso": "2026-03-30",
-      "file": "hpsa",
-      "id": "17299972A4",
-      "key": "PC/17299972A4",
-      "name": "Sanos Corp",
-      "score": "13",
-      "state": "PR",
-      "states": "PR",
-      "status": "Designated"
     }
   ],
   "recent_columns": [
@@ -546,17 +1125,17 @@
   ],
   "sites_recent": [
     {
-      "added_to_scope_as_published": "10/07/2026",
-      "added_to_scope_iso": "2026-10-07",
-      "address": "Ave. Luis A. Santos Flores, Bo. Bayamon # 204",
-      "city": "Cidra",
-      "county": "Cidra Municipio",
-      "health_center_name": "COSSMA, INC",
-      "health_center_number": "H80CS00379",
-      "key": "BPS-H80-042925",
-      "postal_code": "00739",
+      "added_to_scope_as_published": "10/02/2026",
+      "added_to_scope_iso": "2026-10-02",
+      "address": "12.2 Carr 152",
+      "city": "Cedro Arriba",
+      "county": "Naranjito Municipio",
+      "health_center_name": "SALUD INTEGRAL EN LA MONTANA INC",
+      "health_center_number": "H80CS00598",
+      "key": "BPS-H80-042897",
+      "postal_code": "00719",
       "reason": "added to scope in the last 365 days",
-      "site_name": "COSSMA Admin",
+      "site_name": "Mobile Oral Health Clinic",
       "site_status": "Active",
       "state": "PR"
     },
@@ -587,21 +1166,6 @@
       "postal_code": "00617",
       "reason": "added to scope in the last 365 days",
       "site_name": "Atlantic Medical Center Mobile Unit 1",
-      "site_status": "Active",
-      "state": "PR"
-    },
-    {
-      "added_to_scope_as_published": "07/30/2026",
-      "added_to_scope_iso": "2026-07-30",
-      "address": "62 Ave Munoz Rivera E",
-      "city": "Camuy",
-      "county": "Camuy Municipio",
-      "health_center_name": "CAMUY HEALTH SERVICES",
-      "health_center_number": "H80CS00489",
-      "key": "BPS-H80-042091",
-      "postal_code": "00627-2631",
-      "reason": "added to scope in the last 365 days",
-      "site_name": "CHSI - Administrative Office",
       "site_status": "Active",
       "state": "PR"
     },
@@ -754,36 +1318,6 @@
       "site_name": "CDT GMSP Pharmacy",
       "site_status": "Active",
       "state": "PR"
-    },
-    {
-      "added_to_scope_as_published": "02/01/2026",
-      "added_to_scope_iso": "2026-02-01",
-      "address": "C8 Calle 3",
-      "city": "Bayamon",
-      "county": "Bayamo'n Municipio",
-      "health_center_name": "CDT G.M.S.P INC.",
-      "health_center_number": "LALCS55485",
-      "key": "BPS-LAL-041255",
-      "postal_code": "00957-6808",
-      "reason": "added to scope in the last 365 days",
-      "site_name": "CDT GMSP Administration Building",
-      "site_status": "Active",
-      "state": "PR"
-    },
-    {
-      "added_to_scope_as_published": "11/19/2025",
-      "added_to_scope_iso": "2025-11-19",
-      "address": "0.6 Carr 122",
-      "city": "Lajas",
-      "county": "Lajas Municipio",
-      "health_center_name": "MIGRANT HEALTH CENTER WESTERN REGION INC",
-      "health_center_number": "H80CS00620",
-      "key": "BPS-H80-040950",
-      "postal_code": "00667",
-      "reason": "added to scope in the last 365 days",
-      "site_name": "MEDX Medical Experience by Migrant San German",
-      "site_status": "Active",
-      "state": "PR"
     }
   ],
   "sites_recent_columns": [
@@ -801,8 +1335,8 @@
     "postal_code",
     "county"
   ],
-  "snapshot_day": "2026-11-16",
+  "snapshot_day": "2026-12-17",
   "state": "PR",
-  "window_end": "2026-11-16",
-  "window_start": "2025-11-16"
+  "window_end": "2026-12-17",
+  "window_start": "2025-12-17"
 }

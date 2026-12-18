@@ -1,5 +1,5 @@
 {
-  "day": "2026-11-16",
+  "day": "2026-12-17",
   "ids_holding_more_than_one_designation": {
     "BCD_HPSA_FCT_DET_DH.csv": [
       "620153"
@@ -21,11 +21,1185 @@
       "03742"
     ]
   },
+  "last_states_given": {
+    "DH/6025851073": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "DH/6026294855": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "DH/6026442399": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "DH/6027474273": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "DH/6027718864": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "DH/6029019980": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "DH/6029036018": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "DH/6029375837": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "DH/6041274611": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "DH/6041732496": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "DH/6042084973": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "DH/6042119228": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "DH/6046514685": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "DH/6048810213": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "DH/6049990497": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "DH/60499904C1": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "DH/60499904EV": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "DH/60499904EY": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "DH/60499904FA": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "DH/60499904FN": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "DH/60499904Z1": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "DH/6052280427": {
+      "last_published": "2026-11-16",
+      "state": "AR"
+    },
+    "DH/6061696757": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "DH/6064630735": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "DH/6068580282": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "DH/6068950429": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "DH/6069990629": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "DH/60699906EL": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "DH/60699906RV": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "DH/6087290906": {
+      "last_published": "2026-11-16",
+      "state": "CO"
+    },
+    "DH/6094222727": {
+      "last_published": "2026-11-16",
+      "state": "CT"
+    },
+    "DH/6099990954": {
+      "last_published": "2026-11-16",
+      "state": "CT"
+    },
+    "DH/6121225291": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6121515896": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6122218303": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6123221899": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6123777870": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6124712065": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6124806400": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6124812658": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6124898242": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6124974309": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6125922751": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6125975564": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6126123802": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6127425668": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6127498335": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6128088996": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6128236912": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6128319797": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6129552143": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6129691030": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6129884501": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6129987238": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "DH/6187730942": {
+      "last_published": "2026-11-16",
+      "state": "IN"
+    },
+    "DH/6213505294": {
+      "last_published": "2026-11-16",
+      "state": "KY"
+    },
+    "DH/6219992166": {
+      "last_published": "2026-11-16",
+      "state": "KY"
+    },
+    "DH/62699926R3": {
+      "last_published": "2026-11-16",
+      "state": "MI"
+    },
+    "DH/6276388349": {
+      "last_published": "2026-11-16",
+      "state": "MN"
+    },
+    "DH/6281711438": {
+      "last_published": "2026-11-16",
+      "state": "MS"
+    },
+    "DH/6285796935": {
+      "last_published": "2026-11-16",
+      "state": "MS"
+    },
+    "DH/6285952366": {
+      "last_published": "2026-11-16",
+      "state": "MS"
+    },
+    "DH/6287864384": {
+      "last_published": "2026-11-16",
+      "state": "MS"
+    },
+    "DH/6291036840": {
+      "last_published": "2026-11-16",
+      "state": "MO"
+    },
+    "DH/6299556727": {
+      "last_published": "2026-11-16",
+      "state": "MO"
+    },
+    "DH/629999290W": {
+      "last_published": "2026-11-16",
+      "state": "MO"
+    },
+    "DH/6307905232": {
+      "last_published": "2026-11-16",
+      "state": "MT"
+    },
+    "DH/630999305I": {
+      "last_published": "2026-11-16",
+      "state": "MT"
+    },
+    "DH/6313712324": {
+      "last_published": "2026-11-16",
+      "state": "NE"
+    },
+    "DH/6314789863": {
+      "last_published": "2026-11-16",
+      "state": "NE"
+    },
+    "DH/6316518493": {
+      "last_published": "2026-11-16",
+      "state": "NE"
+    },
+    "DH/6319556617": {
+      "last_published": "2026-11-16",
+      "state": "NE"
+    },
+    "DH/6319993105": {
+      "last_published": "2026-11-16",
+      "state": "NE"
+    },
+    "DH/6329993258": {
+      "last_published": "2026-11-16",
+      "state": "NV"
+    },
+    "DH/6343422426": {
+      "last_published": "2026-11-16",
+      "state": "NJ"
+    },
+    "DH/6349087411": {
+      "last_published": "2026-11-16",
+      "state": "NJ"
+    },
+    "DH/6349636181": {
+      "last_published": "2026-11-16",
+      "state": "NJ"
+    },
+    "DH/6357241539": {
+      "last_published": "2026-11-16",
+      "state": "NM"
+    },
+    "DH/6359182534": {
+      "last_published": "2026-11-16",
+      "state": "NM"
+    },
+    "DH/6359993533": {
+      "last_published": "2026-11-16",
+      "state": "NM"
+    },
+    "DH/6359993551": {
+      "last_published": "2026-11-16",
+      "state": "NM"
+    },
+    "DH/6403966128": {
+      "last_published": "2026-11-16",
+      "state": "OK"
+    },
+    "DH/6406995462": {
+      "last_published": "2026-11-16",
+      "state": "OK"
+    },
+    "DH/6409994017": {
+      "last_published": "2026-11-16",
+      "state": "OK"
+    },
+    "DH/6409994082": {
+      "last_published": "2026-11-16",
+      "state": "OK"
+    },
+    "DH/6467239701": {
+      "last_published": "2026-11-16",
+      "state": "SD"
+    },
+    "DH/6489994808": {
+      "last_published": "2026-11-16",
+      "state": "TX"
+    },
+    "DH/64899948NV": {
+      "last_published": "2026-11-16",
+      "state": "TX"
+    },
+    "DH/64899948OD": {
+      "last_published": "2026-11-16",
+      "state": "TX"
+    },
+    "DH/6514697374": {
+      "last_published": "2026-11-16",
+      "state": "VA"
+    },
+    "DH/6539989529": {
+      "last_published": "2026-11-16",
+      "state": "WA"
+    },
+    "DH/6539995383": {
+      "last_published": "2026-11-16",
+      "state": "WA"
+    },
+    "DH/65599955ZP": {
+      "last_published": "2026-11-16",
+      "state": "WI"
+    },
+    "DH/6729997269": {
+      "last_published": "2026-11-16",
+      "state": "PR"
+    },
+    "DH/6729997288": {
+      "last_published": "2026-11-16",
+      "state": "PR"
+    },
+    "MH/7021424073": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "MH/7021467847": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "MH/7021918103": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "MH/7024521188": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "MH/7025826065": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "MH/7026126009": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "MH/7026283364": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "MH/7028743850": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "MH/7041917834": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "MH/7045104091": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "MH/7045268866": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "MH/7045866698": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "MH/7045892734": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "MH/7046363294": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "MH/7049990447": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "MH/7049990465": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "MH/704999047I": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "MH/704999047K": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "MH/704999047O": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "MH/704999047R": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "MH/70499904Z1": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "MH/7058518170": {
+      "last_published": "2026-11-16",
+      "state": "AR"
+    },
+    "MH/7063293630": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "MH/7064175604": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "MH/7065951958": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "MH/7069552217": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "MH/7069990624": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "MH/70699906AQ": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "MH/70699906BA": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "MH/70699906CJ": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "MH/7095846720": {
+      "last_published": "2026-11-16",
+      "state": "CT"
+    },
+    "MH/709999093E": {
+      "last_published": "2026-11-16",
+      "state": "CT"
+    },
+    "MH/7121762609": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7121830723": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7122273865": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7122330856": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7122649710": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7122959861": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7123001588": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7123194383": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7123942678": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7123996923": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7124430678": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7124673869": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7125426515": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7125524521": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7126880479": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7127071588": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7127360951": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7127630473": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7128102841": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7128161779": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7128328967": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7128827201": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7129029639": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7129110303": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7129215028": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7129622740": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "MH/7181725198": {
+      "last_published": "2026-11-16",
+      "state": "IN"
+    },
+    "MH/7209992035": {
+      "last_published": "2026-11-16",
+      "state": "KS"
+    },
+    "MH/7209992037": {
+      "last_published": "2026-11-16",
+      "state": "KS"
+    },
+    "MH/7216413795": {
+      "last_published": "2026-11-16",
+      "state": "KY"
+    },
+    "MH/7219992173": {
+      "last_published": "2026-11-16",
+      "state": "KY"
+    },
+    "MH/72699926DX": {
+      "last_published": "2026-11-16",
+      "state": "MI"
+    },
+    "MH/7272404594": {
+      "last_published": "2026-11-16",
+      "state": "MN"
+    },
+    "MH/7281937145": {
+      "last_published": "2026-11-16",
+      "state": "MS"
+    },
+    "MH/7285874295": {
+      "last_published": "2026-11-16",
+      "state": "MS"
+    },
+    "MH/7288722937": {
+      "last_published": "2026-11-16",
+      "state": "MS"
+    },
+    "MH/7288950487": {
+      "last_published": "2026-11-16",
+      "state": "MS"
+    },
+    "MH/7291838163": {
+      "last_published": "2026-11-16",
+      "state": "MO"
+    },
+    "MH/7293834678": {
+      "last_published": "2026-11-16",
+      "state": "MO"
+    },
+    "MH/7299992946": {
+      "last_published": "2026-11-16",
+      "state": "MO"
+    },
+    "MH/7305562518": {
+      "last_published": "2026-11-16",
+      "state": "MT"
+    },
+    "MH/7309993041": {
+      "last_published": "2026-11-16",
+      "state": "MT"
+    },
+    "MH/7312354941": {
+      "last_published": "2026-11-16",
+      "state": "NE"
+    },
+    "MH/7312807374": {
+      "last_published": "2026-11-16",
+      "state": "NE"
+    },
+    "MH/7317023988": {
+      "last_published": "2026-11-16",
+      "state": "NE"
+    },
+    "MH/7317298173": {
+      "last_published": "2026-11-16",
+      "state": "NE"
+    },
+    "MH/731999315D": {
+      "last_published": "2026-11-16",
+      "state": "NE"
+    },
+    "MH/732999322C": {
+      "last_published": "2026-11-16",
+      "state": "NV"
+    },
+    "MH/7342970657": {
+      "last_published": "2026-11-16",
+      "state": "NJ"
+    },
+    "MH/7345867726": {
+      "last_published": "2026-11-16",
+      "state": "NJ"
+    },
+    "MH/7349313957": {
+      "last_published": "2026-11-16",
+      "state": "NJ"
+    },
+    "MH/7349993408": {
+      "last_published": "2026-11-16",
+      "state": "NJ"
+    },
+    "MH/7355765876": {
+      "last_published": "2026-11-16",
+      "state": "NM"
+    },
+    "MH/7358125730": {
+      "last_published": "2026-11-16",
+      "state": "NM"
+    },
+    "MH/7359993504": {
+      "last_published": "2026-11-16",
+      "state": "NM"
+    },
+    "MH/7359993525": {
+      "last_published": "2026-11-16",
+      "state": "NM"
+    },
+    "MH/7406478859": {
+      "last_published": "2026-11-16",
+      "state": "OK"
+    },
+    "MH/7408602681": {
+      "last_published": "2026-11-16",
+      "state": "OK"
+    },
+    "MH/7409994034": {
+      "last_published": "2026-11-16",
+      "state": "OK"
+    },
+    "MH/74099940A2": {
+      "last_published": "2026-11-16",
+      "state": "OK"
+    },
+    "MH/7469122138": {
+      "last_published": "2026-11-16",
+      "state": "SD"
+    },
+    "MH/748999480D": {
+      "last_published": "2026-11-16",
+      "state": "TX"
+    },
+    "MH/74899948O1": {
+      "last_published": "2026-11-16",
+      "state": "TX"
+    },
+    "MH/74899948O9": {
+      "last_published": "2026-11-16",
+      "state": "TX"
+    },
+    "MH/7517171051": {
+      "last_published": "2026-11-16",
+      "state": "VA"
+    },
+    "MH/7532309679": {
+      "last_published": "2026-11-16",
+      "state": "WA"
+    },
+    "MH/7539995350": {
+      "last_published": "2026-11-16",
+      "state": "WA"
+    },
+    "MH/75599955AC": {
+      "last_published": "2026-11-16",
+      "state": "WI"
+    },
+    "MH/7729997229": {
+      "last_published": "2026-11-16",
+      "state": "PR"
+    },
+    "MH/772999724A": {
+      "last_published": "2026-11-16",
+      "state": "PR"
+    },
+    "PC/1021267629": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "PC/1022110675": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "PC/1023434217": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "PC/1024347930": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "PC/1025321706": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "PC/1026319786": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "PC/1029118048": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "PC/1029565911": {
+      "last_published": "2026-11-16",
+      "state": "AK"
+    },
+    "PC/1042766891": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "PC/1042772372": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "PC/1043431549": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "PC/1045876039": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "PC/1046117922": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "PC/1049354243": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "PC/10499904G4": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "PC/10499904H1": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "PC/10499904J9": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "PC/10499904K1": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "PC/10499904P4": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "PC/10499904QF": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "PC/10499904Z1": {
+      "last_published": "2026-11-16",
+      "state": "AZ"
+    },
+    "PC/1051512568": {
+      "last_published": "2026-11-16",
+      "state": "AR"
+    },
+    "PC/1064157448": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "PC/1064731988": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "PC/1065936472": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "PC/1066039615": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "PC/10699906FN": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "PC/10699906HF": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "PC/10699906QR": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "PC/10699906ZJ": {
+      "last_published": "2026-11-16",
+      "state": "CA"
+    },
+    "PC/1081429973": {
+      "last_published": "2026-11-16",
+      "state": "CO"
+    },
+    "PC/1095176890": {
+      "last_published": "2026-11-16",
+      "state": "CT"
+    },
+    "PC/1099990967": {
+      "last_published": "2026-11-16",
+      "state": "CT"
+    },
+    "PC/1121051390": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1121227868": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1121275699": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1121831639": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1122622639": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1122662237": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1123226074": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1123803122": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1123810246": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1124414968": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1125307045": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1125332486": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1125960164": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1126799536": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1126918035": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1127398306": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1127724596": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1127855430": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1128029187": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1128181836": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1129003724": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/1129409381": {
+      "last_published": "2026-11-16",
+      "state": "FL"
+    },
+    "PC/113999134K": {
+      "last_published": "2026-11-16",
+      "state": "GA"
+    },
+    "PC/1185158526": {
+      "last_published": "2026-11-16",
+      "state": "IN"
+    },
+    "PC/12099920E8": {
+      "last_published": "2026-11-16",
+      "state": "KS"
+    },
+    "PC/1211530732": {
+      "last_published": "2026-11-16",
+      "state": "KY"
+    },
+    "PC/12199921G9": {
+      "last_published": "2026-11-16",
+      "state": "KY"
+    },
+    "PC/12699926RN": {
+      "last_published": "2026-11-16",
+      "state": "MI"
+    },
+    "PC/1277789855": {
+      "last_published": "2026-11-16",
+      "state": "MN"
+    },
+    "PC/12799927G4": {
+      "last_published": "2026-11-16",
+      "state": "MN"
+    },
+    "PC/1284875581": {
+      "last_published": "2026-11-16",
+      "state": "MS"
+    },
+    "PC/1285396505": {
+      "last_published": "2026-11-16",
+      "state": "MS"
+    },
+    "PC/1287820256": {
+      "last_published": "2026-11-16",
+      "state": "MS"
+    },
+    "PC/1288329980": {
+      "last_published": "2026-11-16",
+      "state": "MS"
+    },
+    "PC/1295314127": {
+      "last_published": "2026-11-16",
+      "state": "MO"
+    },
+    "PC/1296588886": {
+      "last_published": "2026-11-16",
+      "state": "MO"
+    },
+    "PC/129999293K": {
+      "last_published": "2026-11-16",
+      "state": "MO"
+    },
+    "PC/1304622529": {
+      "last_published": "2026-11-16",
+      "state": "MT"
+    },
+    "PC/130999309Z": {
+      "last_published": "2026-11-16",
+      "state": "MT"
+    },
+    "PC/1311378906": {
+      "last_published": "2026-11-16",
+      "state": "NE"
+    },
+    "PC/1312044600": {
+      "last_published": "2026-11-16",
+      "state": "NE"
+    },
+    "PC/1319993142": {
+      "last_published": "2026-11-16",
+      "state": "NE"
+    },
+    "PC/1319993160": {
+      "last_published": "2026-11-16",
+      "state": "NE"
+    },
+    "PC/1319993171": {
+      "last_published": "2026-11-16",
+      "state": "NE"
+    },
+    "PC/13299932A1": {
+      "last_published": "2026-11-16",
+      "state": "NV"
+    },
+    "PC/1341455061": {
+      "last_published": "2026-11-16",
+      "state": "NJ"
+    },
+    "PC/1342461575": {
+      "last_published": "2026-11-16",
+      "state": "NJ"
+    },
+    "PC/1343136611": {
+      "last_published": "2026-11-16",
+      "state": "NJ"
+    },
+    "PC/1356901986": {
+      "last_published": "2026-11-16",
+      "state": "NM"
+    },
+    "PC/1358347079": {
+      "last_published": "2026-11-16",
+      "state": "NM"
+    },
+    "PC/1359993561": {
+      "last_published": "2026-11-16",
+      "state": "NM"
+    },
+    "PC/1401903301": {
+      "last_published": "2026-11-16",
+      "state": "OK"
+    },
+    "PC/140999401X": {
+      "last_published": "2026-11-16",
+      "state": "OK"
+    },
+    "PC/1409994087": {
+      "last_published": "2026-11-16",
+      "state": "OK"
+    },
+    "PC/1464676789": {
+      "last_published": "2026-11-16",
+      "state": "SD"
+    },
+    "PC/1489994810": {
+      "last_published": "2026-11-16",
+      "state": "TX"
+    },
+    "PC/14899948PY": {
+      "last_published": "2026-11-16",
+      "state": "TX"
+    },
+    "PC/14899948Q6": {
+      "last_published": "2026-11-16",
+      "state": "TX"
+    },
+    "PC/1518421059": {
+      "last_published": "2026-11-16",
+      "state": "VA"
+    },
+    "PC/1537607814": {
+      "last_published": "2026-11-16",
+      "state": "WA"
+    },
+    "PC/15599955ZW": {
+      "last_published": "2026-11-16",
+      "state": "WI"
+    },
+    "PC/172999721A": {
+      "last_published": "2026-11-16",
+      "state": "PR"
+    },
+    "PC/17299972A4": {
+      "last_published": "2026-11-16",
+      "state": "PR"
+    }
+  },
   "note": "The day is the folder the downloads were saved in. Every date in the tables is HRSA's own, as published.",
   "rows_out": {
-    "hpsa.csv": 42941,
+    "hpsa.csv": 43256,
     "mua.csv": 4930,
-    "sites.csv": 19616
+    "sites.csv": 18434
   },
   "source_files": {
     "BCD_HPSA_FCT_DET_DH.csv": {
@@ -37,132 +1211,132 @@
         },
         "Common Postal Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 7143
+          "rows_with_a_value": 7134
         },
         "Common Region Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "Common State Abbreviation": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "Common State County FIPS Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "Common State FIPS Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "Common State Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "County Equivalent Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47795
         },
         "County or County Equivalent Federal Information Processing Standard Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47795
         },
         "Data Warehouse Record Create Date": {
           "reason": "the warehouse's own record date",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "Data Warehouse Record Create Date Text": {
           "reason": "the warehouse's own record date",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "Discipline Class Number": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "HPSA Component Name": {
           "reason": "belongs to one component; the components are counted and fingerprinted instead",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "HPSA Component Source Identification Number": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 7236
+          "rows_with_a_value": 7322
         },
         "HPSA Component State Abbreviation": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 40409
+          "rows_with_a_value": 40656
         },
         "HPSA Component Type Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "HPSA Designation Population Type Description": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "HPSA Metropolitan Indicator Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "HPSA Population Type Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 40409
+          "rows_with_a_value": 40656
         },
         "HPSA Status Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "HPSA Type Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "HPSA Withdrawn Date String": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 23122
+          "rows_with_a_value": 23138
         },
         "Latitude": {
           "reason": "a coordinate",
-          "rows_with_a_value": 7232
+          "rows_with_a_value": 7226
         },
         "Longitude": {
           "reason": "a coordinate",
-          "rows_with_a_value": 7232
+          "rows_with_a_value": 7226
         },
         "Primary State FIPS Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "Primary State Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "Rural Status Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 46095
+          "rows_with_a_value": 46446
         },
         "State FIPS Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "State Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "State and County Federal Information Processing Standard Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         },
         "U.S. - Mexico Border 100 Kilometer Indicator": {
           "reason": "not needed to identify a designation or to see it change",
-          "rows_with_a_value": 47632
+          "rows_with_a_value": 47976
         },
         "U.S. - Mexico Border County Indicator": {
           "reason": "not needed to identify a designation or to see it change",
-          "rows_with_a_value": 47645
+          "rows_with_a_value": 47978
         }
       },
       "duplicate_component_rows": 97,
-      "rows_in": 47645,
-      "rows_out": 13427,
+      "rows_in": 47978,
+      "rows_out": 13544,
       "unknown_columns_dropped": []
     },
     "BCD_HPSA_FCT_DET_MH.csv": {
@@ -174,132 +1348,132 @@
         },
         "Common Postal Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 7527
+          "rows_with_a_value": 7509
         },
         "Common Region Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "Common State Abbreviation": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "Common State County FIPS Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "Common State FIPS Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "Common State Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "County Equivalent Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42326
         },
         "County or County Equivalent Federal Information Processing Standard Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42326
         },
         "Data Warehouse Record Create Date": {
           "reason": "the warehouse's own record date",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "Data Warehouse Record Create Date Text": {
           "reason": "the warehouse's own record date",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "Discipline Class Number": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "HPSA Component Name": {
           "reason": "belongs to one component; the components are counted and fingerprinted instead",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "HPSA Component Source Identification Number": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 7784
+          "rows_with_a_value": 7870
         },
         "HPSA Component State Abbreviation": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 34429
+          "rows_with_a_value": 34812
         },
         "HPSA Component Type Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "HPSA Designation Population Type Description": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "HPSA Metropolitan Indicator Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "HPSA Population Type Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 34429
+          "rows_with_a_value": 34812
         },
         "HPSA Status Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "HPSA Type Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "HPSA Withdrawn Date String": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 18457
+          "rows_with_a_value": 18474
         },
         "Latitude": {
           "reason": "a coordinate",
-          "rows_with_a_value": 7782
+          "rows_with_a_value": 7767
         },
         "Longitude": {
           "reason": "a coordinate",
-          "rows_with_a_value": 7782
+          "rows_with_a_value": 7767
         },
         "Primary State FIPS Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "Primary State Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "Rural Status Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 40943
+          "rows_with_a_value": 41437
         },
         "State FIPS Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "State Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "State and County Federal Information Processing Standard Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         },
         "U.S. - Mexico Border 100 Kilometer Indicator": {
           "reason": "not needed to identify a designation or to see it change",
-          "rows_with_a_value": 42201
+          "rows_with_a_value": 42680
         },
         "U.S. - Mexico Border County Indicator": {
           "reason": "not needed to identify a designation or to see it change",
-          "rows_with_a_value": 42213
+          "rows_with_a_value": 42682
         }
       },
       "duplicate_component_rows": 0,
-      "rows_in": 42213,
-      "rows_out": 11589,
+      "rows_in": 42682,
+      "rows_out": 11690,
       "unknown_columns_dropped": []
     },
     "BCD_HPSA_FCT_DET_PC.csv": {
@@ -311,132 +1485,132 @@
         },
         "Common Postal Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 7610
+          "rows_with_a_value": 7600
         },
         "Common Region Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "Common State Abbreviation": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "Common State County FIPS Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "Common State FIPS Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "Common State Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "County Equivalent Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 80843
         },
         "County or County Equivalent Federal Information Processing Standard Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 80843
         },
         "Data Warehouse Record Create Date": {
           "reason": "the warehouse's own record date",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "Data Warehouse Record Create Date Text": {
           "reason": "the warehouse's own record date",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "Discipline Class Number": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "HPSA Component Name": {
           "reason": "belongs to one component; the components are counted and fingerprinted instead",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "HPSA Component Source Identification Number": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 7965
+          "rows_with_a_value": 8052
         },
         "HPSA Component State Abbreviation": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 73068
+          "rows_with_a_value": 73237
         },
         "HPSA Component Type Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "HPSA Designation Population Type Description": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "HPSA Metropolitan Indicator Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "HPSA Population Type Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 73068
+          "rows_with_a_value": 73237
         },
         "HPSA Status Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "HPSA Type Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "HPSA Withdrawn Date String": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 48531
+          "rows_with_a_value": 48546
         },
         "Latitude": {
           "reason": "a coordinate",
-          "rows_with_a_value": 7930
+          "rows_with_a_value": 7950
         },
         "Longitude": {
           "reason": "a coordinate",
-          "rows_with_a_value": 7930
+          "rows_with_a_value": 7950
         },
         "Primary State FIPS Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "Primary State Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "Rural Status Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 56141
+          "rows_with_a_value": 56493
         },
         "State FIPS Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "State Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "State and County Federal Information Processing Standard Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         },
         "U.S. - Mexico Border 100 Kilometer Indicator": {
           "reason": "not needed to identify a designation or to see it change",
-          "rows_with_a_value": 80997
+          "rows_with_a_value": 81287
         },
         "U.S. - Mexico Border County Indicator": {
           "reason": "not needed to identify a designation or to see it change",
-          "rows_with_a_value": 81033
+          "rows_with_a_value": 81289
         }
       },
       "duplicate_component_rows": 4,
-      "rows_in": 81033,
-      "rows_out": 17925,
+      "rows_in": 81289,
+      "rows_out": 18022,
       "unknown_columns_dropped": []
     },
     "Health_Center_Service_Delivery_and_LookAlike_Sites.csv": {
@@ -448,144 +1622,144 @@
         },
         "Congressional District Code": {
           "reason": "names a member of Congress",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "Congressional District Name": {
           "reason": "names a member of Congress",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "Congressional District Number": {
           "reason": "names a member of Congress",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "County Description": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 19231
+          "rows_with_a_value": 18196
         },
         "County Equivalent Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 19231
+          "rows_with_a_value": 18196
         },
         "Data Warehouse Record Create Date": {
           "reason": "the warehouse's own record date",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "FQHC Site Medicare Billing Number": {
           "reason": "a billing or provider number",
-          "rows_with_a_value": 8736
+          "rows_with_a_value": 8694
         },
         "FQHC Site NPI Number": {
           "reason": "a billing or provider number",
-          "rows_with_a_value": 6158
+          "rows_with_a_value": 6101
         },
         "Geocoding Artifact Address Primary X Coordinate": {
           "reason": "a coordinate",
-          "rows_with_a_value": 19237
+          "rows_with_a_value": 18201
         },
         "Geocoding Artifact Address Primary Y Coordinate": {
           "reason": "a coordinate",
-          "rows_with_a_value": 19237
+          "rows_with_a_value": 18201
         },
         "HHS Region Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "HHS Region Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 19239
+          "rows_with_a_value": 18203
         },
         "Health Center Location Identification Number": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "Health Center Location Setting Identification Number": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "Health Center Operating Calendar Surrogate Key": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "Health Center Operating Schedule Identification Number": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "Health Center Operator Identification Number": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "Health Center Organization City": {
           "reason": "not needed to identify a designation or to see it change",
-          "rows_with_a_value": 19608
+          "rows_with_a_value": 18418
         },
         "Health Center Organization State": {
           "reason": "not needed to identify a designation or to see it change",
-          "rows_with_a_value": 19608
+          "rows_with_a_value": 18418
         },
         "Health Center Organization Street Address": {
           "reason": "not needed to identify a designation or to see it change",
-          "rows_with_a_value": 19608
+          "rows_with_a_value": 18418
         },
         "Health Center Organization ZIP Code": {
           "reason": "not needed to identify a designation or to see it change",
-          "rows_with_a_value": 19599
+          "rows_with_a_value": 18410
         },
         "Health Center Status Identification Number": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "Health Center Type Identification Number": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "Name of U.S. Senator Number One": {
           "reason": "names a member of Congress",
-          "rows_with_a_value": 19325
+          "rows_with_a_value": 18158
         },
         "Name of U.S. Senator Number Two": {
           "reason": "names a member of Congress",
-          "rows_with_a_value": 19325
+          "rows_with_a_value": 18158
         },
         "Site Telephone Number": {
           "reason": "a telephone number",
-          "rows_with_a_value": 19604
+          "rows_with_a_value": 18422
         },
         "Site Web Address": {
           "reason": "a web address",
-          "rows_with_a_value": 10867
+          "rows_with_a_value": 10326
         },
         "State FIPS Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "State FIPS and Congressional District Number Code": {
           "reason": "names a member of Congress",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "State Name": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "State and County Federal Information Processing Standard Code": {
           "reason": "a code or a repeated form of a kept column",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "U.S. - Mexico Border 100 Kilometer Indicator": {
           "reason": "not needed to identify a designation or to see it change",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "U.S. - Mexico Border County Indicator": {
           "reason": "not needed to identify a designation or to see it change",
-          "rows_with_a_value": 19616
+          "rows_with_a_value": 18434
         },
         "U.S. Congressional Representative Name": {
           "reason": "names a member of Congress",
-          "rows_with_a_value": 19590
+          "rows_with_a_value": 18410
         }
       },
       "duplicate_component_rows": 0,
-      "rows_in": 19616,
-      "rows_out": 19616,
+      "rows_in": 18434,
+      "rows_out": 18434,
       "unknown_columns_dropped": []
     },
     "MUA_DET.csv": {
@@ -744,34 +1918,34 @@
   },
   "sources": [
     {
-      "bytes": 29013615,
+      "bytes": 29203553,
       "file": "BCD_HPSA_FCT_DET_DH.csv",
-      "retrieved_utc": "2026-11-16T14:42:38Z",
-      "sha256": "ea96f0656f97d67bfff88008ebc64032fd7ec9ca170f61a04093bcc7942c8aa4"
+      "retrieved_utc": "2026-12-17T17:19:36Z",
+      "sha256": "0d714bdd462b788c1bdfd5a2978825fcd3e2c5929b67b63bc2b4208d6cfa4070"
     },
     {
-      "bytes": 25672626,
+      "bytes": 25948571,
       "file": "BCD_HPSA_FCT_DET_MH.csv",
-      "retrieved_utc": "2026-11-16T14:42:40Z",
-      "sha256": "e024aa5d9168a60dabd11be3cc5c9b2b5aa1159f30f1fa6e2238779db8cf568c"
+      "retrieved_utc": "2026-12-17T17:19:41Z",
+      "sha256": "81382c2ad07496496716dc082f6eab321f98cb62efff8e30f2f22c958e1cf9c4"
     },
     {
-      "bytes": 49341295,
+      "bytes": 49480663,
       "file": "BCD_HPSA_FCT_DET_PC.csv",
-      "retrieved_utc": "2026-11-16T14:42:40Z",
-      "sha256": "6b314f265bf4ad4ea4b535b9927e3ac3835242f6fc5ef54a723af50304026000"
+      "retrieved_utc": "2026-12-17T17:19:30Z",
+      "sha256": "9dad59b24c0abc0c6ebf55d89674c0b9984b0c91e2e34a5cb03be1705f015c74"
     },
     {
-      "bytes": 14245765,
+      "bytes": 13187510,
       "file": "Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-      "retrieved_utc": "2026-11-16T14:42:42Z",
-      "sha256": "cc3c2e44a98193cc1c129af215700617150ba3f5dda2fcb758216a5d59aa7fed"
+      "retrieved_utc": "2026-12-17T17:19:48Z",
+      "sha256": "e0c1baf6975abcfd65d929c2d37f2a3d26dab6cc7f7369e7e4da850d5ff4b006"
     },
     {
-      "bytes": 8818611,
+      "bytes": 8818663,
       "file": "MUA_DET.csv",
-      "retrieved_utc": "2026-11-16T14:42:43Z",
-      "sha256": "0f761155695999f9671200daf13ed0298e9f1aea00266c6f82cd869d6e0bd0f6"
+      "retrieved_utc": "2026-12-17T17:19:43Z",
+      "sha256": "e145afc52995ac0210f0a6e125a827b05acdbc415b09dc0d2c1e8933c9cbc2e0"
     }
   ]
 }
